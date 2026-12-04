@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Identity Theory — Flashcards</title>
+<style>
+  :root{
+    --navy:#1B1F3B; --navy-deep:#12142C; --gold:#C9A227; --gold-lt:#E8D48A;
+    --wine:#7A2E3B; --teal:#2F6F6B; --forest:#3E6B4F; --charcoal:#2A2A2E;
+    --ivory:#FBF9F4; --paper:#F7F6F1; --line:#E4E1D8; --grey:#6B6B70;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--navy);
+    background-image:
+      radial-gradient(circle at 8% 10%, rgba(201,162,39,0.10), transparent 40%),
+      radial-gradient(circle at 92% 90%, rgba(122,46,59,0.18), transparent 45%);
+    min-height:100vh;
+    font-family: 'Calibri', 'Segoe UI', Arial, sans-serif;
+    color: var(--ivory);
+    display:flex; flex-direction:column; align-items:center;
+    padding: 28px 16px 40px;
+  }
+  .eyebrow{
+    font-size:12px; letter-spacing:3px; text-transform:uppercase;
+    color:var(--gold-lt); font-weight:700; margin-bottom:6px; text-align:center;
+  }
+  h1{
+    font-family: 'Cambria', 'Georgia', serif; font-size:30px; margin:0 0 4px;
+    text-align:center; font-weight:700; color:#FFFFFF;
+  }
+  .subtitle{
+    color:#A9AFCB; font-size:13.5px; text-align:center; margin-bottom:20px; font-style:italic;
+  }
+
+  .filters{
+    display:flex; flex-wrap:wrap; gap:8px; justify-content:center;
+    max-width:760px; margin-bottom:22px;
+  }
+  .chip{
+    border:1px solid rgba(255,255,255,0.18); background:rgba(255,255,255,0.04);
+    color:#D9DCEE; padding:7px 14px; border-radius:999px; font-size:12.5px;
+    cursor:pointer; transition:all .15s ease; font-weight:600;
+    display:flex; align-items:center; gap:6px;
+  }
+  .chip .dot{width:8px;height:8px;border-radius:50%;background:currentColor;}
+  .chip:hover{background:rgba(255,255,255,0.09);}
+  .chip.active{background:var(--gold); color:var(--navy-deep); border-color:var(--gold);}
+
+  .stage{ width:100%; max-width:600px; }
+
+  .progress-row{
+    display:flex; justify-content:space-between; align-items:center;
+    margin-bottom:12px; font-size:12px; color:#A9AFCB; letter-spacing:0.5px;
+  }
+  .progress-track{
+    flex:1; height:4px; background:rgba(255,255,255,0.12); border-radius:2px; margin:0 12px;
+    overflow:hidden;
+  }
+  .progress-fill{ height:100%; background:var(--gold); border-radius:2px; transition:width .25s ease; }
+
+  .card-wrap{ perspective: 1600px; margin-bottom:22px; }
+  .card{
+    position:relative; width:100%; height:340px;
+    transform-style:preserve-3d; transition:transform .55s cubic-bezier(.2,.8,.2,1);
+    cursor:pointer;
+  }
+  .card.flipped{ transform:rotateY(180deg); }
+  .face{
+    position:absolute; inset:0; backface-visibility:hidden;
+    border-radius:14px; padding:34px 30px;
+    display:flex; flex-direction:column;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  }
+  .face-front{
+    background: var(--paper);
+    border:1px solid var(--line);
+  }
+  .face-back{
+    background: var(--navy-deep);
+    transform:rotateY(180deg);
+    border:1px solid rgba(255,255,255,0.08);
+  }
+  .badge-row{ display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:18px;}
+  .topic-tag{
+    font-size:10.5px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase;
+    padding:5px 11px; border-radius:999px; color:#FFFFFF;
+  }
+  .seal{
+    width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+    font-family:'Cambria',serif; font-weight:700; font-size:13px; color:#FFFFFF; opacity:0.85;
+  }
+  .qmark{ font-family:'Cambria',serif; font-size:12px; color:var(--grey); letter-spacing:2px; text-transform:uppercase; margin-bottom:8px;}
+  .amark{ font-family:'Cambria',serif; font-size:12px; color:var(--gold-lt); letter-spacing:2px; text-transform:uppercase; margin-bottom:8px;}
+  .qtext{
+    font-family:'Cambria', Georgia, serif; font-size:22px; line-height:1.35; color:var(--navy);
+    flex:1; display:flex; align-items:center; font-weight:700;
+  }
+  .atext{
+    font-family:'Calibri', sans-serif; font-size:15.5px; line-height:1.5; color:#EDEBFA;
+    flex:1; display:flex; align-items:center;
+  }
+  .hint{
+    text-align:center; font-size:11.5px; color:var(--grey); margin-top:auto; letter-spacing:0.5px;
+  }
+  .hint-back{ text-align:center; font-size:11.5px; color:#8890B5; margin-top:auto; letter-spacing:0.5px; }
+
+  .controls{
+    display:flex; align-items:center; justify-content:center; gap:14px; margin-bottom:10px;
+  }
+  .btn{
+    background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.18);
+    color:#EDEBFA; padding:11px 20px; border-radius:10px; font-size:14px; cursor:pointer;
+    font-family:'Calibri',sans-serif; font-weight:600; transition:background .15s ease;
+    display:flex; align-items:center; gap:8px;
+  }
+  .btn:hover{ background:rgba(255,255,255,0.13); }
+  .btn.primary{ background:var(--gold); color:var(--navy-deep); border-color:var(--gold); }
+  .btn.primary:hover{ background:var(--gold-lt); }
+  .btn:disabled{ opacity:0.35; cursor:not-allowed; }
+  .btn-icon{ width:16px; height:16px; }
+
+  .secondary-row{ display:flex; justify-content:center; gap:10px; margin-top:4px; }
+  .link-btn{
+    background:none; border:none; color:#A9AFCB; font-size:12.5px; cursor:pointer;
+    text-decoration:underline; font-family:'Calibri',sans-serif;
+  }
+  .link-btn:hover{ color:#FFFFFF; }
+
+  footer{ margin-top:26px; font-size:11px; color:#7079A0; text-align:center; }
+
+  @media (max-width:480px){
+    .card{ height:390px; }
+    .qtext{ font-size:19px; }
+    h1{ font-size:24px; }
+  }
+
+  .sr-toggle-row{ display:flex; align-items:center; justify-content:center; gap:10px; margin-bottom:16px; }
+  .sr-toggle{ display:flex; align-items:center; gap:9px; padding:7px 13px; border-radius:20px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.14); cursor:pointer; transition:all .15s ease; }
+  .sr-toggle:hover{ background:rgba(255,255,255,0.1); }
+  .sr-toggle.on{ background:var(--gold); border-color:var(--gold); }
+  .sr-toggle-label{ font-size:12px; font-weight:700; color:#D9DCEE; }
+  .sr-toggle.on .sr-toggle-label{ color:var(--navy-deep); }
+  .sr-switch{ width:30px; height:17px; border-radius:10px; background:rgba(255,255,255,0.2); position:relative; transition:all .15s ease; }
+  .sr-toggle.on .sr-switch{ background:var(--navy-deep); }
+  .sr-knob{ width:13px; height:13px; border-radius:50%; background:#FFFFFF; position:absolute; top:2px; left:2px; transition:all .15s ease; }
+  .sr-toggle.on .sr-knob{ left:15px; }
+  .sr-status{ font-size:11.5px; color:#A9AFCB; letter-spacing:0.3px; }
+
+  .grade-row{ display:none; justify-content:center; gap:12px; margin-bottom:10px; }
+  .grade-row.show{ display:flex; }
+  .grade-btn{
+    padding:11px 22px; border-radius:10px; font-size:13.5px; font-weight:700; cursor:pointer;
+    font-family:'Calibri',sans-serif; border:1px solid transparent; transition:all .15s ease;
+  }
+  .grade-btn.learning{ background:rgba(122,46,59,0.25); color:#F0C6CC; border-color:rgba(122,46,59,0.5); }
+  .grade-btn.learning:hover{ background:rgba(122,46,59,0.4); }
+  .grade-btn.gotit{ background:rgba(47,111,107,0.3); color:#BFE8E2; border-color:rgba(47,111,107,0.55); }
+  .grade-btn.gotit:hover{ background:rgba(47,111,107,0.45); }
+
+  .sr-empty{ text-align:center; padding:50px 20px; color:#D9DCEE; }
+  .sr-empty h3{ font-family:'Cambria',serif; font-size:20px; margin-bottom:8px; color:#FFFFFF; }
+  .sr-empty p{ font-size:13.5px; color:#A9AFCB; line-height:1.5; }
+</style>
+</head>
+<body>
+
+  <div class="eyebrow">AQA A Level Philosophy &middot; Philosophy of Religion</div>
+  <h1>Identity Theory — Flashcards</h1>
+  <div class="subtitle">Click or tap a card to flip it. Use the filters to focus on one section.</div>
+
+  <div class="sr-toggle-row" id="srToggleRow">
+    <div class="sr-toggle" id="srToggle">
+      <span class="sr-toggle-label">Spaced Repetition</span>
+      <div class="sr-switch" id="srSwitch"><div class="sr-knob"></div></div>
+    </div>
+    <span class="sr-status" id="srStatus"></span>
+  </div>
+
+  <div class="filters" id="filters"></div>
+
+  <div class="stage">
+    <div class="progress-row">
+      <span id="progressLabel">1 / 42</span>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <span id="topicLabel">All topics</span>
+    </div>
+
+    <div class="card-wrap">
+      <div class="card" id="card">
+        <div class="face face-front">
+          <div class="badge-row">
+            <span class="topic-tag" id="tagFront">Key Terms</span>
+            <div class="seal" id="sealFront">?</div>
+          </div>
+          <div class="qmark">Question</div>
+          <div class="qtext" id="qtext">Loading…</div>
+          <div class="hint">Tap to reveal the answer</div>
+        </div>
+        <div class="face face-back">
+          <div class="badge-row">
+            <span class="topic-tag" id="tagBack">Key Terms</span>
+            <div class="seal" id="sealBack">✓</div>
+          </div>
+          <div class="amark">Answer</div>
+          <div class="atext" id="atext">Loading…</div>
+          <div class="hint-back">Tap to flip back</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls" id="mainControls">
+      <button class="btn" id="prevBtn" aria-label="Previous card">&larr; Prev</button>
+      <button class="btn primary" id="flipBtn">Flip card</button>
+      <button class="btn" id="nextBtn" aria-label="Next card">Next &rarr;</button>
+    </div>
+    <div class="grade-row" id="gradeRow">
+      <button class="grade-btn learning" id="learningBtn">Still Learning</button>
+      <button class="grade-btn gotit" id="gotItBtn">Got It</button>
+    </div>
+    <div class="secondary-row">
+      <button class="link-btn" id="shuffleBtn">Shuffle deck</button>
+      <button class="link-btn" id="resetBtn">Reset order</button>
+    </div>
+  </div>
+
+  <div class="sr-empty" id="srEmpty" style="display:none;">
+    <h3>All caught up</h3>
+    <p>No cards are due for review right now.<br>Come back later, or turn off Spaced Repetition to browse the full deck.</p>
+  </div>
+
+  <footer>Identity Theory &middot; Metaphysics of Religion &middot; Godalming College</footer>
+
+<script>
+const TOPICS = {
+  terms:    { label: "Key Terms",     color: "#1B1F3B" },
+  core:     { label: "The Core Claim", color: "#7A2E3B" },
+  realisability: { label: "Multiple Realisability", color: "#2F6F6B" },
+  objections: { label: "Dualist, Qualia & Advanced Objections", color: "#3E6B4F" },
+  exam:     { label: "Exam Practice", color: "#2A2A2E" },
+};
+
+const CARDS = [
+  // --- Key Terms ---
+  { t:"terms", q:"What does mind-brain identity theory claim about mental states?", a:"That the mind is identical to the brain — mental properties are just physical (neurological) properties. All mental states are identical to brain states (an ontological reduction), though the terms 'mental state' and 'brain state' aren't synonymous." },
+  { t:"terms", q:"What is an ontological reduction?", a:"Reducing the NATURE of one thing to another — e.g. 'I am in pain' = C-fibres firing. Both refer to the same real thing, but with different meanings." },
+  { t:"terms", q:"How does an ontological reduction differ from an analytic reduction?", a:"An analytic reduction reduces the MEANING of a term to others (behaviourism's approach). An ontological reduction reduces the NATURE of a thing to another — the terms can still mean different things while referring to the same reality." },
+  { t:"terms", q:"What is the type/token distinction?", a:"A type is a general class (e.g. 'dog'). A token is a specific member of that class (e.g. a corgi, a dachshund)." },
+  { t:"terms", q:"What is a nomological dangler?", a:"Something that cannot be explained by the normal laws of nature. If dualism were true, non-physical mental states would be nomological danglers — anomalies science alone can't explain." },
+  { t:"terms", q:"What is multiple realisability?", a:"The idea that a mental state can be instantiated (realised) in many different physical systems — e.g. pain occurring in human brains, dog brains, and potentially machine circuitry or alien physiology." },
+  { t:"terms", q:"What are phenomenal properties?", a:"The intrinsic, non-intentional, introspectively accessible properties of mental states — qualia are the prime example: the 'what it is like-ness' of experience." },
+
+  // --- The Core Claim ---
+  { t:"core", q:"What evidence supports identity theory?", a:"Phineas Gage, split-brain research, and studies into dementia and Alzheimer's all suggest the mind is the brain — identity theory moves beyond correlation to a full identity claim." },
+  { t:"core", q:"How does Ockham's Razor support identity theory?", a:"Smart argues the simplest explanation of the evidence is that mind is identical to brain — this avoids multiplying entities (a separate non-physical mind) beyond necessity." },
+  { t:"core", q:"How does identity theory avoid the problems facing dualism?", a:"With only one substance, there's no interaction problem (brain interacting with itself/body/world is well understood) and no problem of other minds (just check whether a being has a brain)." },
+  { t:"core", q:"What is the difference between mind-brain type and token identity theory?", a:"Type identity theory: EVERY token of 'mental state' is identical to a token of 'brain state' (a strong claim). Token identity theory: SOME tokens of 'mental state' are identical to SOME tokens of 'brain state' (a weaker claim)." },
+  { t:"core", q:"How would a behaviourist and an identity theorist each analyse 'I am in pain'?", a:"A behaviourist gives an analytic reduction: it MEANS crying, holding the injury, etc. An identity theorist gives an ontological reduction: it IS (refers to) C-fibres firing — the meanings differ, but both refer to the same real thing." },
+
+  // --- Multiple Realisability ---
+  { t:"realisability", q:"How does mind-brain type identity theory deny multiple realisability?", a:"It claims mental states are specific to human brains — non-human animals, machines, and aliens with different physical structures cannot have the same mental states as us, since mindedness is tied to a specific type of brain." },
+  { t:"realisability", q:"Outline Putnam's argument from multiple realisability.", a:"P1: each mental state type is realisable through more than one physical state type. P2: if so, it can't be identical to any specific physical state type. C1: no mental state type is identical to any physical state type. P3: type identity theory claims otherwise. C2: type identity theory is false." },
+  { t:"realisability", q:"How might token identity theory respond to multiple realisability?", a:"Since it only claims SOME mental states are identical to SOME brain states, it can accept that highly realisable states (like pain) aren't identical to any specific brain state, while other mental states still might be." },
+  { t:"realisability", q:"What is the weakness of token identity theory?", a:"It's a much weaker claim, leaving open the possibility that many (or even all) mental states aren't identical to brain states — potentially undermining the point of being a physicalist theory at all." },
+
+  // --- Dualist, Qualia & Advanced Objections ---
+  { t:"objections", q:"How does Descartes' indivisibility argument object to identity theory?", a:"If sound, it shows mind and brain don't share all properties (Leibniz's Law), so can't be identical — meaning identity theory must be false." },
+  { t:"objections", q:"How might an identity theorist respond to the indivisibility argument?", a:"By arguing it begs the question — it assumes the mind already has different properties from the brain, which is exactly the conclusion it's trying to prove." },
+  { t:"objections", q:"How does Descartes' conceivability argument object to identity theory?", a:"We can conceive of a being with a given mental state but without its corresponding brain state. Conceivable implies metaphysically possible, so if one can exist without the other, they can't be identical." },
+  { t:"objections", q:"How might an identity theorist respond to the conceivability argument?", a:"By denying P1 — arguing it isn't actually conceivable to have a mental state without its corresponding physical state, relying on physical correlation evidence." },
+  { t:"objections", q:"Outline Jackson's knowledge argument as applied to identity theory.", a:"Mary knows all physical facts about colour vision, but gains a new (phenomenal) fact on leaving her black-and-white room. So there are non-physical facts, but physicalism claims there are none — so physicalism (and type identity theory) is false." },
+  { t:"objections", q:"What does the knowledge argument imply for type vs token identity theory?", a:"If sound, it refutes type identity theory (since qualia can't be shown to be physical facts) — but token identity theory could still survive, since it doesn't claim ALL mental states are identical to brain states." },
+  { t:"objections", q:"What is the location problem? (extension)", a:"Brain states have a physical location, so mental states (if identical to brain states) should too. But we can't point to a specific brain location for a mental state like 'experiencing red' — suggesting mental and brain states aren't the same kind of thing." },
+  { t:"objections", q:"What does Leibniz's Mill argument show? (extension)", a:"If we could enlarge a brain to walk through it like a mill, we'd only find parts pushing on other parts — never anything explaining perception. So perception must be sought in a simple substance, not a machine." },
+  { t:"objections", q:"Outline Kripke's objection that identity theory violates Leibniz's Law. (extension)", a:"Identity theory treats mind-brain identity as discovered empirically (contingent), but genuine identity must be a necessary, logical relation, not an empirical one. Since neuroscience can only establish contingent correlations, it can never establish true identity — so both type and token identity theory are false." },
+
+  // --- Exam Practice ---
+  { t:"exam", q:"(3 marks) State what mind-brain identity theory claims about mental states.", a:"All mental states are identical to (ontologically reducible to) brain states, though 'mental state' and 'brain state' don't mean the same thing." },
+  { t:"exam", q:"(3 marks) How is an ontological reduction different from an analytic reduction?", a:"An ontological reduction reduces the nature of a thing to another (same reality, different meanings); an analytic reduction reduces the meaning of a term to others." },
+  { t:"exam", q:"(5 marks) Explain how mind-brain type identity theory has issues providing the type identities due to multiple realisability.", a:"Define multiple realisability, then set out Putnam's argument showing no mental state type can be identical to a specific physical state type." },
+  { t:"exam", q:"(5 marks) Explain how a dualist argument can be used to object to mind-brain type identity theory.", a:"Choose either the indivisibility or conceivability argument, set it out in full, then explain how it concludes mind and brain cannot be identical." },
+  { t:"exam", q:"(5 marks) Explain one similarity and one difference between mind-brain type identity theory and philosophical behaviourism.", a:"Similarity: both are physicalist theories reducing mental states to something physical. Difference: behaviourism gives an analytic reduction to behaviour; identity theory gives an ontological reduction to brain states." },
+  { t:"exam", q:"(12 marks) Explain mind-brain identity theory and the objection from Putnam that it has issues providing the type identities due to multiple realisability.", a:"Set out the core claim and ontological reduction in full, then explain Putnam's multiple realisability argument and its conclusion that type identity theory is false." },
+  { t:"exam", q:"(25 marks) Does mind-brain identity theory give the right account of mental states?", a:"A strong answer covers the theory's evidence and advantages, multiple realisability, dualist arguments, and the knowledge argument, evaluates which succeed, and reaches one clear, justified conclusion." },
+];
+
+let order = CARDS.map((_, i) => i);
+let current = 0;
+let activeTopic = "all";
+let flipped = false;
+
+// --- Storage wrapper: window.storage only exists inside Claude's interface.
+// Falls back to localStorage when opened as a standalone file. ---
+const DECK_ID = "identity_theory";
+const AppStorage = {
+  async set(key, value) {
+    if (window.storage && typeof window.storage.set === 'function') {
+      try { return await window.storage.set(key, value, false); } catch (e) { /* fall through */ }
+    }
+    localStorage.setItem('4ps_flash_' + key, value);
+    return true;
+  },
+  async get(key) {
+    if (window.storage && typeof window.storage.get === 'function') {
+      try { const r = await window.storage.get(key, false); if (r) return r; } catch (e) { /* fall through */ }
+    }
+    const v = localStorage.getItem('4ps_flash_' + key);
+    return v !== null ? { value: v } : null;
+  },
+};
+
+// --- Spaced repetition: simple Leitner-style boxes with increasing intervals ---
+const SR_INTERVALS_DAYS = [0, 1, 3, 7, 14, 30]; // box 0 = due immediately, box 5 = mastered
+let srEnabled = false;
+let srState = {}; // { [cardIndex]: { box: 0-5, due: <timestamp> } }
+
+function srKey(idx) { return `${DECK_ID}_card_${idx}`; }
+
+async function loadSrState() {
+  for (let i = 0; i < CARDS.length; i++) {
+    try {
+      const r = await AppStorage.get(srKey(i));
+      if (r && r.value) srState[i] = JSON.parse(r.value);
+    } catch (e) { /* not yet reviewed */ }
+  }
+}
+
+function saveSrCard(idx) {
+  AppStorage.set(srKey(idx), JSON.stringify(srState[idx]));
+}
+
+function isDue(idx) {
+  const s = srState[idx];
+  if (!s) return true; // never reviewed = due now
+  return Date.now() >= s.due;
+}
+
+function dueIndices() {
+  return order.filter(i => (activeTopic === "all" || CARDS[i].t === activeTopic) && isDue(i));
+}
+
+function gradeCard(idx, gotIt) {
+  const s = srState[idx] || { box: 0, due: Date.now() };
+  s.box = gotIt ? Math.min(s.box + 1, SR_INTERVALS_DAYS.length - 1) : 0;
+  s.due = Date.now() + SR_INTERVALS_DAYS[s.box] * 86400000;
+  srState[idx] = s;
+  saveSrCard(idx);
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  current = 0;
+  render();
+}
+
+const cardEl = document.getElementById('card');
+const qtext = document.getElementById('qtext');
+const atext = document.getElementById('atext');
+const tagFront = document.getElementById('tagFront');
+const tagBack = document.getElementById('tagBack');
+const sealFront = document.getElementById('sealFront');
+const sealBack = document.getElementById('sealBack');
+const progressLabel = document.getElementById('progressLabel');
+const progressFill = document.getElementById('progressFill');
+const topicLabel = document.getElementById('topicLabel');
+const filtersEl = document.getElementById('filters');
+
+function visibleIndices() {
+  if (srEnabled) return dueIndices();
+  return order.filter(i => activeTopic === "all" || CARDS[i].t === activeTopic);
+}
+
+function buildFilters() {
+  const allChip = document.createElement('button');
+  allChip.className = 'chip active';
+  allChip.innerHTML = '<span class="dot" style="background:#C9A227"></span> All topics';
+  allChip.onclick = () => setTopic('all', allChip);
+  filtersEl.appendChild(allChip);
+
+  Object.entries(TOPICS).forEach(([key, val]) => {
+    const chip = document.createElement('button');
+    chip.className = 'chip';
+    chip.style.color = val.color === "#2A2A2E" ? "#D9DCEE" : val.color;
+    chip.innerHTML = `<span class="dot" style="background:${val.color}"></span> ${val.label}`;
+    chip.onclick = () => setTopic(key, chip);
+    filtersEl.appendChild(chip);
+  });
+}
+
+function setTopic(key, chipEl) {
+  activeTopic = key;
+  document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+  chipEl.classList.add('active');
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+
+function render() {
+  const vis = visibleIndices();
+  const stage = document.querySelector('.stage');
+  const srEmpty = document.getElementById('srEmpty');
+
+  if (srEnabled && vis.length === 0) {
+    stage.style.display = 'none';
+    srEmpty.style.display = 'block';
+    return;
+  }
+  stage.style.display = '';
+  srEmpty.style.display = 'none';
+  if (vis.length === 0) return;
+
+  const idx = vis[current];
+  const card = CARDS[idx];
+  const topic = TOPICS[card.t];
+
+  qtext.textContent = card.q;
+  atext.textContent = card.a;
+  tagFront.textContent = topic.label;
+  tagBack.textContent = topic.label;
+  tagFront.style.background = topic.color;
+  tagBack.style.background = topic.color;
+  sealFront.style.background = topic.color;
+  sealBack.style.background = topic.color;
+
+  if (srEnabled) {
+    progressLabel.textContent = `${vis.length} due`;
+    progressFill.style.width = `${flipped ? 100 : 0}%`;
+  } else {
+    progressLabel.textContent = `${current + 1} / ${vis.length}`;
+    progressFill.style.width = `${((current + 1) / vis.length) * 100}%`;
+  }
+  topicLabel.textContent = activeTopic === "all" ? "All topics" : topic.label;
+
+  document.getElementById('prevBtn').disabled = current === 0;
+  document.getElementById('nextBtn').disabled = current === vis.length - 1;
+
+  const gradeRow = document.getElementById('gradeRow');
+  const mainControls = document.getElementById('mainControls');
+  if (srEnabled) {
+    gradeRow.classList.toggle('show', flipped);
+    mainControls.style.display = flipped ? 'none' : 'flex';
+  } else {
+    gradeRow.classList.remove('show');
+    mainControls.style.display = 'flex';
+  }
+}
+
+function flip() {
+  flipped = !flipped;
+  cardEl.classList.toggle('flipped', flipped);
+  if (srEnabled) render();
+}
+
+function next() {
+  const vis = visibleIndices();
+  if (current < vis.length - 1) {
+    current++;
+    flipped = false;
+    cardEl.classList.remove('flipped');
+    render();
+  }
+}
+function prev() {
+  if (current > 0) {
+    current--;
+    flipped = false;
+    cardEl.classList.remove('flipped');
+    render();
+  }
+}
+function shuffle() {
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+function resetOrder() {
+  order = CARDS.map((_, i) => i);
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+
+cardEl.addEventListener('click', flip);
+document.getElementById('flipBtn').addEventListener('click', flip);
+document.getElementById('nextBtn').addEventListener('click', next);
+document.getElementById('prevBtn').addEventListener('click', prev);
+document.getElementById('shuffleBtn').addEventListener('click', shuffle);
+document.getElementById('resetBtn').addEventListener('click', resetOrder);
+
+document.addEventListener('keydown', (e) => {
+  if (e.code === 'Space') { e.preventDefault(); flip(); }
+  if (e.code === 'ArrowRight') next();
+  if (e.code === 'ArrowLeft') prev();
+});
+
+document.getElementById('srToggle').addEventListener('click', () => {
+  srEnabled = !srEnabled;
+  document.getElementById('srToggle').classList.toggle('on', srEnabled);
+  document.getElementById('srStatus').textContent = srEnabled ? 'Reviewing due cards only' : '';
+  document.getElementById('filters').style.display = srEnabled ? 'none' : 'flex';
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+});
+
+document.getElementById('learningBtn').addEventListener('click', () => {
+  const vis = visibleIndices();
+  gradeCard(vis[current], false);
+});
+document.getElementById('gotItBtn').addEventListener('click', () => {
+  const vis = visibleIndices();
+  gradeCard(vis[current], true);
+});
+
+buildFilters();
+loadSrState().then(render);
+</script>
+</body>
+</html>

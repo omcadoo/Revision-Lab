@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eliminativism — Flashcards</title>
+<style>
+  :root{
+    --navy:#1B1F3B; --navy-deep:#12142C; --gold:#C9A227; --gold-lt:#E8D48A;
+    --wine:#7A2E3B; --teal:#2F6F6B; --forest:#3E6B4F; --charcoal:#2A2A2E;
+    --ivory:#FBF9F4; --paper:#F7F6F1; --line:#E4E1D8; --grey:#6B6B70;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--navy);
+    background-image:
+      radial-gradient(circle at 8% 10%, rgba(201,162,39,0.10), transparent 40%),
+      radial-gradient(circle at 92% 90%, rgba(122,46,59,0.18), transparent 45%);
+    min-height:100vh;
+    font-family: 'Calibri', 'Segoe UI', Arial, sans-serif;
+    color: var(--ivory);
+    display:flex; flex-direction:column; align-items:center;
+    padding: 28px 16px 40px;
+  }
+  .eyebrow{
+    font-size:12px; letter-spacing:3px; text-transform:uppercase;
+    color:var(--gold-lt); font-weight:700; margin-bottom:6px; text-align:center;
+  }
+  h1{
+    font-family: 'Cambria', 'Georgia', serif; font-size:30px; margin:0 0 4px;
+    text-align:center; font-weight:700; color:#FFFFFF;
+  }
+  .subtitle{
+    color:#A9AFCB; font-size:13.5px; text-align:center; margin-bottom:20px; font-style:italic;
+  }
+
+  .filters{
+    display:flex; flex-wrap:wrap; gap:8px; justify-content:center;
+    max-width:760px; margin-bottom:22px;
+  }
+  .chip{
+    border:1px solid rgba(255,255,255,0.18); background:rgba(255,255,255,0.04);
+    color:#D9DCEE; padding:7px 14px; border-radius:999px; font-size:12.5px;
+    cursor:pointer; transition:all .15s ease; font-weight:600;
+    display:flex; align-items:center; gap:6px;
+  }
+  .chip .dot{width:8px;height:8px;border-radius:50%;background:currentColor;}
+  .chip:hover{background:rgba(255,255,255,0.09);}
+  .chip.active{background:var(--gold); color:var(--navy-deep); border-color:var(--gold);}
+
+  .stage{ width:100%; max-width:600px; }
+
+  .progress-row{
+    display:flex; justify-content:space-between; align-items:center;
+    margin-bottom:12px; font-size:12px; color:#A9AFCB; letter-spacing:0.5px;
+  }
+  .progress-track{
+    flex:1; height:4px; background:rgba(255,255,255,0.12); border-radius:2px; margin:0 12px;
+    overflow:hidden;
+  }
+  .progress-fill{ height:100%; background:var(--gold); border-radius:2px; transition:width .25s ease; }
+
+  .card-wrap{ perspective: 1600px; margin-bottom:22px; }
+  .card{
+    position:relative; width:100%; height:340px;
+    transform-style:preserve-3d; transition:transform .55s cubic-bezier(.2,.8,.2,1);
+    cursor:pointer;
+  }
+  .card.flipped{ transform:rotateY(180deg); }
+  .face{
+    position:absolute; inset:0; backface-visibility:hidden;
+    border-radius:14px; padding:34px 30px;
+    display:flex; flex-direction:column;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  }
+  .face-front{
+    background: var(--paper);
+    border:1px solid var(--line);
+  }
+  .face-back{
+    background: var(--navy-deep);
+    transform:rotateY(180deg);
+    border:1px solid rgba(255,255,255,0.08);
+  }
+  .badge-row{ display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:18px;}
+  .topic-tag{
+    font-size:10.5px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase;
+    padding:5px 11px; border-radius:999px; color:#FFFFFF;
+  }
+  .seal{
+    width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+    font-family:'Cambria',serif; font-weight:700; font-size:13px; color:#FFFFFF; opacity:0.85;
+  }
+  .qmark{ font-family:'Cambria',serif; font-size:12px; color:var(--grey); letter-spacing:2px; text-transform:uppercase; margin-bottom:8px;}
+  .amark{ font-family:'Cambria',serif; font-size:12px; color:var(--gold-lt); letter-spacing:2px; text-transform:uppercase; margin-bottom:8px;}
+  .qtext{
+    font-family:'Cambria', Georgia, serif; font-size:22px; line-height:1.35; color:var(--navy);
+    flex:1; display:flex; align-items:center; font-weight:700;
+  }
+  .atext{
+    font-family:'Calibri', sans-serif; font-size:15.5px; line-height:1.5; color:#EDEBFA;
+    flex:1; display:flex; align-items:center;
+  }
+  .hint{
+    text-align:center; font-size:11.5px; color:var(--grey); margin-top:auto; letter-spacing:0.5px;
+  }
+  .hint-back{ text-align:center; font-size:11.5px; color:#8890B5; margin-top:auto; letter-spacing:0.5px; }
+
+  .controls{
+    display:flex; align-items:center; justify-content:center; gap:14px; margin-bottom:10px;
+  }
+  .btn{
+    background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.18);
+    color:#EDEBFA; padding:11px 20px; border-radius:10px; font-size:14px; cursor:pointer;
+    font-family:'Calibri',sans-serif; font-weight:600; transition:background .15s ease;
+    display:flex; align-items:center; gap:8px;
+  }
+  .btn:hover{ background:rgba(255,255,255,0.13); }
+  .btn.primary{ background:var(--gold); color:var(--navy-deep); border-color:var(--gold); }
+  .btn.primary:hover{ background:var(--gold-lt); }
+  .btn:disabled{ opacity:0.35; cursor:not-allowed; }
+  .btn-icon{ width:16px; height:16px; }
+
+  .secondary-row{ display:flex; justify-content:center; gap:10px; margin-top:4px; }
+  .link-btn{
+    background:none; border:none; color:#A9AFCB; font-size:12.5px; cursor:pointer;
+    text-decoration:underline; font-family:'Calibri',sans-serif;
+  }
+  .link-btn:hover{ color:#FFFFFF; }
+
+  footer{ margin-top:26px; font-size:11px; color:#7079A0; text-align:center; }
+
+  @media (max-width:480px){
+    .card{ height:390px; }
+    .qtext{ font-size:19px; }
+    h1{ font-size:24px; }
+  }
+
+  .sr-toggle-row{ display:flex; align-items:center; justify-content:center; gap:10px; margin-bottom:16px; }
+  .sr-toggle{ display:flex; align-items:center; gap:9px; padding:7px 13px; border-radius:20px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.14); cursor:pointer; transition:all .15s ease; }
+  .sr-toggle:hover{ background:rgba(255,255,255,0.1); }
+  .sr-toggle.on{ background:var(--gold); border-color:var(--gold); }
+  .sr-toggle-label{ font-size:12px; font-weight:700; color:#D9DCEE; }
+  .sr-toggle.on .sr-toggle-label{ color:var(--navy-deep); }
+  .sr-switch{ width:30px; height:17px; border-radius:10px; background:rgba(255,255,255,0.2); position:relative; transition:all .15s ease; }
+  .sr-toggle.on .sr-switch{ background:var(--navy-deep); }
+  .sr-knob{ width:13px; height:13px; border-radius:50%; background:#FFFFFF; position:absolute; top:2px; left:2px; transition:all .15s ease; }
+  .sr-toggle.on .sr-knob{ left:15px; }
+  .sr-status{ font-size:11.5px; color:#A9AFCB; letter-spacing:0.3px; }
+
+  .grade-row{ display:none; justify-content:center; gap:12px; margin-bottom:10px; }
+  .grade-row.show{ display:flex; }
+  .grade-btn{
+    padding:11px 22px; border-radius:10px; font-size:13.5px; font-weight:700; cursor:pointer;
+    font-family:'Calibri',sans-serif; border:1px solid transparent; transition:all .15s ease;
+  }
+  .grade-btn.learning{ background:rgba(122,46,59,0.25); color:#F0C6CC; border-color:rgba(122,46,59,0.5); }
+  .grade-btn.learning:hover{ background:rgba(122,46,59,0.4); }
+  .grade-btn.gotit{ background:rgba(47,111,107,0.3); color:#BFE8E2; border-color:rgba(47,111,107,0.55); }
+  .grade-btn.gotit:hover{ background:rgba(47,111,107,0.45); }
+
+  .sr-empty{ text-align:center; padding:50px 20px; color:#D9DCEE; }
+  .sr-empty h3{ font-family:'Cambria',serif; font-size:20px; margin-bottom:8px; color:#FFFFFF; }
+  .sr-empty p{ font-size:13.5px; color:#A9AFCB; line-height:1.5; }
+</style>
+</head>
+<body>
+
+  <div class="eyebrow">AQA A Level Philosophy &middot; Philosophy of Religion</div>
+  <h1>Eliminativism — Flashcards</h1>
+  <div class="subtitle">Click or tap a card to flip it. Use the filters to focus on one section.</div>
+
+  <div class="sr-toggle-row" id="srToggleRow">
+    <div class="sr-toggle" id="srToggle">
+      <span class="sr-toggle-label">Spaced Repetition</span>
+      <div class="sr-switch" id="srSwitch"><div class="sr-knob"></div></div>
+    </div>
+    <span class="sr-status" id="srStatus"></span>
+  </div>
+
+  <div class="filters" id="filters"></div>
+
+  <div class="stage">
+    <div class="progress-row">
+      <span id="progressLabel">1 / 42</span>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <span id="topicLabel">All topics</span>
+    </div>
+
+    <div class="card-wrap">
+      <div class="card" id="card">
+        <div class="face face-front">
+          <div class="badge-row">
+            <span class="topic-tag" id="tagFront">Key Terms</span>
+            <div class="seal" id="sealFront">?</div>
+          </div>
+          <div class="qmark">Question</div>
+          <div class="qtext" id="qtext">Loading…</div>
+          <div class="hint">Tap to reveal the answer</div>
+        </div>
+        <div class="face face-back">
+          <div class="badge-row">
+            <span class="topic-tag" id="tagBack">Key Terms</span>
+            <div class="seal" id="sealBack">✓</div>
+          </div>
+          <div class="amark">Answer</div>
+          <div class="atext" id="atext">Loading…</div>
+          <div class="hint-back">Tap to flip back</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls" id="mainControls">
+      <button class="btn" id="prevBtn" aria-label="Previous card">&larr; Prev</button>
+      <button class="btn primary" id="flipBtn">Flip card</button>
+      <button class="btn" id="nextBtn" aria-label="Next card">Next &rarr;</button>
+    </div>
+    <div class="grade-row" id="gradeRow">
+      <button class="grade-btn learning" id="learningBtn">Still Learning</button>
+      <button class="grade-btn gotit" id="gotItBtn">Got It</button>
+    </div>
+    <div class="secondary-row">
+      <button class="link-btn" id="shuffleBtn">Shuffle deck</button>
+      <button class="link-btn" id="resetBtn">Reset order</button>
+    </div>
+  </div>
+
+  <div class="sr-empty" id="srEmpty" style="display:none;">
+    <h3>All caught up</h3>
+    <p>No cards are due for review right now.<br>Come back later, or turn off Spaced Repetition to browse the full deck.</p>
+  </div>
+
+  <footer>Eliminativism &middot; Metaphysics of Religion &middot; Godalming College</footer>
+
+<script>
+const TOPICS = {
+  terms:    { label: "Key Terms",     color: "#1B1F3B" },
+  case:     { label: "The Case for Elimination", color: "#7A2E3B" },
+  certainty: { label: "Certainty & Best Hypothesis", color: "#2F6F6B" },
+  refutation: { label: "Self-Refutation", color: "#3E6B4F" },
+  exam:     { label: "Exam Practice", color: "#2A2A2E" },
+};
+
+const CARDS = [
+  // --- Key Terms ---
+  { t:"terms", q:"What does eliminative materialism claim about mental states?", a:"Some or all common-sense (folk-psychological) mental states/properties do not exist, and our common-sense understanding is radically mistaken and should be eliminated in favour of neuroscience." },
+  { t:"terms", q:"What is folk psychology?", a:"An ordinary understanding of the mind that develops among ordinary people without special education — e.g. 'the mind', emotions, free will, intentionality, qualia, thoughts, beliefs, and desires." },
+  { t:"terms", q:"What are the three features of folk psychology?", a:"It's an ordinary understanding of the mind; it posits the existence of mental states; and it enables the prediction and explanation of human behaviour." },
+  { t:"terms", q:"What is a scientific hypothesis, and what makes a good one?", a:"A claim about some empirical state of affairs, often abductive. A good one has simplicity, accuracy, plausibility, scope, and coherence." },
+  { t:"terms", q:"How does elimination differ from an analytic or ontological reduction?", a:"Eliminativists engage in neither. Both reductions would acknowledge mental states exist in some form; eliminativists deny mental states exist at all, so there's nothing left to reduce." },
+  { t:"terms", q:"What does it mean for something to be self-refuting?", a:"To demonstrate itself to be false — often a logical impossibility, but sometimes an idea proves itself wrong in some other sense." },
+
+  // --- The Case for Elimination ---
+  { t:"case", q:"Give Paul Churchland's three reasons why folk psychology is a poor hypothesis.", a:"(1) Poor predictive/explanatory power — doesn't explain sleep, learning, mental illness. (2) Little progress — still using Ancient Greek concepts. (3) Incompatible with science — posits unverifiable, private, likely non-physical states." },
+  { t:"case", q:"Outline Patricia Churchland's caloric fluid analogy.", a:"Caloric fluid was hypothesised to explain heat; Sir Benjamin Thompson tested it (hot objects should gain weight — they didn't), so it was eliminated and replaced by kinetic energy. Folk psychology, the Churchlands argue, is similarly a poor hypothesis due for elimination." },
+  { t:"case", q:"How does the caloric fluid example differ from the water/H2O example?", a:"Water was REDUCED to H2O (both terms still refer to something real). Caloric fluid was ELIMINATED (we no longer think caloric fluid exists at all) — the Churchlands argue folk psychology is more like caloric fluid." },
+  { t:"case", q:"What are the strengths of eliminative materialism?", a:"The explanatory power of neuroscience, the weakness of folk psychology, coherence with science, precedent of past eliminated concepts, and avoiding all dualist issues (location, interaction, other minds, qualia)." },
+  { t:"case", q:"What other concepts might one be an eliminativist about?", a:"Moral properties (error theory), God (atheism), or a mind-independent physical world (idealism) — eliminativism about any of these denies the existence of the relevant thing entirely." },
+
+  // --- Certainty & Best Hypothesis ---
+  { t:"certainty", q:"Outline the objection that certainty about our mental states takes priority.", a:"P1: I know through introspection that my mind and its mental states exist. P2: this knowledge survives radical doubt, unlike science. C1: therefore claims from science (eliminativism) can't cast doubt on my mind, and we're not justified in eliminating mental states." },
+  { t:"certainty", q:"How might an eliminativist respond to the certainty objection?", a:"This mischaracterises eliminativism — it doesn't deny psychological phenomena occur, only their folk-psychological CHARACTERISATION and EXPLANATION. Neuroscience will better explain the phenomena of thinking." },
+  { t:"certainty", q:"How might someone defend folk psychology's predictive/explanatory power?", a:"It's not trying to explain sleep or memory — it's excellent at predicting/explaining behaviour via intended choice (if I know what you want, I can predict what you'll do)." },
+  { t:"certainty", q:"How do the Churchlands reply to the defence of folk psychology's predictive power?", a:"We need one unified theory explaining mental and physical life together. Neuroscience may eventually explain behaviour too; the reverse (folk psychology explaining what neuroscience can) is far less likely." },
+  { t:"certainty", q:"How might someone defend folk psychology against the 'little progress' criticism?", a:"We now have concepts like the subconscious mind that the Ancient Greeks lacked — progress has occurred, even if gradual." },
+  { t:"certainty", q:"How might someone defend folk psychology against the 'incompatible with science' criticism?", a:"It's not compatible with physicalist science NOW, but this may not always be the case — folk psychology remains better than neuroscience at explaining human behaviour for the time being, and Chalmers' hard problem shows physicalism itself struggles here." },
+
+  // --- Self-Refutation ---
+  { t:"refutation", q:"Outline the self-refutation objection to eliminative materialism.", a:"P1: belief is a mental state (folk psychology). P2: eliminativism asserts folk psychology is false. P3: assertions express belief. C1-2: so eliminativism believes belief isn't a genuine mental state. P4: this is contradictory — using folk psychology to argue folk psychology is false. C3: eliminativism is self-refuting." },
+  { t:"refutation", q:"How might an eliminativist respond to the self-refutation objection?", a:"By arguing it begs the question — assuming mental states exist to make the objection work. Eliminativists don't deny we experience phenomena like 'having a belief' — they deny that mental-state language is the best explanation of it." },
+  { t:"refutation", q:"What is 'begging the question'?", a:"A formal logical fallacy where one assumes as true, in the premises, what one is trying to prove false in the conclusion — resulting in an invalid, fallacious argument." },
+  { t:"refutation", q:"What is the weakness of the eliminativist's 'begging the question' response?", a:"It doesn't propose an alternative explanation for folk-psychological concepts — at best, it promises one in the future, which is a position of faith. Since folk psychology is our only comprehensive explanation, we may not be justified in eliminating it yet." },
+
+  // --- Exam Practice ---
+  { t:"exam", q:"(3 marks) State what eliminative materialism claims about mental states.", a:"That some or all folk-psychological mental states do not exist, and folk psychology (a poor scientific hypothesis) should be eliminated in favour of neuroscience." },
+  { t:"exam", q:"(3 marks) What is folk-psychology?", a:"The ordinary, everyday concepts (beliefs, desires, emotions, qualia) used by non-specialists to understand and talk about the mind." },
+  { t:"exam", q:"(5 marks) Explain why the good predictive and explanatory power of folk-psychology is an issue for eliminative materialism.", a:"If folk psychology successfully predicts and explains behaviour (better than neuroscience currently can), this undermines the claim that it's a poor hypothesis that should be eliminated." },
+  { t:"exam", q:"(5 marks) Explain the three reasons why Paul Churchland claims folk-psychology is a poor hypothesis.", a:"Poor predictive/explanatory power, little progress in thousands of years, and incompatibility with physicalist science — set out each with an example." },
+  { t:"exam", q:"(12 marks) Outline eliminative materialism and explain the issue that our certainty about the existence of our mental states takes priority over other considerations. (2021)", a:"Set out the core eliminativist claim, then present the cogito-based certainty argument and its conclusion that we aren't justified in eliminating mental states." },
+  { t:"exam", q:"(12 marks) Explain eliminative materialism and explain how it can be argued that it is self-refuting as a theory. (2025)", a:"Set out the core eliminativist claim, then present the self-refutation argument showing eliminativism must use folk-psychological concepts (belief, assertion) to deny folk psychology." },
+  { t:"exam", q:"(25 marks) To what extent is eliminative materialism correct?", a:"A strong answer covers the case for elimination (poor hypothesis, caloric fluid), and the certainty, best hypothesis, and self-refutation objections, evaluates which succeed, and reaches one clear, justified conclusion." },
+];
+
+let order = CARDS.map((_, i) => i);
+let current = 0;
+let activeTopic = "all";
+let flipped = false;
+
+// --- Storage wrapper: window.storage only exists inside Claude's interface.
+// Falls back to localStorage when opened as a standalone file. ---
+const DECK_ID = "eliminativism";
+const AppStorage = {
+  async set(key, value) {
+    if (window.storage && typeof window.storage.set === 'function') {
+      try { return await window.storage.set(key, value, false); } catch (e) { /* fall through */ }
+    }
+    localStorage.setItem('4ps_flash_' + key, value);
+    return true;
+  },
+  async get(key) {
+    if (window.storage && typeof window.storage.get === 'function') {
+      try { const r = await window.storage.get(key, false); if (r) return r; } catch (e) { /* fall through */ }
+    }
+    const v = localStorage.getItem('4ps_flash_' + key);
+    return v !== null ? { value: v } : null;
+  },
+};
+
+// --- Spaced repetition: simple Leitner-style boxes with increasing intervals ---
+const SR_INTERVALS_DAYS = [0, 1, 3, 7, 14, 30]; // box 0 = due immediately, box 5 = mastered
+let srEnabled = false;
+let srState = {}; // { [cardIndex]: { box: 0-5, due: <timestamp> } }
+
+function srKey(idx) { return `${DECK_ID}_card_${idx}`; }
+
+async function loadSrState() {
+  for (let i = 0; i < CARDS.length; i++) {
+    try {
+      const r = await AppStorage.get(srKey(i));
+      if (r && r.value) srState[i] = JSON.parse(r.value);
+    } catch (e) { /* not yet reviewed */ }
+  }
+}
+
+function saveSrCard(idx) {
+  AppStorage.set(srKey(idx), JSON.stringify(srState[idx]));
+}
+
+function isDue(idx) {
+  const s = srState[idx];
+  if (!s) return true; // never reviewed = due now
+  return Date.now() >= s.due;
+}
+
+function dueIndices() {
+  return order.filter(i => (activeTopic === "all" || CARDS[i].t === activeTopic) && isDue(i));
+}
+
+function gradeCard(idx, gotIt) {
+  const s = srState[idx] || { box: 0, due: Date.now() };
+  s.box = gotIt ? Math.min(s.box + 1, SR_INTERVALS_DAYS.length - 1) : 0;
+  s.due = Date.now() + SR_INTERVALS_DAYS[s.box] * 86400000;
+  srState[idx] = s;
+  saveSrCard(idx);
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  current = 0;
+  render();
+}
+
+const cardEl = document.getElementById('card');
+const qtext = document.getElementById('qtext');
+const atext = document.getElementById('atext');
+const tagFront = document.getElementById('tagFront');
+const tagBack = document.getElementById('tagBack');
+const sealFront = document.getElementById('sealFront');
+const sealBack = document.getElementById('sealBack');
+const progressLabel = document.getElementById('progressLabel');
+const progressFill = document.getElementById('progressFill');
+const topicLabel = document.getElementById('topicLabel');
+const filtersEl = document.getElementById('filters');
+
+function visibleIndices() {
+  if (srEnabled) return dueIndices();
+  return order.filter(i => activeTopic === "all" || CARDS[i].t === activeTopic);
+}
+
+function buildFilters() {
+  const allChip = document.createElement('button');
+  allChip.className = 'chip active';
+  allChip.innerHTML = '<span class="dot" style="background:#C9A227"></span> All topics';
+  allChip.onclick = () => setTopic('all', allChip);
+  filtersEl.appendChild(allChip);
+
+  Object.entries(TOPICS).forEach(([key, val]) => {
+    const chip = document.createElement('button');
+    chip.className = 'chip';
+    chip.style.color = val.color === "#2A2A2E" ? "#D9DCEE" : val.color;
+    chip.innerHTML = `<span class="dot" style="background:${val.color}"></span> ${val.label}`;
+    chip.onclick = () => setTopic(key, chip);
+    filtersEl.appendChild(chip);
+  });
+}
+
+function setTopic(key, chipEl) {
+  activeTopic = key;
+  document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+  chipEl.classList.add('active');
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+
+function render() {
+  const vis = visibleIndices();
+  const stage = document.querySelector('.stage');
+  const srEmpty = document.getElementById('srEmpty');
+
+  if (srEnabled && vis.length === 0) {
+    stage.style.display = 'none';
+    srEmpty.style.display = 'block';
+    return;
+  }
+  stage.style.display = '';
+  srEmpty.style.display = 'none';
+  if (vis.length === 0) return;
+
+  const idx = vis[current];
+  const card = CARDS[idx];
+  const topic = TOPICS[card.t];
+
+  qtext.textContent = card.q;
+  atext.textContent = card.a;
+  tagFront.textContent = topic.label;
+  tagBack.textContent = topic.label;
+  tagFront.style.background = topic.color;
+  tagBack.style.background = topic.color;
+  sealFront.style.background = topic.color;
+  sealBack.style.background = topic.color;
+
+  if (srEnabled) {
+    progressLabel.textContent = `${vis.length} due`;
+    progressFill.style.width = `${flipped ? 100 : 0}%`;
+  } else {
+    progressLabel.textContent = `${current + 1} / ${vis.length}`;
+    progressFill.style.width = `${((current + 1) / vis.length) * 100}%`;
+  }
+  topicLabel.textContent = activeTopic === "all" ? "All topics" : topic.label;
+
+  document.getElementById('prevBtn').disabled = current === 0;
+  document.getElementById('nextBtn').disabled = current === vis.length - 1;
+
+  const gradeRow = document.getElementById('gradeRow');
+  const mainControls = document.getElementById('mainControls');
+  if (srEnabled) {
+    gradeRow.classList.toggle('show', flipped);
+    mainControls.style.display = flipped ? 'none' : 'flex';
+  } else {
+    gradeRow.classList.remove('show');
+    mainControls.style.display = 'flex';
+  }
+}
+
+function flip() {
+  flipped = !flipped;
+  cardEl.classList.toggle('flipped', flipped);
+  if (srEnabled) render();
+}
+
+function next() {
+  const vis = visibleIndices();
+  if (current < vis.length - 1) {
+    current++;
+    flipped = false;
+    cardEl.classList.remove('flipped');
+    render();
+  }
+}
+function prev() {
+  if (current > 0) {
+    current--;
+    flipped = false;
+    cardEl.classList.remove('flipped');
+    render();
+  }
+}
+function shuffle() {
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+function resetOrder() {
+  order = CARDS.map((_, i) => i);
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+
+cardEl.addEventListener('click', flip);
+document.getElementById('flipBtn').addEventListener('click', flip);
+document.getElementById('nextBtn').addEventListener('click', next);
+document.getElementById('prevBtn').addEventListener('click', prev);
+document.getElementById('shuffleBtn').addEventListener('click', shuffle);
+document.getElementById('resetBtn').addEventListener('click', resetOrder);
+
+document.addEventListener('keydown', (e) => {
+  if (e.code === 'Space') { e.preventDefault(); flip(); }
+  if (e.code === 'ArrowRight') next();
+  if (e.code === 'ArrowLeft') prev();
+});
+
+document.getElementById('srToggle').addEventListener('click', () => {
+  srEnabled = !srEnabled;
+  document.getElementById('srToggle').classList.toggle('on', srEnabled);
+  document.getElementById('srStatus').textContent = srEnabled ? 'Reviewing due cards only' : '';
+  document.getElementById('filters').style.display = srEnabled ? 'none' : 'flex';
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+});
+
+document.getElementById('learningBtn').addEventListener('click', () => {
+  const vis = visibleIndices();
+  gradeCard(vis[current], false);
+});
+document.getElementById('gotItBtn').addEventListener('click', () => {
+  const vis = visibleIndices();
+  gradeCard(vis[current], true);
+});
+
+buildFilters();
+loadSrState().then(render);
+</script>
+</body>
+</html>

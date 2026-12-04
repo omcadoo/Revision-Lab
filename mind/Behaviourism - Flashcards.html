@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Behaviourism — Flashcards</title>
+<style>
+  :root{
+    --navy:#1B1F3B; --navy-deep:#12142C; --gold:#C9A227; --gold-lt:#E8D48A;
+    --wine:#7A2E3B; --teal:#2F6F6B; --forest:#3E6B4F; --charcoal:#2A2A2E;
+    --ivory:#FBF9F4; --paper:#F7F6F1; --line:#E4E1D8; --grey:#6B6B70;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--navy);
+    background-image:
+      radial-gradient(circle at 8% 10%, rgba(201,162,39,0.10), transparent 40%),
+      radial-gradient(circle at 92% 90%, rgba(122,46,59,0.18), transparent 45%);
+    min-height:100vh;
+    font-family: 'Calibri', 'Segoe UI', Arial, sans-serif;
+    color: var(--ivory);
+    display:flex; flex-direction:column; align-items:center;
+    padding: 28px 16px 40px;
+  }
+  .eyebrow{
+    font-size:12px; letter-spacing:3px; text-transform:uppercase;
+    color:var(--gold-lt); font-weight:700; margin-bottom:6px; text-align:center;
+  }
+  h1{
+    font-family: 'Cambria', 'Georgia', serif; font-size:30px; margin:0 0 4px;
+    text-align:center; font-weight:700; color:#FFFFFF;
+  }
+  .subtitle{
+    color:#A9AFCB; font-size:13.5px; text-align:center; margin-bottom:20px; font-style:italic;
+  }
+
+  .filters{
+    display:flex; flex-wrap:wrap; gap:8px; justify-content:center;
+    max-width:760px; margin-bottom:22px;
+  }
+  .chip{
+    border:1px solid rgba(255,255,255,0.18); background:rgba(255,255,255,0.04);
+    color:#D9DCEE; padding:7px 14px; border-radius:999px; font-size:12.5px;
+    cursor:pointer; transition:all .15s ease; font-weight:600;
+    display:flex; align-items:center; gap:6px;
+  }
+  .chip .dot{width:8px;height:8px;border-radius:50%;background:currentColor;}
+  .chip:hover{background:rgba(255,255,255,0.09);}
+  .chip.active{background:var(--gold); color:var(--navy-deep); border-color:var(--gold);}
+
+  .stage{ width:100%; max-width:600px; }
+
+  .progress-row{
+    display:flex; justify-content:space-between; align-items:center;
+    margin-bottom:12px; font-size:12px; color:#A9AFCB; letter-spacing:0.5px;
+  }
+  .progress-track{
+    flex:1; height:4px; background:rgba(255,255,255,0.12); border-radius:2px; margin:0 12px;
+    overflow:hidden;
+  }
+  .progress-fill{ height:100%; background:var(--gold); border-radius:2px; transition:width .25s ease; }
+
+  .card-wrap{ perspective: 1600px; margin-bottom:22px; }
+  .card{
+    position:relative; width:100%; height:340px;
+    transform-style:preserve-3d; transition:transform .55s cubic-bezier(.2,.8,.2,1);
+    cursor:pointer;
+  }
+  .card.flipped{ transform:rotateY(180deg); }
+  .face{
+    position:absolute; inset:0; backface-visibility:hidden;
+    border-radius:14px; padding:34px 30px;
+    display:flex; flex-direction:column;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  }
+  .face-front{
+    background: var(--paper);
+    border:1px solid var(--line);
+  }
+  .face-back{
+    background: var(--navy-deep);
+    transform:rotateY(180deg);
+    border:1px solid rgba(255,255,255,0.08);
+  }
+  .badge-row{ display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:18px;}
+  .topic-tag{
+    font-size:10.5px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase;
+    padding:5px 11px; border-radius:999px; color:#FFFFFF;
+  }
+  .seal{
+    width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+    font-family:'Cambria',serif; font-weight:700; font-size:13px; color:#FFFFFF; opacity:0.85;
+  }
+  .qmark{ font-family:'Cambria',serif; font-size:12px; color:var(--grey); letter-spacing:2px; text-transform:uppercase; margin-bottom:8px;}
+  .amark{ font-family:'Cambria',serif; font-size:12px; color:var(--gold-lt); letter-spacing:2px; text-transform:uppercase; margin-bottom:8px;}
+  .qtext{
+    font-family:'Cambria', Georgia, serif; font-size:22px; line-height:1.35; color:var(--navy);
+    flex:1; display:flex; align-items:center; font-weight:700;
+  }
+  .atext{
+    font-family:'Calibri', sans-serif; font-size:15.5px; line-height:1.5; color:#EDEBFA;
+    flex:1; display:flex; align-items:center;
+  }
+  .hint{
+    text-align:center; font-size:11.5px; color:var(--grey); margin-top:auto; letter-spacing:0.5px;
+  }
+  .hint-back{ text-align:center; font-size:11.5px; color:#8890B5; margin-top:auto; letter-spacing:0.5px; }
+
+  .controls{
+    display:flex; align-items:center; justify-content:center; gap:14px; margin-bottom:10px;
+  }
+  .btn{
+    background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.18);
+    color:#EDEBFA; padding:11px 20px; border-radius:10px; font-size:14px; cursor:pointer;
+    font-family:'Calibri',sans-serif; font-weight:600; transition:background .15s ease;
+    display:flex; align-items:center; gap:8px;
+  }
+  .btn:hover{ background:rgba(255,255,255,0.13); }
+  .btn.primary{ background:var(--gold); color:var(--navy-deep); border-color:var(--gold); }
+  .btn.primary:hover{ background:var(--gold-lt); }
+  .btn:disabled{ opacity:0.35; cursor:not-allowed; }
+  .btn-icon{ width:16px; height:16px; }
+
+  .secondary-row{ display:flex; justify-content:center; gap:10px; margin-top:4px; }
+  .link-btn{
+    background:none; border:none; color:#A9AFCB; font-size:12.5px; cursor:pointer;
+    text-decoration:underline; font-family:'Calibri',sans-serif;
+  }
+  .link-btn:hover{ color:#FFFFFF; }
+
+  footer{ margin-top:26px; font-size:11px; color:#7079A0; text-align:center; }
+
+  @media (max-width:480px){
+    .card{ height:390px; }
+    .qtext{ font-size:19px; }
+    h1{ font-size:24px; }
+  }
+
+  .sr-toggle-row{ display:flex; align-items:center; justify-content:center; gap:10px; margin-bottom:16px; }
+  .sr-toggle{ display:flex; align-items:center; gap:9px; padding:7px 13px; border-radius:20px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.14); cursor:pointer; transition:all .15s ease; }
+  .sr-toggle:hover{ background:rgba(255,255,255,0.1); }
+  .sr-toggle.on{ background:var(--gold); border-color:var(--gold); }
+  .sr-toggle-label{ font-size:12px; font-weight:700; color:#D9DCEE; }
+  .sr-toggle.on .sr-toggle-label{ color:var(--navy-deep); }
+  .sr-switch{ width:30px; height:17px; border-radius:10px; background:rgba(255,255,255,0.2); position:relative; transition:all .15s ease; }
+  .sr-toggle.on .sr-switch{ background:var(--navy-deep); }
+  .sr-knob{ width:13px; height:13px; border-radius:50%; background:#FFFFFF; position:absolute; top:2px; left:2px; transition:all .15s ease; }
+  .sr-toggle.on .sr-knob{ left:15px; }
+  .sr-status{ font-size:11.5px; color:#A9AFCB; letter-spacing:0.3px; }
+
+  .grade-row{ display:none; justify-content:center; gap:12px; margin-bottom:10px; }
+  .grade-row.show{ display:flex; }
+  .grade-btn{
+    padding:11px 22px; border-radius:10px; font-size:13.5px; font-weight:700; cursor:pointer;
+    font-family:'Calibri',sans-serif; border:1px solid transparent; transition:all .15s ease;
+  }
+  .grade-btn.learning{ background:rgba(122,46,59,0.25); color:#F0C6CC; border-color:rgba(122,46,59,0.5); }
+  .grade-btn.learning:hover{ background:rgba(122,46,59,0.4); }
+  .grade-btn.gotit{ background:rgba(47,111,107,0.3); color:#BFE8E2; border-color:rgba(47,111,107,0.55); }
+  .grade-btn.gotit:hover{ background:rgba(47,111,107,0.45); }
+
+  .sr-empty{ text-align:center; padding:50px 20px; color:#D9DCEE; }
+  .sr-empty h3{ font-family:'Cambria',serif; font-size:20px; margin-bottom:8px; color:#FFFFFF; }
+  .sr-empty p{ font-size:13.5px; color:#A9AFCB; line-height:1.5; }
+</style>
+</head>
+<body>
+
+  <div class="eyebrow">AQA A Level Philosophy &middot; Philosophy of Religion</div>
+  <h1>Behaviourism — Flashcards</h1>
+  <div class="subtitle">Click or tap a card to flip it. Use the filters to focus on one section.</div>
+
+  <div class="sr-toggle-row" id="srToggleRow">
+    <div class="sr-toggle" id="srToggle">
+      <span class="sr-toggle-label">Spaced Repetition</span>
+      <div class="sr-switch" id="srSwitch"><div class="sr-knob"></div></div>
+    </div>
+    <span class="sr-status" id="srStatus"></span>
+  </div>
+
+  <div class="filters" id="filters"></div>
+
+  <div class="stage">
+    <div class="progress-row">
+      <span id="progressLabel">1 / 42</span>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <span id="topicLabel">All topics</span>
+    </div>
+
+    <div class="card-wrap">
+      <div class="card" id="card">
+        <div class="face face-front">
+          <div class="badge-row">
+            <span class="topic-tag" id="tagFront">Key Terms</span>
+            <div class="seal" id="sealFront">?</div>
+          </div>
+          <div class="qmark">Question</div>
+          <div class="qtext" id="qtext">Loading…</div>
+          <div class="hint">Tap to reveal the answer</div>
+        </div>
+        <div class="face face-back">
+          <div class="badge-row">
+            <span class="topic-tag" id="tagBack">Key Terms</span>
+            <div class="seal" id="sealBack">✓</div>
+          </div>
+          <div class="amark">Answer</div>
+          <div class="atext" id="atext">Loading…</div>
+          <div class="hint-back">Tap to flip back</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls" id="mainControls">
+      <button class="btn" id="prevBtn" aria-label="Previous card">&larr; Prev</button>
+      <button class="btn primary" id="flipBtn">Flip card</button>
+      <button class="btn" id="nextBtn" aria-label="Next card">Next &rarr;</button>
+    </div>
+    <div class="grade-row" id="gradeRow">
+      <button class="grade-btn learning" id="learningBtn">Still Learning</button>
+      <button class="grade-btn gotit" id="gotItBtn">Got It</button>
+    </div>
+    <div class="secondary-row">
+      <button class="link-btn" id="shuffleBtn">Shuffle deck</button>
+      <button class="link-btn" id="resetBtn">Reset order</button>
+    </div>
+  </div>
+
+  <div class="sr-empty" id="srEmpty" style="display:none;">
+    <h3>All caught up</h3>
+    <p>No cards are due for review right now.<br>Come back later, or turn off Spaced Repetition to browse the full deck.</p>
+  </div>
+
+  <footer>Behaviourism &middot; Metaphysics of Religion &middot; Godalming College</footer>
+
+<script>
+const TOPICS = {
+  terms:    { label: "Key Terms",     color: "#1B1F3B" },
+  hard:     { label: "Hard Behaviourism", color: "#7A2E3B" },
+  soft:     { label: "Soft Behaviourism", color: "#2F6F6B" },
+  objections: { label: "Dualist & Distinctness Objections", color: "#3E6B4F" },
+  exam:     { label: "Exam Practice", color: "#2A2A2E" },
+};
+
+const CARDS = [
+  // --- Key Terms ---
+  { t:"terms", q:"What is physicalism?", a:"The claim there is only one kind of substance — matter and the physical forces that act on it. The mind is either completely reducible to the physical or supervenes on it." },
+  { t:"terms", q:"What is supervenience?", a:"A dependency relationship: (1) changes to B's properties cause changes to A's properties, and (2) two things with identical B properties can't have different A properties — e.g. a painting's aesthetic qualities supervene on its physical properties." },
+  { t:"terms", q:"What do behaviourists claim about mental states?", a:"That mental states can be understood in terms of behaviour — when we refer to a mental state, we mean all the associated behaviour, e.g. fear = screaming, saying you're afraid, rising blood pressure." },
+  { t:"terms", q:"What is an analytic reduction?", a:"A demonstration that the meaning of one term is the same as another — purely linguistic, e.g. 'a triangle' reduces to 'a shape with three sides'." },
+  { t:"terms", q:"What is logical positivism, and how does it lead to behaviourism?", a:"A 1920s movement aiming to eliminate metaphysics — anything not empirically or logically verifiable. Their verification principle held meaning requires logical or empirical verifiability, pushing philosophers toward defining the mind via publicly verifiable behaviour." },
+  { t:"terms", q:"What is the verification principle?", a:"Something is meaningful if and only if it is logically verifiable (analytically true) or empirically verifiable. Developed by the logical positivists; imported to the UK by A.J. Ayer." },
+  { t:"terms", q:"What are three advantages behaviourism has as a physicalist theory?", a:"It avoids the category mistake (mind isn't a separate category), solves the problem of other minds (just observe behaviour), and solves the interaction problem (only one substance exists)." },
+
+  // --- Hard Behaviourism ---
+  { t:"hard", q:"What is hard behaviourism?", a:"The claim that mental states are behavioural occurrences that can be translated completely, without loss of meaning, into the language of physics." },
+  { t:"hard", q:"What does Hempel mean by 'conditions of verification'?", a:"Each mental state has a finite list of behavioural occurrences (bodily, linguistic, neurological, physiological) that fully and completely translate its meaning — nothing is left over." },
+  { t:"hard", q:"Outline the circularity objection to hard behaviourism.", a:"A complete analytic reduction of fear ultimately has to refer to a mental state (knowing something is dangerous). If mental states can't be fully translated into a finite list, we can't demarcate one from another — the list is indeterminate or infinite, and the reduction fails." },
+  { t:"hard", q:"Outline the multiple realisability objection to hard behaviourism.", a:"The same behaviour can express different mental states, and the same mental state different behaviours (e.g. happiness as laughing OR crying). This means no definite list of verification conditions is possible for any mental state." },
+  { t:"hard", q:"What is the implication of multiple realisability for hard behaviourism?", a:"We can't provide a definite list of verification conditions — the list becomes indefinite, meaning all mental states would end up with the same (failed) analysis." },
+
+  // --- Soft Behaviourism ---
+  { t:"soft", q:"What is soft behaviourism?", a:"The claim that mental states are behavioural dispositions expressed in ordinary language — the reduction involves some loss of meaning and doesn't try to reduce to the language of physics." },
+  { t:"soft", q:"What is a behavioural disposition?", a:"A description of how we will or might behave given certain factors — like a glass being 'fragile' even when it's never dropped. This lets Ryle refer to potential, not just actual, behaviour." },
+  { t:"soft", q:"How does soft behaviourism respond to the circularity objection?", a:"It accepts some circularity — psychological statements are allowed in the analysis, and reductions are not claimed to be definite." },
+  { t:"soft", q:"How does soft behaviourism respond to the multiple realisability objection?", a:"It accepts this too — behavioural dispositions can express a given mental state differently in different people, so multiple realisability is built into the theory from the start." },
+  { t:"soft", q:"How does soft behaviourism respond to the asymmetry objection?", a:"Ryle claims we CAN have knowledge of others' minds — we can ask them and their report counts, even though in principle they could deceive us." },
+  { t:"soft", q:"What does asymmetry between self-knowledge and knowledge of others' minds mean?", a:"Self-knowledge is direct, non-inferential, certain, infallible, incorrigible and transparent (acquired through introspection). Knowledge of others' minds is indirect, inferred, uncertain, fallible, corrigible and non-transparent (from behavioural observation)." },
+  { t:"soft", q:"What is the implication of the asymmetry objection for behaviourism?", a:"If behaviourism were true, observing behaviour would give us the same direct access to others' minds as introspection gives to our own — but this asymmetry clearly exists, so behaviourism cannot be true." },
+
+  // --- Dualist & Distinctness Objections ---
+  { t:"objections", q:"How does Descartes' indivisibility argument pose an issue for behaviourism?", a:"If the mind is indivisible and the body divisible, they must be distinct substances — so the behaviourist can't be right that mental states are just behavioural states, since the mind is something totally distinct from behaviour." },
+  { t:"objections", q:"How does Descartes' conceivability argument pose an issue for behaviourism?", a:"We can conceive of a mental state as something beyond its behavioural expression — as cause and effect, there must be a cause (the mental state) distinct from the effect (the behaviour)." },
+  { t:"objections", q:"How might behaviourism respond to dualist arguments?", a:"Ryle would say Descartes makes a category mistake — there's nothing over and above observable behaviour. More broadly, behaviourists argue mental language only meaningfully refers to verifiable, behavioural states, not an unobservable inner mind." },
+  { t:"objections", q:"What is a Perfect Actor, and what does it show?", a:"A being who can express behaviour fully distinct from their actual mental state (e.g. crying while actually happy). This shows behaviour is not a sufficient condition for mental states." },
+  { t:"objections", q:"What is a Super-Spartan (Putnam), and what does it show?", a:"A being with the mental state of pain, conditioned to show absolutely no pain-related behaviour, even physiologically. This shows behaviour is not a necessary condition for mental states." },
+  { t:"objections", q:"How could behaviourism respond to the Perfect Actor and Super-Spartan?", a:"Ryle could say actors have a unique disposition to behave distinctly from their mental state. Hempel could argue some physiological/neurological state must relate to pain — but the Super-Spartan explicitly rules this out, so this response fails for hard behaviourism." },
+
+  // --- Exam Practice ---
+  { t:"exam", q:"(3 marks) What is hard behaviourism?", a:"The claim that mental states can be fully translated, without loss of meaning, into the language of physics via finite conditions of verification." },
+  { t:"exam", q:"(3 marks) What is soft behaviourism?", a:"The claim that mental states are behavioural dispositions, expressed in ordinary (not purely physical) language." },
+  { t:"exam", q:"(5 marks) Explain the view that hard behaviourists cannot satisfactorily define mental states due to multiple realisability.", a:"Define multiple realisability, then explain how it prevents a definite list of verification conditions for any given mental state." },
+  { t:"exam", q:"(5 marks) Explain why the asymmetry between self-knowledge and knowledge of others' minds is problematic for philosophical behaviourism.", a:"Set out the asymmetry (direct/certain vs indirect/uncertain), then explain why behaviourism predicts no such asymmetry should exist." },
+  { t:"exam", q:"(5 marks) Explain the issue that Super-Spartans pose for hard behaviourism.", a:"Define the Super-Spartan thought experiment, then explain how it shows behaviour isn't necessary for mental states, undermining hard behaviourism's translation claim." },
+  { t:"exam", q:"(5 marks) Explain the one difference and one similarity between hard and soft behaviourism.", a:"Difference: hard behaviourism reduces to the language of physics with definite verification conditions; soft behaviourism uses ordinary language and behavioural dispositions with indefinite translations. Similarity: both are physicalist and analytically reduce mental states to behaviour." },
+  { t:"exam", q:"(12 marks) Explain how the distinctness of mental states from behaviour poses a challenge to philosophical behaviourism.", a:"Set out the Perfect Actor and Super-Spartan thought experiments in full, showing behaviour is neither sufficient nor necessary for mental states, then consider behaviourist responses." },
+  { t:"exam", q:"(25 marks) Is philosophical behaviourism correct?", a:"A strong answer covers hard and soft behaviourism, the circularity, multiple realisability, and asymmetry objections, dualist arguments, and the distinctness of mental states, reaching one clear, justified conclusion." },
+];
+
+let order = CARDS.map((_, i) => i);
+let current = 0;
+let activeTopic = "all";
+let flipped = false;
+
+// --- Storage wrapper: window.storage only exists inside Claude's interface.
+// Falls back to localStorage when opened as a standalone file. ---
+const DECK_ID = "behaviourism";
+const AppStorage = {
+  async set(key, value) {
+    if (window.storage && typeof window.storage.set === 'function') {
+      try { return await window.storage.set(key, value, false); } catch (e) { /* fall through */ }
+    }
+    localStorage.setItem('4ps_flash_' + key, value);
+    return true;
+  },
+  async get(key) {
+    if (window.storage && typeof window.storage.get === 'function') {
+      try { const r = await window.storage.get(key, false); if (r) return r; } catch (e) { /* fall through */ }
+    }
+    const v = localStorage.getItem('4ps_flash_' + key);
+    return v !== null ? { value: v } : null;
+  },
+};
+
+// --- Spaced repetition: simple Leitner-style boxes with increasing intervals ---
+const SR_INTERVALS_DAYS = [0, 1, 3, 7, 14, 30]; // box 0 = due immediately, box 5 = mastered
+let srEnabled = false;
+let srState = {}; // { [cardIndex]: { box: 0-5, due: <timestamp> } }
+
+function srKey(idx) { return `${DECK_ID}_card_${idx}`; }
+
+async function loadSrState() {
+  for (let i = 0; i < CARDS.length; i++) {
+    try {
+      const r = await AppStorage.get(srKey(i));
+      if (r && r.value) srState[i] = JSON.parse(r.value);
+    } catch (e) { /* not yet reviewed */ }
+  }
+}
+
+function saveSrCard(idx) {
+  AppStorage.set(srKey(idx), JSON.stringify(srState[idx]));
+}
+
+function isDue(idx) {
+  const s = srState[idx];
+  if (!s) return true; // never reviewed = due now
+  return Date.now() >= s.due;
+}
+
+function dueIndices() {
+  return order.filter(i => (activeTopic === "all" || CARDS[i].t === activeTopic) && isDue(i));
+}
+
+function gradeCard(idx, gotIt) {
+  const s = srState[idx] || { box: 0, due: Date.now() };
+  s.box = gotIt ? Math.min(s.box + 1, SR_INTERVALS_DAYS.length - 1) : 0;
+  s.due = Date.now() + SR_INTERVALS_DAYS[s.box] * 86400000;
+  srState[idx] = s;
+  saveSrCard(idx);
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  current = 0;
+  render();
+}
+
+const cardEl = document.getElementById('card');
+const qtext = document.getElementById('qtext');
+const atext = document.getElementById('atext');
+const tagFront = document.getElementById('tagFront');
+const tagBack = document.getElementById('tagBack');
+const sealFront = document.getElementById('sealFront');
+const sealBack = document.getElementById('sealBack');
+const progressLabel = document.getElementById('progressLabel');
+const progressFill = document.getElementById('progressFill');
+const topicLabel = document.getElementById('topicLabel');
+const filtersEl = document.getElementById('filters');
+
+function visibleIndices() {
+  if (srEnabled) return dueIndices();
+  return order.filter(i => activeTopic === "all" || CARDS[i].t === activeTopic);
+}
+
+function buildFilters() {
+  const allChip = document.createElement('button');
+  allChip.className = 'chip active';
+  allChip.innerHTML = '<span class="dot" style="background:#C9A227"></span> All topics';
+  allChip.onclick = () => setTopic('all', allChip);
+  filtersEl.appendChild(allChip);
+
+  Object.entries(TOPICS).forEach(([key, val]) => {
+    const chip = document.createElement('button');
+    chip.className = 'chip';
+    chip.style.color = val.color === "#2A2A2E" ? "#D9DCEE" : val.color;
+    chip.innerHTML = `<span class="dot" style="background:${val.color}"></span> ${val.label}`;
+    chip.onclick = () => setTopic(key, chip);
+    filtersEl.appendChild(chip);
+  });
+}
+
+function setTopic(key, chipEl) {
+  activeTopic = key;
+  document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+  chipEl.classList.add('active');
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+
+function render() {
+  const vis = visibleIndices();
+  const stage = document.querySelector('.stage');
+  const srEmpty = document.getElementById('srEmpty');
+
+  if (srEnabled && vis.length === 0) {
+    stage.style.display = 'none';
+    srEmpty.style.display = 'block';
+    return;
+  }
+  stage.style.display = '';
+  srEmpty.style.display = 'none';
+  if (vis.length === 0) return;
+
+  const idx = vis[current];
+  const card = CARDS[idx];
+  const topic = TOPICS[card.t];
+
+  qtext.textContent = card.q;
+  atext.textContent = card.a;
+  tagFront.textContent = topic.label;
+  tagBack.textContent = topic.label;
+  tagFront.style.background = topic.color;
+  tagBack.style.background = topic.color;
+  sealFront.style.background = topic.color;
+  sealBack.style.background = topic.color;
+
+  if (srEnabled) {
+    progressLabel.textContent = `${vis.length} due`;
+    progressFill.style.width = `${flipped ? 100 : 0}%`;
+  } else {
+    progressLabel.textContent = `${current + 1} / ${vis.length}`;
+    progressFill.style.width = `${((current + 1) / vis.length) * 100}%`;
+  }
+  topicLabel.textContent = activeTopic === "all" ? "All topics" : topic.label;
+
+  document.getElementById('prevBtn').disabled = current === 0;
+  document.getElementById('nextBtn').disabled = current === vis.length - 1;
+
+  const gradeRow = document.getElementById('gradeRow');
+  const mainControls = document.getElementById('mainControls');
+  if (srEnabled) {
+    gradeRow.classList.toggle('show', flipped);
+    mainControls.style.display = flipped ? 'none' : 'flex';
+  } else {
+    gradeRow.classList.remove('show');
+    mainControls.style.display = 'flex';
+  }
+}
+
+function flip() {
+  flipped = !flipped;
+  cardEl.classList.toggle('flipped', flipped);
+  if (srEnabled) render();
+}
+
+function next() {
+  const vis = visibleIndices();
+  if (current < vis.length - 1) {
+    current++;
+    flipped = false;
+    cardEl.classList.remove('flipped');
+    render();
+  }
+}
+function prev() {
+  if (current > 0) {
+    current--;
+    flipped = false;
+    cardEl.classList.remove('flipped');
+    render();
+  }
+}
+function shuffle() {
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+function resetOrder() {
+  order = CARDS.map((_, i) => i);
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+
+cardEl.addEventListener('click', flip);
+document.getElementById('flipBtn').addEventListener('click', flip);
+document.getElementById('nextBtn').addEventListener('click', next);
+document.getElementById('prevBtn').addEventListener('click', prev);
+document.getElementById('shuffleBtn').addEventListener('click', shuffle);
+document.getElementById('resetBtn').addEventListener('click', resetOrder);
+
+document.addEventListener('keydown', (e) => {
+  if (e.code === 'Space') { e.preventDefault(); flip(); }
+  if (e.code === 'ArrowRight') next();
+  if (e.code === 'ArrowLeft') prev();
+});
+
+document.getElementById('srToggle').addEventListener('click', () => {
+  srEnabled = !srEnabled;
+  document.getElementById('srToggle').classList.toggle('on', srEnabled);
+  document.getElementById('srStatus').textContent = srEnabled ? 'Reviewing due cards only' : '';
+  document.getElementById('filters').style.display = srEnabled ? 'none' : 'flex';
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+});
+
+document.getElementById('learningBtn').addEventListener('click', () => {
+  const vis = visibleIndices();
+  gradeCard(vis[current], false);
+});
+document.getElementById('gotItBtn').addEventListener('click', () => {
+  const vis = visibleIndices();
+  gradeCard(vis[current], true);
+});
+
+buildFilters();
+loadSrState().then(render);
+</script>
+</body>
+</html>

@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Property Dualism — Flashcards</title>
+<style>
+  :root{
+    --navy:#1B1F3B; --navy-deep:#12142C; --gold:#C9A227; --gold-lt:#E8D48A;
+    --wine:#7A2E3B; --teal:#2F6F6B; --forest:#3E6B4F; --charcoal:#2A2A2E;
+    --ivory:#FBF9F4; --paper:#F7F6F1; --line:#E4E1D8; --grey:#6B6B70;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--navy);
+    background-image:
+      radial-gradient(circle at 8% 10%, rgba(201,162,39,0.10), transparent 40%),
+      radial-gradient(circle at 92% 90%, rgba(122,46,59,0.18), transparent 45%);
+    min-height:100vh;
+    font-family: 'Calibri', 'Segoe UI', Arial, sans-serif;
+    color: var(--ivory);
+    display:flex; flex-direction:column; align-items:center;
+    padding: 28px 16px 40px;
+  }
+  .eyebrow{
+    font-size:12px; letter-spacing:3px; text-transform:uppercase;
+    color:var(--gold-lt); font-weight:700; margin-bottom:6px; text-align:center;
+  }
+  h1{
+    font-family: 'Cambria', 'Georgia', serif; font-size:30px; margin:0 0 4px;
+    text-align:center; font-weight:700; color:#FFFFFF;
+  }
+  .subtitle{
+    color:#A9AFCB; font-size:13.5px; text-align:center; margin-bottom:20px; font-style:italic;
+  }
+
+  .filters{
+    display:flex; flex-wrap:wrap; gap:8px; justify-content:center;
+    max-width:760px; margin-bottom:22px;
+  }
+  .chip{
+    border:1px solid rgba(255,255,255,0.18); background:rgba(255,255,255,0.04);
+    color:#D9DCEE; padding:7px 14px; border-radius:999px; font-size:12.5px;
+    cursor:pointer; transition:all .15s ease; font-weight:600;
+    display:flex; align-items:center; gap:6px;
+  }
+  .chip .dot{width:8px;height:8px;border-radius:50%;background:currentColor;}
+  .chip:hover{background:rgba(255,255,255,0.09);}
+  .chip.active{background:var(--gold); color:var(--navy-deep); border-color:var(--gold);}
+
+  .stage{ width:100%; max-width:600px; }
+
+  .progress-row{
+    display:flex; justify-content:space-between; align-items:center;
+    margin-bottom:12px; font-size:12px; color:#A9AFCB; letter-spacing:0.5px;
+  }
+  .progress-track{
+    flex:1; height:4px; background:rgba(255,255,255,0.12); border-radius:2px; margin:0 12px;
+    overflow:hidden;
+  }
+  .progress-fill{ height:100%; background:var(--gold); border-radius:2px; transition:width .25s ease; }
+
+  .card-wrap{ perspective: 1600px; margin-bottom:22px; }
+  .card{
+    position:relative; width:100%; height:340px;
+    transform-style:preserve-3d; transition:transform .55s cubic-bezier(.2,.8,.2,1);
+    cursor:pointer;
+  }
+  .card.flipped{ transform:rotateY(180deg); }
+  .face{
+    position:absolute; inset:0; backface-visibility:hidden;
+    border-radius:14px; padding:34px 30px;
+    display:flex; flex-direction:column;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  }
+  .face-front{
+    background: var(--paper);
+    border:1px solid var(--line);
+  }
+  .face-back{
+    background: var(--navy-deep);
+    transform:rotateY(180deg);
+    border:1px solid rgba(255,255,255,0.08);
+  }
+  .badge-row{ display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:18px;}
+  .topic-tag{
+    font-size:10.5px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase;
+    padding:5px 11px; border-radius:999px; color:#FFFFFF;
+  }
+  .seal{
+    width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+    font-family:'Cambria',serif; font-weight:700; font-size:13px; color:#FFFFFF; opacity:0.85;
+  }
+  .qmark{ font-family:'Cambria',serif; font-size:12px; color:var(--grey); letter-spacing:2px; text-transform:uppercase; margin-bottom:8px;}
+  .amark{ font-family:'Cambria',serif; font-size:12px; color:var(--gold-lt); letter-spacing:2px; text-transform:uppercase; margin-bottom:8px;}
+  .qtext{
+    font-family:'Cambria', Georgia, serif; font-size:22px; line-height:1.35; color:var(--navy);
+    flex:1; display:flex; align-items:center; font-weight:700;
+  }
+  .atext{
+    font-family:'Calibri', sans-serif; font-size:15.5px; line-height:1.5; color:#EDEBFA;
+    flex:1; display:flex; align-items:center;
+  }
+  .hint{
+    text-align:center; font-size:11.5px; color:var(--grey); margin-top:auto; letter-spacing:0.5px;
+  }
+  .hint-back{ text-align:center; font-size:11.5px; color:#8890B5; margin-top:auto; letter-spacing:0.5px; }
+
+  .controls{
+    display:flex; align-items:center; justify-content:center; gap:14px; margin-bottom:10px;
+  }
+  .btn{
+    background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.18);
+    color:#EDEBFA; padding:11px 20px; border-radius:10px; font-size:14px; cursor:pointer;
+    font-family:'Calibri',sans-serif; font-weight:600; transition:background .15s ease;
+    display:flex; align-items:center; gap:8px;
+  }
+  .btn:hover{ background:rgba(255,255,255,0.13); }
+  .btn.primary{ background:var(--gold); color:var(--navy-deep); border-color:var(--gold); }
+  .btn.primary:hover{ background:var(--gold-lt); }
+  .btn:disabled{ opacity:0.35; cursor:not-allowed; }
+  .btn-icon{ width:16px; height:16px; }
+
+  .secondary-row{ display:flex; justify-content:center; gap:10px; margin-top:4px; }
+  .link-btn{
+    background:none; border:none; color:#A9AFCB; font-size:12.5px; cursor:pointer;
+    text-decoration:underline; font-family:'Calibri',sans-serif;
+  }
+  .link-btn:hover{ color:#FFFFFF; }
+
+  footer{ margin-top:26px; font-size:11px; color:#7079A0; text-align:center; }
+
+  @media (max-width:480px){
+    .card{ height:390px; }
+    .qtext{ font-size:19px; }
+    h1{ font-size:24px; }
+  }
+
+  .sr-toggle-row{ display:flex; align-items:center; justify-content:center; gap:10px; margin-bottom:16px; }
+  .sr-toggle{ display:flex; align-items:center; gap:9px; padding:7px 13px; border-radius:20px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.14); cursor:pointer; transition:all .15s ease; }
+  .sr-toggle:hover{ background:rgba(255,255,255,0.1); }
+  .sr-toggle.on{ background:var(--gold); border-color:var(--gold); }
+  .sr-toggle-label{ font-size:12px; font-weight:700; color:#D9DCEE; }
+  .sr-toggle.on .sr-toggle-label{ color:var(--navy-deep); }
+  .sr-switch{ width:30px; height:17px; border-radius:10px; background:rgba(255,255,255,0.2); position:relative; transition:all .15s ease; }
+  .sr-toggle.on .sr-switch{ background:var(--navy-deep); }
+  .sr-knob{ width:13px; height:13px; border-radius:50%; background:#FFFFFF; position:absolute; top:2px; left:2px; transition:all .15s ease; }
+  .sr-toggle.on .sr-knob{ left:15px; }
+  .sr-status{ font-size:11.5px; color:#A9AFCB; letter-spacing:0.3px; }
+
+  .grade-row{ display:none; justify-content:center; gap:12px; margin-bottom:10px; }
+  .grade-row.show{ display:flex; }
+  .grade-btn{
+    padding:11px 22px; border-radius:10px; font-size:13.5px; font-weight:700; cursor:pointer;
+    font-family:'Calibri',sans-serif; border:1px solid transparent; transition:all .15s ease;
+  }
+  .grade-btn.learning{ background:rgba(122,46,59,0.25); color:#F0C6CC; border-color:rgba(122,46,59,0.5); }
+  .grade-btn.learning:hover{ background:rgba(122,46,59,0.4); }
+  .grade-btn.gotit{ background:rgba(47,111,107,0.3); color:#BFE8E2; border-color:rgba(47,111,107,0.55); }
+  .grade-btn.gotit:hover{ background:rgba(47,111,107,0.45); }
+
+  .sr-empty{ text-align:center; padding:50px 20px; color:#D9DCEE; }
+  .sr-empty h3{ font-family:'Cambria',serif; font-size:20px; margin-bottom:8px; color:#FFFFFF; }
+  .sr-empty p{ font-size:13.5px; color:#A9AFCB; line-height:1.5; }
+</style>
+</head>
+<body>
+
+  <div class="eyebrow">AQA A Level Philosophy &middot; Philosophy of Religion</div>
+  <h1>Property Dualism — Flashcards</h1>
+  <div class="subtitle">Click or tap a card to flip it. Use the filters to focus on one section.</div>
+
+  <div class="sr-toggle-row" id="srToggleRow">
+    <div class="sr-toggle" id="srToggle">
+      <span class="sr-toggle-label">Spaced Repetition</span>
+      <div class="sr-switch" id="srSwitch"><div class="sr-knob"></div></div>
+    </div>
+    <span class="sr-status" id="srStatus"></span>
+  </div>
+
+  <div class="filters" id="filters"></div>
+
+  <div class="stage">
+    <div class="progress-row">
+      <span id="progressLabel">1 / 42</span>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <span id="topicLabel">All topics</span>
+    </div>
+
+    <div class="card-wrap">
+      <div class="card" id="card">
+        <div class="face face-front">
+          <div class="badge-row">
+            <span class="topic-tag" id="tagFront">Key Terms</span>
+            <div class="seal" id="sealFront">?</div>
+          </div>
+          <div class="qmark">Question</div>
+          <div class="qtext" id="qtext">Loading…</div>
+          <div class="hint">Tap to reveal the answer</div>
+        </div>
+        <div class="face face-back">
+          <div class="badge-row">
+            <span class="topic-tag" id="tagBack">Key Terms</span>
+            <div class="seal" id="sealBack">✓</div>
+          </div>
+          <div class="amark">Answer</div>
+          <div class="atext" id="atext">Loading…</div>
+          <div class="hint-back">Tap to flip back</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls" id="mainControls">
+      <button class="btn" id="prevBtn" aria-label="Previous card">&larr; Prev</button>
+      <button class="btn primary" id="flipBtn">Flip card</button>
+      <button class="btn" id="nextBtn" aria-label="Next card">Next &rarr;</button>
+    </div>
+    <div class="grade-row" id="gradeRow">
+      <button class="grade-btn learning" id="learningBtn">Still Learning</button>
+      <button class="grade-btn gotit" id="gotItBtn">Got It</button>
+    </div>
+    <div class="secondary-row">
+      <button class="link-btn" id="shuffleBtn">Shuffle deck</button>
+      <button class="link-btn" id="resetBtn">Reset order</button>
+    </div>
+  </div>
+
+  <div class="sr-empty" id="srEmpty" style="display:none;">
+    <h3>All caught up</h3>
+    <p>No cards are due for review right now.<br>Come back later, or turn off Spaced Repetition to browse the full deck.</p>
+  </div>
+
+  <footer>Property Dualism &middot; Metaphysics of Religion &middot; Godalming College</footer>
+
+<script>
+const TOPICS = {
+  terms:    { label: "Key Terms",     color: "#1B1F3B" },
+  knowledge: { label: "Knowledge Argument", color: "#7A2E3B" },
+  zombie:   { label: "Zombie Argument", color: "#2F6F6B" },
+  epiphenomenalism: { label: "Epiphenomenalism", color: "#3E6B4F" },
+  exam:     { label: "Exam Practice", color: "#2A2A2E" },
+};
+
+const CARDS = [
+  // --- Key Terms ---
+  { t:"terms", q:"What does property dualism claim about mental states?", a:"There exists one substance (the physical), which has two properties: physical and mental. At least some mental properties are neither reducible to nor supervenient upon physical properties." },
+  { t:"terms", q:"What is the difference between the psychological and phenomenal concepts of mind?", a:"The psychological concept looks at what the mind does and how we explain behaviour — science is good at this. The phenomenal concept is the subjective experience of mind — science has little to say here." },
+  { t:"terms", q:"What is the distinction between the easy and hard problems of consciousness?", a:"Easy problems are what science can or is capable of solving (e.g. how perception works). The hard problem is what science cannot currently solve, and perhaps never will — what consciousness is and how it arises." },
+  { t:"terms", q:"Outline the explanatory gap argument.", a:"P1: physicalist accounts explain at most structure and function (the easy problems). P2: this isn't sufficient to explain consciousness (the hard problem). C1: therefore no physicalist account can explain consciousness." },
+  { t:"terms", q:"What are qualia?", a:"The introspectively accessible subjective/phenomenal features of mental states — 'what it is like' to experience a given mental state." },
+  { t:"terms", q:"Why are qualia intrinsic and non-representational?", a:"Intrinsic: they can't be analysed in terms of anything else that causes them — they just are. Non-representational: unlike thoughts (which relate to and copy other things), qualia are nothing more than the subjective experience itself." },
+  { t:"terms", q:"What is significant about qualia for physicalism and functionalism?", a:"Both explain third-person, publicly observable behaviour well, but fail to capture the 'inner movie' of first-person subjective experience — what Chalmers calls the most fundamental thing about us." },
+  { t:"terms", q:"How does substance dualism differ from property dualism?", a:"Substance dualism holds there are two distinct substances (one non-physical); property dualism holds there is only one substance (physical), which has both physical and non-reducible mental properties." },
+  { t:"terms", q:"What is intentionality?", a:"A property of mental states where they are 'about' or represent something else — e.g. a belief is about the world being a certain way." },
+
+  // --- Knowledge Argument ---
+  { t:"knowledge", q:"What is propositional knowledge?", a:"Truth-apt beliefs — knowing-that; factual knowledge that something is or isn't the case, e.g. 'I know that Paris is the capital of France.'" },
+  { t:"knowledge", q:"Outline the 'Mary's Room' thought experiment.", a:"Mary is a scientist locked in a black-and-white room who knows all the physical facts about colour vision. She is released and sees red for the first time — she appears to gain new propositional knowledge: what it's like to see red." },
+  { t:"knowledge", q:"Outline the knowledge argument.", a:"P1: Mary knows all physical/functional facts about colour vision before release. P2: she gains a new phenomenal fact on release. C1: so there are non-physical facts. P3: physicalism claims there are only physical/functional facts. C2: therefore physicalism is false." },
+  { t:"knowledge", q:"What is ability knowledge, and how does it object to the knowledge argument?", a:"Ability knowledge is knowing-how (e.g. knowing how to ride a bike). The objection: Mary gains the ability to imagine/recognise colour, not new propositional knowledge — so P2 is false." },
+  { t:"knowledge", q:"What is acquaintance knowledge, and how does it object to the knowledge argument?", a:"Acquaintance knowledge is knowing-of, through direct awareness/experience. The objection: Mary gains direct awareness of colour, not new propositional knowledge — so P2 is false." },
+  { t:"knowledge", q:"How does Jackson respond to the ability and acquaintance knowledge objections?", a:"He accepts Mary gains both, but insists this doesn't rule out her also gaining propositional knowledge — she can gain all three, so P2 still stands." },
+  { t:"knowledge", q:"Outline the 'new knowledge of an old fact' objection.", a:"Like learning new things about a triangle (angle sums, sine/cosine rules) without changing what a triangle is, Mary gains a new concept of red (the phenomenal concept) without learning a new fact — she already knew the physical fact." },
+  { t:"knowledge", q:"How might an eliminativist or behaviourist develop the 'old fact' objection further?", a:"An eliminativist would say qualia is part of mistaken folk psychology, so Mary can't gain knowledge of it at all. A behaviourist might say Mary learns a new way of talking about colour, but discovers no new facts or properties." },
+
+  // --- Zombie Argument ---
+  { t:"zombie", q:"What is a philosophical zombie?", a:"A being that is physically and functionally identical to a human, but lacks consciousness/qualia/phenomenal properties entirely." },
+  { t:"zombie", q:"Outline the zombie argument.", a:"If phenomenal properties reduced to physical ones, p-zombies would be metaphysically impossible. P-zombies are conceivable, and conceivable implies metaphysically possible, so p-zombies are metaphysically possible — meaning phenomenal properties are distinct from physical ones (Leibniz's Law), so physicalism is insufficient." },
+  { t:"zombie", q:"Why might physicalists argue p-zombies are not conceivable?", a:"If physicalism is true, physical properties determine functional properties, so a physical duplicate is a functional duplicate too — and would therefore have consciousness, since consciousness just is something physical." },
+  { t:"zombie", q:"Define logical, physical, and metaphysical possibility.", a:"Logical: not self-contradictory. Physical: possible given the laws of physics. Metaphysical: possible given a thing's real nature/identity (e.g. water is H2O, not CO2)." },
+  { t:"zombie", q:"How might something be conceivable but not metaphysically possible?", a:"Conceivability is judged a priori; metaphysical possibility depends on a thing's actual nature, sometimes discovered a posteriori. It's conceivable water isn't H2O, but since it IS H2O, it's metaphysically impossible for it not to be." },
+  { t:"zombie", q:"What is the implication of 'conceivable ≠ possible' for the zombie argument?", a:"Even if p-zombies are conceivable, this doesn't mean they're metaphysically possible — mental properties might still be identical to or reducible to physical properties after all." },
+  { t:"zombie", q:"How does 'metaphysically possible tells us nothing about the actual world' undermine the zombie argument?", a:"Metaphysical possibility only shows something MAY be some other thing — it doesn't rule anything out. The zombie argument would need to show mind being physical is metaphysically impossible, but it doesn't achieve this." },
+
+  // --- Epiphenomenalism ---
+  { t:"epiphenomenalism", q:"What is epiphenomenalist dualism?", a:"The view that mental and physical properties exist but do not causally interact — mental properties lack causal power, like the superfluous steam from a steam train." },
+  { t:"epiphenomenalism", q:"What is the difference between interactionist and epiphenomenalist dualism?", a:"Interactionists hold mental states have causal power (the physical world isn't causally closed). Epiphenomenalists hold mental states lack causal power (the physical world IS causally closed) — so the interaction problem isn't an issue for them." },
+  { t:"epiphenomenalism", q:"Outline how introspective self-knowledge challenges epiphenomenalism.", a:"P1: if epiphenomenalism is true, mental states have no causal effects. P2: without causal effects, introspective self-knowledge is impossible. P3: I have introspective self-knowledge. C1: therefore epiphenomenalism is false." },
+  { t:"epiphenomenalism", q:"How could an epiphenomenalist respond to the introspective self-knowledge challenge?", a:"Phenomenal properties (qualia) might lack causal power, while psychological properties (like intentionality) don't. Alternatively, knowledge of our mental states might result from physical processes — though this risks its own interaction problem." },
+  { t:"epiphenomenalism", q:"How does phenomenology challenge epiphenomenalism?", a:"Mental states appear to cause behaviour, be caused by behaviour, and causally affect other mental states — epiphenomenalism can't account for this, making it at least counter-intuitive and likely false." },
+  { t:"epiphenomenalism", q:"How does evolution via natural selection challenge epiphenomenalism?", a:"If mental states had no causal power, it's hard to see what survival/reproductive benefit consciousness would bring. Since evolution is likely true, epiphenomenalism is likely false." },
+  { t:"epiphenomenalism", q:"How does Chalmers respond to the phenomenology and evolution challenges?", a:"He doesn't claim all mental states are epiphenomenal — only phenomenal properties (qualia) are. Psychological properties like intentionality are not epiphenomenal and do have causal power, explaining behaviour and survival." },
+
+  // --- Exam Practice ---
+  { t:"exam", q:"(3 marks) What are phenomenal properties?", a:"Properties of mental states corresponding to subjective experience — 'what it is like' to be in that state, e.g. qualia." },
+  { t:"exam", q:"(5 marks) Explain the knowledge argument in support of property dualism.", a:"Set out the Mary's Room thought experiment and the premises concluding that physicalism is an insufficient account of mental states." },
+  { t:"exam", q:"(5 marks) Explain the zombie argument for property dualism.", a:"Define a philosophical zombie, then set out the premises moving from conceivability to metaphysical possibility to the conclusion that phenomenal properties are distinct from physical ones." },
+  { t:"exam", q:"(5 marks) Explain how natural selection poses a challenge for epiphenomenalist dualism.", a:"If mental states have no causal power, it's unclear what evolutionary benefit they'd provide — since evolution is well-supported, this counts against epiphenomenalism." },
+  { t:"exam", q:"(12 marks) Explain the 'knowledge/Mary' argument and the response that Mary gains acquaintance knowledge rather than propositional knowledge.", a:"Set out the knowledge argument in full, then explain acquaintance knowledge and Jackson's response that Mary can gain both acquaintance and propositional knowledge." },
+  { t:"exam", q:"(12 marks) Outline epiphenomenalist dualism and explain the challenge posed by introspective self-knowledge.", a:"Define epiphenomenalism and contrast it with interactionism, then set out the introspective self-knowledge argument against it." },
+  { t:"exam", q:"(25 marks) Can a property dualist account of mental states be successfully defended?", a:"A strong answer covers the knowledge argument, the zombie argument, and epiphenomenalism, weighs each against its strongest objections, and reaches one clear, justified conclusion." },
+];
+
+let order = CARDS.map((_, i) => i);
+let current = 0;
+let activeTopic = "all";
+let flipped = false;
+
+// --- Storage wrapper: window.storage only exists inside Claude's interface.
+// Falls back to localStorage when opened as a standalone file. ---
+const DECK_ID = "property_dualism";
+const AppStorage = {
+  async set(key, value) {
+    if (window.storage && typeof window.storage.set === 'function') {
+      try { return await window.storage.set(key, value, false); } catch (e) { /* fall through */ }
+    }
+    localStorage.setItem('4ps_flash_' + key, value);
+    return true;
+  },
+  async get(key) {
+    if (window.storage && typeof window.storage.get === 'function') {
+      try { const r = await window.storage.get(key, false); if (r) return r; } catch (e) { /* fall through */ }
+    }
+    const v = localStorage.getItem('4ps_flash_' + key);
+    return v !== null ? { value: v } : null;
+  },
+};
+
+// --- Spaced repetition: simple Leitner-style boxes with increasing intervals ---
+const SR_INTERVALS_DAYS = [0, 1, 3, 7, 14, 30]; // box 0 = due immediately, box 5 = mastered
+let srEnabled = false;
+let srState = {}; // { [cardIndex]: { box: 0-5, due: <timestamp> } }
+
+function srKey(idx) { return `${DECK_ID}_card_${idx}`; }
+
+async function loadSrState() {
+  for (let i = 0; i < CARDS.length; i++) {
+    try {
+      const r = await AppStorage.get(srKey(i));
+      if (r && r.value) srState[i] = JSON.parse(r.value);
+    } catch (e) { /* not yet reviewed */ }
+  }
+}
+
+function saveSrCard(idx) {
+  AppStorage.set(srKey(idx), JSON.stringify(srState[idx]));
+}
+
+function isDue(idx) {
+  const s = srState[idx];
+  if (!s) return true; // never reviewed = due now
+  return Date.now() >= s.due;
+}
+
+function dueIndices() {
+  return order.filter(i => (activeTopic === "all" || CARDS[i].t === activeTopic) && isDue(i));
+}
+
+function gradeCard(idx, gotIt) {
+  const s = srState[idx] || { box: 0, due: Date.now() };
+  s.box = gotIt ? Math.min(s.box + 1, SR_INTERVALS_DAYS.length - 1) : 0;
+  s.due = Date.now() + SR_INTERVALS_DAYS[s.box] * 86400000;
+  srState[idx] = s;
+  saveSrCard(idx);
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  current = 0;
+  render();
+}
+
+const cardEl = document.getElementById('card');
+const qtext = document.getElementById('qtext');
+const atext = document.getElementById('atext');
+const tagFront = document.getElementById('tagFront');
+const tagBack = document.getElementById('tagBack');
+const sealFront = document.getElementById('sealFront');
+const sealBack = document.getElementById('sealBack');
+const progressLabel = document.getElementById('progressLabel');
+const progressFill = document.getElementById('progressFill');
+const topicLabel = document.getElementById('topicLabel');
+const filtersEl = document.getElementById('filters');
+
+function visibleIndices() {
+  if (srEnabled) return dueIndices();
+  return order.filter(i => activeTopic === "all" || CARDS[i].t === activeTopic);
+}
+
+function buildFilters() {
+  const allChip = document.createElement('button');
+  allChip.className = 'chip active';
+  allChip.innerHTML = '<span class="dot" style="background:#C9A227"></span> All topics';
+  allChip.onclick = () => setTopic('all', allChip);
+  filtersEl.appendChild(allChip);
+
+  Object.entries(TOPICS).forEach(([key, val]) => {
+    const chip = document.createElement('button');
+    chip.className = 'chip';
+    chip.style.color = val.color === "#2A2A2E" ? "#D9DCEE" : val.color;
+    chip.innerHTML = `<span class="dot" style="background:${val.color}"></span> ${val.label}`;
+    chip.onclick = () => setTopic(key, chip);
+    filtersEl.appendChild(chip);
+  });
+}
+
+function setTopic(key, chipEl) {
+  activeTopic = key;
+  document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+  chipEl.classList.add('active');
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+
+function render() {
+  const vis = visibleIndices();
+  const stage = document.querySelector('.stage');
+  const srEmpty = document.getElementById('srEmpty');
+
+  if (srEnabled && vis.length === 0) {
+    stage.style.display = 'none';
+    srEmpty.style.display = 'block';
+    return;
+  }
+  stage.style.display = '';
+  srEmpty.style.display = 'none';
+  if (vis.length === 0) return;
+
+  const idx = vis[current];
+  const card = CARDS[idx];
+  const topic = TOPICS[card.t];
+
+  qtext.textContent = card.q;
+  atext.textContent = card.a;
+  tagFront.textContent = topic.label;
+  tagBack.textContent = topic.label;
+  tagFront.style.background = topic.color;
+  tagBack.style.background = topic.color;
+  sealFront.style.background = topic.color;
+  sealBack.style.background = topic.color;
+
+  if (srEnabled) {
+    progressLabel.textContent = `${vis.length} due`;
+    progressFill.style.width = `${flipped ? 100 : 0}%`;
+  } else {
+    progressLabel.textContent = `${current + 1} / ${vis.length}`;
+    progressFill.style.width = `${((current + 1) / vis.length) * 100}%`;
+  }
+  topicLabel.textContent = activeTopic === "all" ? "All topics" : topic.label;
+
+  document.getElementById('prevBtn').disabled = current === 0;
+  document.getElementById('nextBtn').disabled = current === vis.length - 1;
+
+  const gradeRow = document.getElementById('gradeRow');
+  const mainControls = document.getElementById('mainControls');
+  if (srEnabled) {
+    gradeRow.classList.toggle('show', flipped);
+    mainControls.style.display = flipped ? 'none' : 'flex';
+  } else {
+    gradeRow.classList.remove('show');
+    mainControls.style.display = 'flex';
+  }
+}
+
+function flip() {
+  flipped = !flipped;
+  cardEl.classList.toggle('flipped', flipped);
+  if (srEnabled) render();
+}
+
+function next() {
+  const vis = visibleIndices();
+  if (current < vis.length - 1) {
+    current++;
+    flipped = false;
+    cardEl.classList.remove('flipped');
+    render();
+  }
+}
+function prev() {
+  if (current > 0) {
+    current--;
+    flipped = false;
+    cardEl.classList.remove('flipped');
+    render();
+  }
+}
+function shuffle() {
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+function resetOrder() {
+  order = CARDS.map((_, i) => i);
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+
+cardEl.addEventListener('click', flip);
+document.getElementById('flipBtn').addEventListener('click', flip);
+document.getElementById('nextBtn').addEventListener('click', next);
+document.getElementById('prevBtn').addEventListener('click', prev);
+document.getElementById('shuffleBtn').addEventListener('click', shuffle);
+document.getElementById('resetBtn').addEventListener('click', resetOrder);
+
+document.addEventListener('keydown', (e) => {
+  if (e.code === 'Space') { e.preventDefault(); flip(); }
+  if (e.code === 'ArrowRight') next();
+  if (e.code === 'ArrowLeft') prev();
+});
+
+document.getElementById('srToggle').addEventListener('click', () => {
+  srEnabled = !srEnabled;
+  document.getElementById('srToggle').classList.toggle('on', srEnabled);
+  document.getElementById('srStatus').textContent = srEnabled ? 'Reviewing due cards only' : '';
+  document.getElementById('filters').style.display = srEnabled ? 'none' : 'flex';
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+});
+
+document.getElementById('learningBtn').addEventListener('click', () => {
+  const vis = visibleIndices();
+  gradeCard(vis[current], false);
+});
+document.getElementById('gotItBtn').addEventListener('click', () => {
+  const vis = visibleIndices();
+  gradeCard(vis[current], true);
+});
+
+buildFilters();
+loadSrState().then(render);
+</script>
+</body>
+</html>
