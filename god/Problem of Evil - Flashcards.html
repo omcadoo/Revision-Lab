@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Problem of Evil — Flashcards</title>
+<style>
+  :root{
+    --navy:#1B1F3B; --navy-deep:#12142C; --gold:#C9A227; --gold-lt:#E8D48A;
+    --wine:#7A2E3B; --teal:#2F6F6B; --forest:#3E6B4F; --charcoal:#2A2A2E;
+    --ivory:#FBF9F4; --paper:#F7F6F1; --line:#E4E1D8; --grey:#6B6B70;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--navy);
+    background-image:
+      radial-gradient(circle at 8% 10%, rgba(201,162,39,0.10), transparent 40%),
+      radial-gradient(circle at 92% 90%, rgba(122,46,59,0.18), transparent 45%);
+    min-height:100vh;
+    font-family: 'Calibri', 'Segoe UI', Arial, sans-serif;
+    color: var(--ivory);
+    display:flex; flex-direction:column; align-items:center;
+    padding: 28px 16px 40px;
+  }
+  .eyebrow{
+    font-size:12px; letter-spacing:3px; text-transform:uppercase;
+    color:var(--gold-lt); font-weight:700; margin-bottom:6px; text-align:center;
+  }
+  h1{
+    font-family: 'Cambria', 'Georgia', serif; font-size:30px; margin:0 0 4px;
+    text-align:center; font-weight:700; color:#FFFFFF;
+  }
+  .subtitle{
+    color:#A9AFCB; font-size:13.5px; text-align:center; margin-bottom:20px; font-style:italic;
+  }
+
+  .filters{
+    display:flex; flex-wrap:wrap; gap:8px; justify-content:center;
+    max-width:760px; margin-bottom:22px;
+  }
+  .chip{
+    border:1px solid rgba(255,255,255,0.18); background:rgba(255,255,255,0.04);
+    color:#D9DCEE; padding:7px 14px; border-radius:999px; font-size:12.5px;
+    cursor:pointer; transition:all .15s ease; font-weight:600;
+    display:flex; align-items:center; gap:6px;
+  }
+  .chip .dot{width:8px;height:8px;border-radius:50%;background:currentColor;}
+  .chip:hover{background:rgba(255,255,255,0.09);}
+  .chip.active{background:var(--gold); color:var(--navy-deep); border-color:var(--gold);}
+
+  .stage{ width:100%; max-width:600px; }
+
+  .progress-row{
+    display:flex; justify-content:space-between; align-items:center;
+    margin-bottom:12px; font-size:12px; color:#A9AFCB; letter-spacing:0.5px;
+  }
+  .progress-track{
+    flex:1; height:4px; background:rgba(255,255,255,0.12); border-radius:2px; margin:0 12px;
+    overflow:hidden;
+  }
+  .progress-fill{ height:100%; background:var(--gold); border-radius:2px; transition:width .25s ease; }
+
+  .card-wrap{ perspective: 1600px; margin-bottom:22px; }
+  .card{
+    position:relative; width:100%; height:340px;
+    transform-style:preserve-3d; transition:transform .55s cubic-bezier(.2,.8,.2,1);
+    cursor:pointer;
+  }
+  .card.flipped{ transform:rotateY(180deg); }
+  .face{
+    position:absolute; inset:0; backface-visibility:hidden;
+    border-radius:14px; padding:34px 30px;
+    display:flex; flex-direction:column;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  }
+  .face-front{
+    background: var(--paper);
+    border:1px solid var(--line);
+  }
+  .face-back{
+    background: var(--navy-deep);
+    transform:rotateY(180deg);
+    border:1px solid rgba(255,255,255,0.08);
+  }
+  .badge-row{ display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:18px;}
+  .topic-tag{
+    font-size:10.5px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase;
+    padding:5px 11px; border-radius:999px; color:#FFFFFF;
+  }
+  .seal{
+    width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+    font-family:'Cambria',serif; font-weight:700; font-size:13px; color:#FFFFFF; opacity:0.85;
+  }
+  .qmark{ font-family:'Cambria',serif; font-size:12px; color:var(--grey); letter-spacing:2px; text-transform:uppercase; margin-bottom:8px;}
+  .amark{ font-family:'Cambria',serif; font-size:12px; color:var(--gold-lt); letter-spacing:2px; text-transform:uppercase; margin-bottom:8px;}
+  .qtext{
+    font-family:'Cambria', Georgia, serif; font-size:22px; line-height:1.35; color:var(--navy);
+    flex:1; display:flex; align-items:center; font-weight:700;
+  }
+  .atext{
+    font-family:'Calibri', sans-serif; font-size:15.5px; line-height:1.5; color:#EDEBFA;
+    flex:1; display:flex; align-items:center;
+  }
+  .hint{
+    text-align:center; font-size:11.5px; color:var(--grey); margin-top:auto; letter-spacing:0.5px;
+  }
+  .hint-back{ text-align:center; font-size:11.5px; color:#8890B5; margin-top:auto; letter-spacing:0.5px; }
+
+  .controls{
+    display:flex; align-items:center; justify-content:center; gap:14px; margin-bottom:10px;
+  }
+  .btn{
+    background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.18);
+    color:#EDEBFA; padding:11px 20px; border-radius:10px; font-size:14px; cursor:pointer;
+    font-family:'Calibri',sans-serif; font-weight:600; transition:background .15s ease;
+    display:flex; align-items:center; gap:8px;
+  }
+  .btn:hover{ background:rgba(255,255,255,0.13); }
+  .btn.primary{ background:var(--gold); color:var(--navy-deep); border-color:var(--gold); }
+  .btn.primary:hover{ background:var(--gold-lt); }
+  .btn:disabled{ opacity:0.35; cursor:not-allowed; }
+  .btn-icon{ width:16px; height:16px; }
+
+  .secondary-row{ display:flex; justify-content:center; gap:10px; margin-top:4px; }
+  .link-btn{
+    background:none; border:none; color:#A9AFCB; font-size:12.5px; cursor:pointer;
+    text-decoration:underline; font-family:'Calibri',sans-serif;
+  }
+  .link-btn:hover{ color:#FFFFFF; }
+
+  footer{ margin-top:26px; font-size:11px; color:#7079A0; text-align:center; }
+
+  @media (max-width:480px){
+    .card{ height:390px; }
+    .qtext{ font-size:19px; }
+    h1{ font-size:24px; }
+  }
+
+  .sr-toggle-row{ display:flex; align-items:center; justify-content:center; gap:10px; margin-bottom:16px; }
+  .sr-toggle{ display:flex; align-items:center; gap:9px; padding:7px 13px; border-radius:20px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.14); cursor:pointer; transition:all .15s ease; }
+  .sr-toggle:hover{ background:rgba(255,255,255,0.1); }
+  .sr-toggle.on{ background:var(--gold); border-color:var(--gold); }
+  .sr-toggle-label{ font-size:12px; font-weight:700; color:#D9DCEE; }
+  .sr-toggle.on .sr-toggle-label{ color:var(--navy-deep); }
+  .sr-switch{ width:30px; height:17px; border-radius:10px; background:rgba(255,255,255,0.2); position:relative; transition:all .15s ease; }
+  .sr-toggle.on .sr-switch{ background:var(--navy-deep); }
+  .sr-knob{ width:13px; height:13px; border-radius:50%; background:#FFFFFF; position:absolute; top:2px; left:2px; transition:all .15s ease; }
+  .sr-toggle.on .sr-knob{ left:15px; }
+  .sr-status{ font-size:11.5px; color:#A9AFCB; letter-spacing:0.3px; }
+
+  .grade-row{ display:none; justify-content:center; gap:12px; margin-bottom:10px; }
+  .grade-row.show{ display:flex; }
+  .grade-btn{
+    padding:11px 22px; border-radius:10px; font-size:13.5px; font-weight:700; cursor:pointer;
+    font-family:'Calibri',sans-serif; border:1px solid transparent; transition:all .15s ease;
+  }
+  .grade-btn.learning{ background:rgba(122,46,59,0.25); color:#F0C6CC; border-color:rgba(122,46,59,0.5); }
+  .grade-btn.learning:hover{ background:rgba(122,46,59,0.4); }
+  .grade-btn.gotit{ background:rgba(47,111,107,0.3); color:#BFE8E2; border-color:rgba(47,111,107,0.55); }
+  .grade-btn.gotit:hover{ background:rgba(47,111,107,0.45); }
+
+  .sr-empty{ text-align:center; padding:50px 20px; color:#D9DCEE; }
+  .sr-empty h3{ font-family:'Cambria',serif; font-size:20px; margin-bottom:8px; color:#FFFFFF; }
+  .sr-empty p{ font-size:13.5px; color:#A9AFCB; line-height:1.5; }
+</style>
+</head>
+<body>
+
+  <div class="eyebrow">AQA A Level Philosophy &middot; Philosophy of Religion</div>
+  <h1>Problem of Evil — Flashcards</h1>
+  <div class="subtitle">Click or tap a card to flip it. Use the filters to focus on one section.</div>
+
+  <div class="sr-toggle-row" id="srToggleRow">
+    <div class="sr-toggle" id="srToggle">
+      <span class="sr-toggle-label">Spaced Repetition</span>
+      <div class="sr-switch" id="srSwitch"><div class="sr-knob"></div></div>
+    </div>
+    <span class="sr-status" id="srStatus"></span>
+  </div>
+
+  <div class="filters" id="filters"></div>
+
+  <div class="stage">
+    <div class="progress-row">
+      <span id="progressLabel">1 / 42</span>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <span id="topicLabel">All topics</span>
+    </div>
+
+    <div class="card-wrap">
+      <div class="card" id="card">
+        <div class="face face-front">
+          <div class="badge-row">
+            <span class="topic-tag" id="tagFront">Key Terms</span>
+            <div class="seal" id="sealFront">?</div>
+          </div>
+          <div class="qmark">Question</div>
+          <div class="qtext" id="qtext">Loading…</div>
+          <div class="hint">Tap to reveal the answer</div>
+        </div>
+        <div class="face face-back">
+          <div class="badge-row">
+            <span class="topic-tag" id="tagBack">Key Terms</span>
+            <div class="seal" id="sealBack">✓</div>
+          </div>
+          <div class="amark">Answer</div>
+          <div class="atext" id="atext">Loading…</div>
+          <div class="hint-back">Tap to flip back</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls" id="mainControls">
+      <button class="btn" id="prevBtn" aria-label="Previous card">&larr; Prev</button>
+      <button class="btn primary" id="flipBtn">Flip card</button>
+      <button class="btn" id="nextBtn" aria-label="Next card">Next &rarr;</button>
+    </div>
+    <div class="grade-row" id="gradeRow">
+      <button class="grade-btn learning" id="learningBtn">Still Learning</button>
+      <button class="grade-btn gotit" id="gotItBtn">Got It</button>
+    </div>
+    <div class="secondary-row">
+      <button class="link-btn" id="shuffleBtn">Shuffle deck</button>
+      <button class="link-btn" id="resetBtn">Reset order</button>
+    </div>
+  </div>
+
+  <div class="sr-empty" id="srEmpty" style="display:none;">
+    <h3>All caught up</h3>
+    <p>No cards are due for review right now.<br>Come back later, or turn off Spaced Repetition to browse the full deck.</p>
+  </div>
+
+  <footer>Problem of Evil &middot; Metaphysics of Religion &middot; Godalming College</footer>
+
+<script>
+const TOPICS = {
+  terms:    { label: "Key Terms",     color: "#1B1F3B" },
+  logical:  { label: "Logical Problem & FWD", color: "#7A2E3B" },
+  responses:{ label: "Hard Determinism & Midgley", color: "#2F6F6B" },
+  evidential:{ label: "Evidential Problem & Soul-Making", color: "#3E6B4F" },
+  exam:     { label: "Exam Practice", color: "#2A2A2E" },
+};
+
+const CARDS = [
+  // --- Key Terms ---
+  { t:"terms", q:"What is moral evil?", a:"Suffering (evil) that results from free agency — human choice. E.g. murder." },
+  { t:"terms", q:"What is natural evil?", a:"Suffering (evil) that results from natural processes. E.g. earthquakes." },
+  { t:"terms", q:"What is the distinction between moral and natural evil?", a:"Moral evil results from human choices; natural evil results from natural processes. Midgley argues the line is blurred — e.g. the climate catastrophe (natural evil from moral evil) and psychopaths' underdeveloped frontal lobes (moral evil from natural causes)." },
+  { t:"terms", q:"What is a deductive argument?", a:"An a priori argument that doesn't require evidence — premises follow from each other to a conclusion that's guaranteed true if the premises are true." },
+  { t:"terms", q:"What is an inductive argument?", a:"An argument that uses specific instances of evidence to build towards a conclusion made likely or unlikely by that evidence." },
+  { t:"terms", q:"What is the difference between a defence and a theodicy?", a:"A defence (like Plantinga's) only needs to show evil is logically possible alongside God — not true. A theodicy (like Hick's) aims to give the actual explanation for why God allows evil." },
+  { t:"terms", q:"What is libertarian free will / a significantly free creature?", a:"A being able to do or refrain from any given action — choices are made freely and are not causally determined." },
+  { t:"terms", q:"What is hard determinism?", a:"The claim that all our actions are causally determined in some way (religious or scientific determinism), so we have no genuine free choice." },
+  { t:"terms", q:"What is compatibilism (soft determinism)?", a:"The view that determinism is not mutually exclusive with free will — e.g. Midgley redefines determinism as 'regularly occurring in time' rather than 'forced'." },
+
+  // --- Logical Problem of Evil & Free Will Defence ---
+  { t:"logical", q:"Draw/describe the inconsistent triad.", a:"God's three omni-attributes (omnipotent, omnibenevolent, omniscient) and the existence of evil cannot all be true together — any two are compatible, but all three plus evil create a contradiction." },
+  { t:"logical", q:"Outline the logical problem of evil.", a:"P1: God is omnipotent, omnibenevolent, omniscient. P2: such a being would have the ability, desire and knowledge to destroy evil. P3: if evil exists, God cannot exist. P4: evil exists. C1: therefore God does not exist." },
+  { t:"logical", q:"How does the logical problem of evil disprove the existence of God?", a:"As an a priori deductive argument, if sound it gives certainty that God (as traditionally defined) doesn't exist — there's a strict logical incompatibility between the omni-attributes and evil's existence." },
+  { t:"logical", q:"What does a defence need to show to reject the logical problem of evil?", a:"Only that evil is logically compatible with God's traditional attributes — the response doesn't need a true premise, just a logically possible one." },
+  { t:"logical", q:"Outline the Free Will Defence.", a:"P1: a world with significantly free creatures is better than one without. C1: so if God creates a world, it contains such creatures. P2: such a world makes moral evil possible. C2–3: so the existence of evil is logically compatible with God's existence." },
+  { t:"logical", q:"How does Plantinga account for natural evil?", a:"He argues it results from the significant free will of non-human creatures — angels, demons, or Satan. This doesn't need to be true, only logically possible, to defeat the logical problem." },
+
+  // --- Hard Determinism, Compatibilism & Midgley ---
+  { t:"responses", q:"How can hard determinism respond to the Free Will Defence?", a:"If all actions are causally determined, libertarian free will can't exist — so there's no 'significant freedom' for the Free Will Defence to appeal to, and its whole foundation collapses." },
+  { t:"responses", q:"How does Midgley's compatibilism respond to both hard determinism and the Free Will Defence?", a:"She redefines determinism as choices 'regularly occurring in time' rather than 'forced' (avoiding fatalism). Using the example of a Nile farmer relying on regular floods, she argues free will and determinism aren't mutually exclusive." },
+  { t:"responses", q:"Outline Mackie's objection to the Free Will Defence.", a:"No logical contradiction would arise if God created humans with free will but such a strong tendency to do right that they freely chose good every time. If so, evil isn't a necessary condition of free will — undermining the defence." },
+  { t:"responses", q:"How does Midgley redefine what evil is?", a:"Not as suffering (since some suffering, like aggression in sport, can be good) — but as the absence of good, like darkness is the absence of light. Evil becomes a failure to live as we're capable of living." },
+  { t:"responses", q:"What does Hannah Arendt's account of the 'banality of evil' add to Midgley's view?", a:"Watching Eichmann's trial, Arendt found him 'terrifyingly normal' — he performed evil deeds without evil intentions, out of thoughtlessness. This supports evil as a passive failure to engage morally, not always an active malicious choice." },
+
+  // --- Evidential Problem & Soul-Making ---
+  { t:"evidential", q:"How does the evidential problem of evil demonstrate God's existence is unlikely?", a:"It's an a posteriori inductive argument that builds a case from the amount and distribution of evil in the world — e.g. Rowe's fawn, horribly burned in a forest fire and left to suffer for days with no greater good served." },
+  { t:"evidential", q:"Outline the evidential problem of evil.", a:"P1: there are instances of evil an omni-God could prevent without losing a greater good. P2: such a being would prevent them if it could. P3: these instances aren't prevented. C1: therefore it's unlikely such a being exists." },
+  { t:"evidential", q:"What is epistemic distance, and why is it necessary for Hick?", a:"The idea that we must be genuinely uncertain about God's existence for free will (and so faith) to be possible. Certainty either way would remove freedom to believe, and so remove the possibility of soul-making." },
+  { t:"evidential", q:"Outline the soul-making theodicy.", a:"P1: a world containing evil is required for humans to be capable of moral development. P2: an omnibenevolent God would want creatures capable of this (continuing after death). C1: therefore if God creates a world, it must contain evil." },
+  { t:"evidential", q:"How does animal suffering pose an issue for soul-making, and how does Hick respond?", a:"It's unclear why animals suffer if soul-making is for humans (Rowe's fawn). Hick responds that animals lack souls — they suffer only so humans have soul-making opportunities." },
+  { t:"evidential", q:"How do terrible evils pose an issue for soul-making, and how does Hick respond?", a:"Evils like the Holocaust seem too intense to be necessary for soul-making. Hick responds that removing them would just create new 'worst' evils — we'd chase extremes until soul-making itself became impossible." },
+  { t:"evidential", q:"How do pointless evils pose an issue for soul-making, and how does Hick respond?", a:"Many evils (children dying young) don't obviously lead to anyone's soul-making. Hick responds that they ultimately provide soul-making opportunities for others, even if not for the sufferer." },
+
+  // --- Exam Practice ---
+  { t:"exam", q:"(3 marks) What is the difference between moral and natural evil?", a:"Moral evil results from human free choices (e.g. murder); natural evil results from natural processes (e.g. earthquakes)." },
+  { t:"exam", q:"(5 marks) Explain the logical problem of evil.", a:"Define the omni-attributes, then set out the inconsistent triad premises concluding God cannot exist alongside evil." },
+  { t:"exam", q:"(5 marks) Explain the free will defence.", a:"Define a significantly free creature, then set out the premises concluding the existence of evil is logically compatible with God's existence." },
+  { t:"exam", q:"(5 marks) Explain the evidential problem of evil.", a:"Define an inductive argument, use an example like Rowe's fawn, then set out the premises concluding it's unlikely an omni-God exists." },
+  { t:"exam", q:"(5 marks) Explain the soul-making theodicy.", a:"Define a theodicy and epistemic distance, then set out the premises concluding a world created by God must contain evil." },
+  { t:"exam", q:"(12 marks) Outline the logical problem of evil and explain the Free Will Defence.", a:"Set out the inconsistent triad in full, then explain how Plantinga's defence establishes logical compatibility using significantly free creatures." },
+  { t:"exam", q:"(12 marks) Explain the evidential problem of evil and explain how Hick responds using soul-making.", a:"Set out Rowe's example and the evidential premises, then explain epistemic distance and the soul-making premises as Hick's response." },
+  { t:"exam", q:"(25 marks) Does the existence of evil disprove the existence of God?", a:"A strong answer covers both the logical and evidential problems, their strongest responses (Free Will Defence, Soul-Making), evaluates which succeed, and reaches one clear, justified conclusion." },
+];
+
+let order = CARDS.map((_, i) => i);
+let current = 0;
+let activeTopic = "all";
+let flipped = false;
+
+// --- Storage wrapper: window.storage only exists inside Claude's interface.
+// Falls back to localStorage when opened as a standalone file. ---
+const DECK_ID = "problem_of_evil";
+const AppStorage = {
+  async set(key, value) {
+    if (window.storage && typeof window.storage.set === 'function') {
+      try { return await window.storage.set(key, value, false); } catch (e) { /* fall through */ }
+    }
+    localStorage.setItem('4ps_flash_' + key, value);
+    return true;
+  },
+  async get(key) {
+    if (window.storage && typeof window.storage.get === 'function') {
+      try { const r = await window.storage.get(key, false); if (r) return r; } catch (e) { /* fall through */ }
+    }
+    const v = localStorage.getItem('4ps_flash_' + key);
+    return v !== null ? { value: v } : null;
+  },
+};
+
+// --- Spaced repetition: simple Leitner-style boxes with increasing intervals ---
+const SR_INTERVALS_DAYS = [0, 1, 3, 7, 14, 30]; // box 0 = due immediately, box 5 = mastered
+let srEnabled = false;
+let srState = {}; // { [cardIndex]: { box: 0-5, due: <timestamp> } }
+
+function srKey(idx) { return `${DECK_ID}_card_${idx}`; }
+
+async function loadSrState() {
+  for (let i = 0; i < CARDS.length; i++) {
+    try {
+      const r = await AppStorage.get(srKey(i));
+      if (r && r.value) srState[i] = JSON.parse(r.value);
+    } catch (e) { /* not yet reviewed */ }
+  }
+}
+
+function saveSrCard(idx) {
+  AppStorage.set(srKey(idx), JSON.stringify(srState[idx]));
+}
+
+function isDue(idx) {
+  const s = srState[idx];
+  if (!s) return true; // never reviewed = due now
+  return Date.now() >= s.due;
+}
+
+function dueIndices() {
+  return order.filter(i => (activeTopic === "all" || CARDS[i].t === activeTopic) && isDue(i));
+}
+
+function gradeCard(idx, gotIt) {
+  const s = srState[idx] || { box: 0, due: Date.now() };
+  s.box = gotIt ? Math.min(s.box + 1, SR_INTERVALS_DAYS.length - 1) : 0;
+  s.due = Date.now() + SR_INTERVALS_DAYS[s.box] * 86400000;
+  srState[idx] = s;
+  saveSrCard(idx);
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  current = 0; // due list shrinks each time; always show the new front of the queue
+  render();
+}
+
+
+const cardEl = document.getElementById('card');
+const qtext = document.getElementById('qtext');
+const atext = document.getElementById('atext');
+const tagFront = document.getElementById('tagFront');
+const tagBack = document.getElementById('tagBack');
+const sealFront = document.getElementById('sealFront');
+const sealBack = document.getElementById('sealBack');
+const progressLabel = document.getElementById('progressLabel');
+const progressFill = document.getElementById('progressFill');
+const topicLabel = document.getElementById('topicLabel');
+const filtersEl = document.getElementById('filters');
+
+function visibleIndices() {
+  if (srEnabled) return dueIndices();
+  return order.filter(i => activeTopic === "all" || CARDS[i].t === activeTopic);
+}
+
+function buildFilters() {
+  const allChip = document.createElement('button');
+  allChip.className = 'chip active';
+  allChip.innerHTML = '<span class="dot" style="background:#C9A227"></span> All topics';
+  allChip.onclick = () => setTopic('all', allChip);
+  filtersEl.appendChild(allChip);
+
+  Object.entries(TOPICS).forEach(([key, val]) => {
+    const chip = document.createElement('button');
+    chip.className = 'chip';
+    chip.style.color = val.color === "#2A2A2E" ? "#D9DCEE" : val.color;
+    chip.innerHTML = `<span class="dot" style="background:${val.color}"></span> ${val.label}`;
+    chip.onclick = () => setTopic(key, chip);
+    filtersEl.appendChild(chip);
+  });
+}
+
+function setTopic(key, chipEl) {
+  activeTopic = key;
+  document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+  chipEl.classList.add('active');
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+
+function render() {
+  const vis = visibleIndices();
+  const stage = document.querySelector('.stage');
+  const srEmpty = document.getElementById('srEmpty');
+
+  if (srEnabled && vis.length === 0) {
+    stage.style.display = 'none';
+    srEmpty.style.display = 'block';
+    return;
+  }
+  stage.style.display = '';
+  srEmpty.style.display = 'none';
+  if (vis.length === 0) return;
+
+  const idx = vis[current];
+  const card = CARDS[idx];
+  const topic = TOPICS[card.t];
+
+  qtext.textContent = card.q;
+  atext.textContent = card.a;
+  tagFront.textContent = topic.label;
+  tagBack.textContent = topic.label;
+  tagFront.style.background = topic.color;
+  tagBack.style.background = topic.color;
+  sealFront.style.background = topic.color;
+  sealBack.style.background = topic.color;
+
+  if (srEnabled) {
+    progressLabel.textContent = `${vis.length} due`;
+    progressFill.style.width = `${flipped ? 100 : 0}%`;
+  } else {
+    progressLabel.textContent = `${current + 1} / ${vis.length}`;
+    progressFill.style.width = `${((current + 1) / vis.length) * 100}%`;
+  }
+  topicLabel.textContent = activeTopic === "all" ? "All topics" : topic.label;
+
+  document.getElementById('prevBtn').disabled = current === 0;
+  document.getElementById('nextBtn').disabled = current === vis.length - 1;
+
+  const gradeRow = document.getElementById('gradeRow');
+  const mainControls = document.getElementById('mainControls');
+  if (srEnabled) {
+    gradeRow.classList.toggle('show', flipped);
+    mainControls.style.display = flipped ? 'none' : 'flex';
+  } else {
+    gradeRow.classList.remove('show');
+    mainControls.style.display = 'flex';
+  }
+}
+
+function flip() {
+  flipped = !flipped;
+  cardEl.classList.toggle('flipped', flipped);
+  if (srEnabled) render();
+}
+
+function next() {
+  const vis = visibleIndices();
+  if (current < vis.length - 1) {
+    current++;
+    flipped = false;
+    cardEl.classList.remove('flipped');
+    render();
+  }
+}
+function prev() {
+  if (current > 0) {
+    current--;
+    flipped = false;
+    cardEl.classList.remove('flipped');
+    render();
+  }
+}
+function shuffle() {
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+function resetOrder() {
+  order = CARDS.map((_, i) => i);
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+
+cardEl.addEventListener('click', flip);
+document.getElementById('flipBtn').addEventListener('click', flip);
+document.getElementById('nextBtn').addEventListener('click', next);
+document.getElementById('prevBtn').addEventListener('click', prev);
+document.getElementById('shuffleBtn').addEventListener('click', shuffle);
+document.getElementById('resetBtn').addEventListener('click', resetOrder);
+
+document.addEventListener('keydown', (e) => {
+  if (e.code === 'Space') { e.preventDefault(); flip(); }
+  if (e.code === 'ArrowRight') next();
+  if (e.code === 'ArrowLeft') prev();
+});
+
+document.getElementById('srToggle').addEventListener('click', () => {
+  srEnabled = !srEnabled;
+  document.getElementById('srToggle').classList.toggle('on', srEnabled);
+  document.getElementById('srStatus').textContent = srEnabled ? 'Reviewing due cards only' : '';
+  document.getElementById('filters').style.display = srEnabled ? 'none' : 'flex';
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+});
+
+document.getElementById('learningBtn').addEventListener('click', () => {
+  const vis = visibleIndices();
+  gradeCard(vis[current], false);
+});
+document.getElementById('gotItBtn').addEventListener('click', () => {
+  const vis = visibleIndices();
+  gradeCard(vis[current], true);
+});
+
+buildFilters();
+loadSrState().then(render);
+</script>
+</body>
+</html>

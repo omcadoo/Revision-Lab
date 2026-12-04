@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cosmological Arguments — Flashcards</title>
+<style>
+  :root{
+    --navy:#1B1F3B; --navy-deep:#12142C; --gold:#C9A227; --gold-lt:#E8D48A;
+    --wine:#7A2E3B; --teal:#2F6F6B; --forest:#3E6B4F; --charcoal:#2A2A2E;
+    --ivory:#FBF9F4; --paper:#F7F6F1; --line:#E4E1D8; --grey:#6B6B70;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--navy);
+    background-image:
+      radial-gradient(circle at 8% 10%, rgba(201,162,39,0.10), transparent 40%),
+      radial-gradient(circle at 92% 90%, rgba(122,46,59,0.18), transparent 45%);
+    min-height:100vh;
+    font-family: 'Calibri', 'Segoe UI', Arial, sans-serif;
+    color: var(--ivory);
+    display:flex; flex-direction:column; align-items:center;
+    padding: 28px 16px 40px;
+  }
+  .eyebrow{
+    font-size:12px; letter-spacing:3px; text-transform:uppercase;
+    color:var(--gold-lt); font-weight:700; margin-bottom:6px; text-align:center;
+  }
+  h1{
+    font-family: 'Cambria', 'Georgia', serif; font-size:30px; margin:0 0 4px;
+    text-align:center; font-weight:700; color:#FFFFFF;
+  }
+  .subtitle{
+    color:#A9AFCB; font-size:13.5px; text-align:center; margin-bottom:20px; font-style:italic;
+  }
+
+  .filters{
+    display:flex; flex-wrap:wrap; gap:8px; justify-content:center;
+    max-width:760px; margin-bottom:22px;
+  }
+  .chip{
+    border:1px solid rgba(255,255,255,0.18); background:rgba(255,255,255,0.04);
+    color:#D9DCEE; padding:7px 14px; border-radius:999px; font-size:12.5px;
+    cursor:pointer; transition:all .15s ease; font-weight:600;
+    display:flex; align-items:center; gap:6px;
+  }
+  .chip .dot{width:8px;height:8px;border-radius:50%;background:currentColor;}
+  .chip:hover{background:rgba(255,255,255,0.09);}
+  .chip.active{background:var(--gold); color:var(--navy-deep); border-color:var(--gold);}
+
+  .stage{ width:100%; max-width:600px; }
+
+  .progress-row{
+    display:flex; justify-content:space-between; align-items:center;
+    margin-bottom:12px; font-size:12px; color:#A9AFCB; letter-spacing:0.5px;
+  }
+  .progress-track{
+    flex:1; height:4px; background:rgba(255,255,255,0.12); border-radius:2px; margin:0 12px;
+    overflow:hidden;
+  }
+  .progress-fill{ height:100%; background:var(--gold); border-radius:2px; transition:width .25s ease; }
+
+  .card-wrap{ perspective: 1600px; margin-bottom:22px; }
+  .card{
+    position:relative; width:100%; height:340px;
+    transform-style:preserve-3d; transition:transform .55s cubic-bezier(.2,.8,.2,1);
+    cursor:pointer;
+  }
+  .card.flipped{ transform:rotateY(180deg); }
+  .face{
+    position:absolute; inset:0; backface-visibility:hidden;
+    border-radius:14px; padding:34px 30px;
+    display:flex; flex-direction:column;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  }
+  .face-front{
+    background: var(--paper);
+    border:1px solid var(--line);
+  }
+  .face-back{
+    background: var(--navy-deep);
+    transform:rotateY(180deg);
+    border:1px solid rgba(255,255,255,0.08);
+  }
+  .badge-row{ display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:18px;}
+  .topic-tag{
+    font-size:10.5px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase;
+    padding:5px 11px; border-radius:999px; color:#FFFFFF;
+  }
+  .seal{
+    width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+    font-family:'Cambria',serif; font-weight:700; font-size:13px; color:#FFFFFF; opacity:0.85;
+  }
+  .qmark{ font-family:'Cambria',serif; font-size:12px; color:var(--grey); letter-spacing:2px; text-transform:uppercase; margin-bottom:8px;}
+  .amark{ font-family:'Cambria',serif; font-size:12px; color:var(--gold-lt); letter-spacing:2px; text-transform:uppercase; margin-bottom:8px;}
+  .qtext{
+    font-family:'Cambria', Georgia, serif; font-size:22px; line-height:1.35; color:var(--navy);
+    flex:1; display:flex; align-items:center; font-weight:700;
+  }
+  .atext{
+    font-family:'Calibri', sans-serif; font-size:15.5px; line-height:1.5; color:#EDEBFA;
+    flex:1; display:flex; align-items:center;
+  }
+  .hint{
+    text-align:center; font-size:11.5px; color:var(--grey); margin-top:auto; letter-spacing:0.5px;
+  }
+  .hint-back{ text-align:center; font-size:11.5px; color:#8890B5; margin-top:auto; letter-spacing:0.5px; }
+
+  .controls{
+    display:flex; align-items:center; justify-content:center; gap:14px; margin-bottom:10px;
+  }
+  .btn{
+    background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.18);
+    color:#EDEBFA; padding:11px 20px; border-radius:10px; font-size:14px; cursor:pointer;
+    font-family:'Calibri',sans-serif; font-weight:600; transition:background .15s ease;
+    display:flex; align-items:center; gap:8px;
+  }
+  .btn:hover{ background:rgba(255,255,255,0.13); }
+  .btn.primary{ background:var(--gold); color:var(--navy-deep); border-color:var(--gold); }
+  .btn.primary:hover{ background:var(--gold-lt); }
+  .btn:disabled{ opacity:0.35; cursor:not-allowed; }
+  .btn-icon{ width:16px; height:16px; }
+
+  .secondary-row{ display:flex; justify-content:center; gap:10px; margin-top:4px; }
+  .link-btn{
+    background:none; border:none; color:#A9AFCB; font-size:12.5px; cursor:pointer;
+    text-decoration:underline; font-family:'Calibri',sans-serif;
+  }
+  .link-btn:hover{ color:#FFFFFF; }
+
+  footer{ margin-top:26px; font-size:11px; color:#7079A0; text-align:center; }
+
+  @media (max-width:480px){
+    .card{ height:390px; }
+    .qtext{ font-size:19px; }
+    h1{ font-size:24px; }
+  }
+
+  .sr-toggle-row{ display:flex; align-items:center; justify-content:center; gap:10px; margin-bottom:16px; }
+  .sr-toggle{ display:flex; align-items:center; gap:9px; padding:7px 13px; border-radius:20px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.14); cursor:pointer; transition:all .15s ease; }
+  .sr-toggle:hover{ background:rgba(255,255,255,0.1); }
+  .sr-toggle.on{ background:var(--gold); border-color:var(--gold); }
+  .sr-toggle-label{ font-size:12px; font-weight:700; color:#D9DCEE; }
+  .sr-toggle.on .sr-toggle-label{ color:var(--navy-deep); }
+  .sr-switch{ width:30px; height:17px; border-radius:10px; background:rgba(255,255,255,0.2); position:relative; transition:all .15s ease; }
+  .sr-toggle.on .sr-switch{ background:var(--navy-deep); }
+  .sr-knob{ width:13px; height:13px; border-radius:50%; background:#FFFFFF; position:absolute; top:2px; left:2px; transition:all .15s ease; }
+  .sr-toggle.on .sr-knob{ left:15px; }
+  .sr-status{ font-size:11.5px; color:#A9AFCB; letter-spacing:0.3px; }
+
+  .grade-row{ display:none; justify-content:center; gap:12px; margin-bottom:10px; }
+  .grade-row.show{ display:flex; }
+  .grade-btn{
+    padding:11px 22px; border-radius:10px; font-size:13.5px; font-weight:700; cursor:pointer;
+    font-family:'Calibri',sans-serif; border:1px solid transparent; transition:all .15s ease;
+  }
+  .grade-btn.learning{ background:rgba(122,46,59,0.25); color:#F0C6CC; border-color:rgba(122,46,59,0.5); }
+  .grade-btn.learning:hover{ background:rgba(122,46,59,0.4); }
+  .grade-btn.gotit{ background:rgba(47,111,107,0.3); color:#BFE8E2; border-color:rgba(47,111,107,0.55); }
+  .grade-btn.gotit:hover{ background:rgba(47,111,107,0.45); }
+
+  .sr-empty{ text-align:center; padding:50px 20px; color:#D9DCEE; }
+  .sr-empty h3{ font-family:'Cambria',serif; font-size:20px; margin-bottom:8px; color:#FFFFFF; }
+  .sr-empty p{ font-size:13.5px; color:#A9AFCB; line-height:1.5; }
+</style>
+</head>
+<body>
+
+  <div class="eyebrow">AQA A Level Philosophy &middot; Philosophy of Religion</div>
+  <h1>Cosmological Arguments — Flashcards</h1>
+  <div class="subtitle">Click or tap a card to flip it. Use the filters to focus on one section.</div>
+
+  <div class="sr-toggle-row" id="srToggleRow">
+    <div class="sr-toggle" id="srToggle">
+      <span class="sr-toggle-label">Spaced Repetition</span>
+      <div class="sr-switch" id="srSwitch"><div class="sr-knob"></div></div>
+    </div>
+    <span class="sr-status" id="srStatus"></span>
+  </div>
+
+  <div class="filters" id="filters"></div>
+
+  <div class="stage">
+    <div class="progress-row">
+      <span id="progressLabel">1 / 42</span>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <span id="topicLabel">All topics</span>
+    </div>
+
+    <div class="card-wrap">
+      <div class="card" id="card">
+        <div class="face face-front">
+          <div class="badge-row">
+            <span class="topic-tag" id="tagFront">Key Terms</span>
+            <div class="seal" id="sealFront">?</div>
+          </div>
+          <div class="qmark">Question</div>
+          <div class="qtext" id="qtext">Loading…</div>
+          <div class="hint">Tap to reveal the answer</div>
+        </div>
+        <div class="face face-back">
+          <div class="badge-row">
+            <span class="topic-tag" id="tagBack">Key Terms</span>
+            <div class="seal" id="sealBack">✓</div>
+          </div>
+          <div class="amark">Answer</div>
+          <div class="atext" id="atext">Loading…</div>
+          <div class="hint-back">Tap to flip back</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls" id="mainControls">
+      <button class="btn" id="prevBtn" aria-label="Previous card">&larr; Prev</button>
+      <button class="btn primary" id="flipBtn">Flip card</button>
+      <button class="btn" id="nextBtn" aria-label="Next card">Next &rarr;</button>
+    </div>
+    <div class="grade-row" id="gradeRow">
+      <button class="grade-btn learning" id="learningBtn">Still Learning</button>
+      <button class="grade-btn gotit" id="gotItBtn">Got It</button>
+    </div>
+    <div class="secondary-row">
+      <button class="link-btn" id="shuffleBtn">Shuffle deck</button>
+      <button class="link-btn" id="resetBtn">Reset order</button>
+    </div>
+  </div>
+
+  <div class="sr-empty" id="srEmpty" style="display:none;">
+    <h3>All caught up</h3>
+    <p>No cards are due for review right now.<br>Come back later, or turn off Spaced Repetition to browse the full deck.</p>
+  </div>
+
+  <footer>Cosmological Arguments &middot; Metaphysics of Religion &middot; Godalming College</footer>
+
+<script>
+const TOPICS = {
+  terms:    { label: "Key Terms",        color: "#1B1F3B" },
+  causation:{ label: "Causation Arguments", color: "#C9A227" },
+  contingency: { label: "Contingency Arguments", color: "#7A2E3B" },
+  objections: { label: "Objections",     color: "#2F6F6B" },
+  exam:     { label: "Exam Practice",    color: "#2A2A2E" },
+};
+
+const CARDS = [
+  // --- Key Terms ---
+  { t:"terms", q:"What is the general strategy of cosmological arguments?", a:"They seek to show that the necessary origin/cause of the universe must be God — deductive arguments, often with a posteriori premises." },
+  { t:"terms", q:"What is the Causal Principle (causal adequacy principle)?", a:"The a priori claim that every effect has a cause." },
+  { t:"terms", q:"What is infinite regress, and why is it usually seen as undesirable?", a:"A chain of causation with no start or end. It's undesirable because we can never reach a foundational answer — like circularity, it never resolves." },
+  { t:"terms", q:"What is the difference between Cartesian and Aristotelian motion?", a:"Cartesian motion = movement of objects through 3D space. Aristotelian motion = change generally, including the shift between potentiality and actuality." },
+  { t:"terms", q:"What are actuality and potentiality?", a:"Actuality = the state a thing is actually in (e.g. ice is solid). Potentiality = a state a thing could be in (e.g. ice could become liquid)." },
+  { t:"terms", q:"What is necessary existence?", a:"A thing that must exist — denying it is a logical contradiction; it depends on nothing else for its existence." },
+  { t:"terms", q:"What is contingent existence?", a:"A thing that may exist — denying it is not a contradiction; it depends on something else for its existence." },
+  { t:"terms", q:"What is the fallacy of composition?", a:"The mistaken assumption that the properties of individual parts must also be properties of the whole they make up." },
+
+  // --- Causation Arguments ---
+  { t:"causation", q:"Who first developed the Kalām argument, and what does 'Kalām' mean?", a:"Al-Ghazali, an 11th-century Islamic philosopher, first developed it (later adapted by William Lane Craig). 'Kalām' means 'discourse' in Arabic — a philosophical approach to defending the Islamic faith." },
+  { t:"causation", q:"How does Craig argue that the concept of infinity is incoherent?", a:"If the universe were infinitely old, its age couldn't increase — infinity plus one more moment is still infinity. So it's incoherent to say an infinite universe 'ages'. He also invokes Hilbert's Hotel to illustrate the absurdities of actual infinity." },
+  { t:"causation", q:"How does a scientific understanding of the universe's origin support the Kalām argument?", a:"The Big Bang hypothesis is the general scientific consensus that the universe has a single cause of its existence. That cause must be external, since something cannot cause itself to exist." },
+  { t:"causation", q:"Outline Craig's version of the Kalām argument.", a:"P1: everything that begins to exist has a cause. P2: the universe began to exist. C1: so the universe had a cause. P3: that cause must be uncaused, timeless, non-corporeal, all-powerful and personal — describing only God. C2: God exists." },
+  { t:"causation", q:"According to Craig, why must the first cause be uncaused and timeless?", a:"Without infinite regress there must be an uncaused first cause (Ockham's Razor). Since it's uncaused, it has no prior cause — so it cannot have a beginning, and must be timeless." },
+  { t:"causation", q:"According to Craig, why must the first cause be personal?", a:"Scientific explanation needs prior physical laws, which didn't exist before the universe. Since we can't explain the cause scientifically, it must be a being who chose to create — i.e. personal." },
+  { t:"causation", q:"Outline Descartes' cosmological argument from continuing existence.", a:"My existing at one time doesn't guarantee later existence, and I have no power sustaining it — so the cause is external. Since a cause must have as much reality as its effect, and I have an idea of a perfect God, only God (not my imperfect parents) can sustain my existence as a thinking thing." },
+  { t:"causation", q:"How does Substance Dualism support Descartes' argument?", a:"Descartes holds he is essentially a mind, not a body. His parents could cause his body, but a mind can only be caused by another mind — so only God fits." },
+  { t:"causation", q:"Outline Aquinas' First Way (argument from motion).", a:"Things are in motion (changing). Motion is a reduction from potentiality to actuality, which requires something already actual. A thing can't move itself, so there can't be infinite regress — there must be an unmoved mover: God." },
+  { t:"causation", q:"Why does Aquinas rule out an infinite chain of movers?", a:"Without a first, unmoved mover to start the chain, there would be nothing to actualise the first motion — so nothing could be moving at all now." },
+  { t:"causation", q:"What are the four Aristotelian causes?", a:"Material (what it's made from), Formal (the shape it takes), Final (its purpose), Efficient (what brings it about)." },
+  { t:"causation", q:"Outline Aquinas' Second Way (argument from efficient causation).", a:"The world contains efficient causes. Nothing can cause itself. An infinite series would have no first cause, meaning no subsequent causes either — so there must be a first efficient cause, called God." },
+  { t:"causation", q:"What is Aristotle's concept of the Prime Mover?", a:"Since everything is in constant motion, there can't be a first efficient cause (which would itself need a cause). Instead there's a Prime Mover — a permanently actualised final cause (telos), eternally in motion, needing no efficient cause of its own." },
+  { t:"causation", q:"How does Aristotle's Prime Mover differ from Aquinas' God as first cause?", a:"The Prime Mover is a final cause that pulls things towards it, eternally in motion with no efficient cause. Aquinas' God is an efficient cause that actively pushes things forward." },
+
+  // --- Contingency Arguments ---
+  { t:"contingency", q:"Outline Aquinas' Third Way (argument from contingency).", a:"If everything were contingent, there'd be a time nothing existed — and so nothing now, since nothing comes from nothing. So something must have necessarily existed to cause contingent things. That necessary being is God." },
+  { t:"contingency", q:"What is the difference between necessary and contingent truth?", a:"A necessary truth must be true (its opposite is a contradiction). A contingent truth may be true (its opposite is not a contradiction)." },
+  { t:"contingency", q:"What is the difference between necessary and contingent existence?", a:"A necessary being must exist and depends on nothing else. A contingent being may exist and depends on something else for its existence." },
+  { t:"contingency", q:"Why doesn't Aquinas' Third Way rely on the Causal Principle?", a:"It reasons from contingency directly — that contingent things need a necessary being to explain their existence — rather than from the claim that every effect needs a cause." },
+  { t:"contingency", q:"What is the Principle of Sufficient Reason?", a:"Every fact has an explanation that provides a sufficient reason for why things are as they are and not otherwise." },
+  { t:"contingency", q:"What is Leibniz's veined marble analogy?", a:"The mind is like a block of marble with veins representing necessary truths we have a priori knowledge of (like the Law of Identity). Experience just shapes the mind according to veins already present, rather than creating the truths themselves." },
+  { t:"contingency", q:"What is Leibniz's Law (the Law of Identity)?", a:"A is identical to B if every property possessed by A is also possessed by B — a principle of identity Leibniz treats as a necessary a priori truth." },
+  { t:"contingency", q:"What is the difference between the Causal Principle and the Principle of Sufficient Reason?", a:"The Causal Principle says every effect has a cause. The Principle of Sufficient Reason is broader — Leibniz isn't looking for causes, but explanations; not all truths have causes, but he argues they all have a sufficient reason." },
+  { t:"contingency", q:"Outline Leibniz's argument from sufficient reason.", a:"Every fact needs a sufficient explanation. Truths of reasoning are necessary; truths of fact are contingent. To explain any contingent fact we must look outside the chain of contingent facts — to a necessary substance that explains itself: God." },
+  { t:"contingency", q:"How does quantum physics potentially undermine Leibniz's argument?", a:"Even if every contingent fact has an explanation, it doesn't follow that the totality of facts (the universe) has one — and some aspects of quantum physics still elude explanation altogether." },
+  { t:"contingency", q:"How do cosmological arguments from contingency differ from ontological arguments?", a:"Ontological arguments try to show 'God exists' is true by definition (analytic). Cosmological arguments from contingency instead argue that only a necessary being can explain the contingent things we experience." },
+
+  // --- Objections ---
+  { t:"objections", q:"What is Hume's Fork?", a:"Knowledge is either a Relation of Ideas (analytic, necessary, a priori) or a Matter of Fact (synthetic, contingent, a posteriori). Anything that's neither isn't knowledge." },
+  { t:"objections", q:"How does Hume's Fork undermine the Causal Principle?", a:"The Causal Principle isn't analytic, so it must be a Matter of Fact — known only through experience, never with certainty." },
+  { t:"objections", q:"What does Hume mean by causation as 'constant conjunction'?", a:"We only infer that effects have causes through repeatedly experiencing the same effects following the same causes — not through any a priori necessity." },
+  { t:"objections", q:"How does constant conjunction undermine the Kalām argument specifically?", a:"We have no repeated experience of universes being caused, or of God causing anything — so we can't even infer a probability that God caused the universe, let alone deduce it." },
+  { t:"objections", q:"Outline the Big Crunch response to the infinite regress objection.", a:"If our universe's Big Bang resulted from a previous universe's Big Crunch, each universe has a coherent, non-paradoxical age while still allowing infinite regress overall — removing the need for a first cause." },
+  { t:"objections", q:"What is Hilbert's Hotel, and how is it used on both sides of this debate?", a:"A thought experiment (a fully-booked infinite hotel can still accommodate more guests). Craig uses it to show actual infinity produces absurdities; but Cantor's mathematics makes actual infinity fully intelligible, so the 'absurdity' may just be unfamiliarity, not incoherence." },
+  { t:"objections", q:"What problem does Cantor's work on actual infinity pose for cosmological arguments?", a:"If actual infinities are mathematically coherent, cosmological arguments can't simply assume infinite regress is impossible — they need a stronger, independent reason to rule it out." },
+  { t:"objections", q:"Why does Russell claim contingency arguments commit the fallacy of composition?", a:"Explaining why each contingent thing (or fact) has a cause/reason doesn't mean the whole collection — the universe itself — needs one. The universe could simply exist, even infinitely." },
+  { t:"objections", q:"Which of Hume's ideas is the 'necessary being is impossible' objection based on?", a:"Hume's Fork — existence claims are Matters of Fact, so it can never be a contradiction to deny the existence of anything, including a necessary being." },
+  { t:"objections", q:"Outline Hume's argument that a necessary being is impossible.", a:"Nothing is necessary unless denying it is a contradiction. Nothing distinctly conceivable is contradictory. Whatever we conceive as existing we can conceive as not existing. So no being's non-existence is contradictory — meaning no being's existence is necessary." },
+  { t:"objections", q:"Does Hume's argument actually demonstrate that a necessary being cannot exist?", a:"Not quite — it only shows denying any being's existence is never self-contradictory, and that everything we know of is contingent. This doesn't itself prove a necessary being is impossible; such a being might not be beholden to the ordinary laws of logic." },
+  { t:"objections", q:"How does Russell develop Hume's objection further?", a:"'Necessary' only applies to analytic propositions. 'God does not exist' isn't self-contradictory, so 'God exists' isn't analytic or necessary — meaning a necessary being like God is impossible." },
+  { t:"objections", q:"How might a defender of the cosmological argument respond to Hume and Russell here?", a:"They could argue they aren't claiming 'God exists' is true by definition (analytic) — only that a necessary being is the sole explanation for the contingent things we experience, which Hume and Russell's linguistic point doesn't address." },
+
+  // --- Exam Practice ---
+  { t:"exam", q:"(3 marks) State the causal adequacy principle.", a:"The a priori claim that every effect has a cause — the cause being that which brings the effect about." },
+  { t:"exam", q:"(3 marks) What is the distinction between necessary and contingent existence?", a:"Necessary existence must occur and depends on nothing else; contingent existence may occur and depends on something else for its existence." },
+  { t:"exam", q:"(5 marks) Explain Craig's version of the Kalām argument.", a:"Set out P1–P3 and C1–C2: everything that begins to exist has a cause; the universe began to exist; therefore it had a cause; that cause must have God-like properties; therefore God exists." },
+  { t:"exam", q:"(5 marks) Explain Aquinas' First Way (the argument from motion).", a:"Define actuality/potentiality, show motion requires an actualiser, rule out self-motion and infinite regress, and conclude there must be an unmoved mover." },
+  { t:"exam", q:"(5 marks) Explain how Russell objects to the cosmological argument by arguing it commits the fallacy of composition.", a:"Define the fallacy, then show that explaining individual causes/reasons doesn't establish that the universe as a whole needs a cause/reason." },
+  { t:"exam", q:"(12 marks) Explain the cosmological argument from contingency and how Russell's fallacy of composition objects to it.", a:"Outline Aquinas' Third Way or Leibniz's Sufficient Reason in full, then apply Russell's objection precisely to that argument's move from parts to whole." },
+  { t:"exam", q:"(25 marks) Does the cosmological argument prove that God exists?", a:"A strong answer covers both causation and contingency arguments, presents their strongest objections (Hume, Russell, infinite regress), evaluates which side is more persuasive, and reaches one clear, justified conclusion." },
+];
+
+let order = CARDS.map((_, i) => i);
+let current = 0;
+let activeTopic = "all";
+let flipped = false;
+
+// --- Storage wrapper: window.storage only exists inside Claude's interface.
+// Falls back to localStorage when opened as a standalone file. ---
+const DECK_ID = "cosmological_arguments";
+const AppStorage = {
+  async set(key, value) {
+    if (window.storage && typeof window.storage.set === 'function') {
+      try { return await window.storage.set(key, value, false); } catch (e) { /* fall through */ }
+    }
+    localStorage.setItem('4ps_flash_' + key, value);
+    return true;
+  },
+  async get(key) {
+    if (window.storage && typeof window.storage.get === 'function') {
+      try { const r = await window.storage.get(key, false); if (r) return r; } catch (e) { /* fall through */ }
+    }
+    const v = localStorage.getItem('4ps_flash_' + key);
+    return v !== null ? { value: v } : null;
+  },
+};
+
+// --- Spaced repetition: simple Leitner-style boxes with increasing intervals ---
+const SR_INTERVALS_DAYS = [0, 1, 3, 7, 14, 30]; // box 0 = due immediately, box 5 = mastered
+let srEnabled = false;
+let srState = {}; // { [cardIndex]: { box: 0-5, due: <timestamp> } }
+
+function srKey(idx) { return `${DECK_ID}_card_${idx}`; }
+
+async function loadSrState() {
+  for (let i = 0; i < CARDS.length; i++) {
+    try {
+      const r = await AppStorage.get(srKey(i));
+      if (r && r.value) srState[i] = JSON.parse(r.value);
+    } catch (e) { /* not yet reviewed */ }
+  }
+}
+
+function saveSrCard(idx) {
+  AppStorage.set(srKey(idx), JSON.stringify(srState[idx]));
+}
+
+function isDue(idx) {
+  const s = srState[idx];
+  if (!s) return true; // never reviewed = due now
+  return Date.now() >= s.due;
+}
+
+function dueIndices() {
+  return order.filter(i => (activeTopic === "all" || CARDS[i].t === activeTopic) && isDue(i));
+}
+
+function gradeCard(idx, gotIt) {
+  const s = srState[idx] || { box: 0, due: Date.now() };
+  s.box = gotIt ? Math.min(s.box + 1, SR_INTERVALS_DAYS.length - 1) : 0;
+  s.due = Date.now() + SR_INTERVALS_DAYS[s.box] * 86400000;
+  srState[idx] = s;
+  saveSrCard(idx);
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  current = 0;
+  render();
+}
+
+const cardEl = document.getElementById('card');
+const qtext = document.getElementById('qtext');
+const atext = document.getElementById('atext');
+const tagFront = document.getElementById('tagFront');
+const tagBack = document.getElementById('tagBack');
+const sealFront = document.getElementById('sealFront');
+const sealBack = document.getElementById('sealBack');
+const progressLabel = document.getElementById('progressLabel');
+const progressFill = document.getElementById('progressFill');
+const topicLabel = document.getElementById('topicLabel');
+const filtersEl = document.getElementById('filters');
+
+function visibleIndices() {
+  if (srEnabled) return dueIndices();
+  return order.filter(i => activeTopic === "all" || CARDS[i].t === activeTopic);
+}
+
+function buildFilters() {
+  const allChip = document.createElement('button');
+  allChip.className = 'chip active';
+  allChip.innerHTML = '<span class="dot" style="background:#C9A227"></span> All topics';
+  allChip.onclick = () => setTopic('all', allChip);
+  filtersEl.appendChild(allChip);
+
+  Object.entries(TOPICS).forEach(([key, val]) => {
+    const chip = document.createElement('button');
+    chip.className = 'chip';
+    chip.style.color = val.color === "#2A2A2E" ? "#D9DCEE" : val.color;
+    chip.innerHTML = `<span class="dot" style="background:${val.color}"></span> ${val.label}`;
+    chip.onclick = () => setTopic(key, chip);
+    filtersEl.appendChild(chip);
+  });
+}
+
+function setTopic(key, chipEl) {
+  activeTopic = key;
+  document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+  chipEl.classList.add('active');
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+
+function render() {
+  const vis = visibleIndices();
+  const stage = document.querySelector('.stage');
+  const srEmpty = document.getElementById('srEmpty');
+
+  if (srEnabled && vis.length === 0) {
+    stage.style.display = 'none';
+    srEmpty.style.display = 'block';
+    return;
+  }
+  stage.style.display = '';
+  srEmpty.style.display = 'none';
+  if (vis.length === 0) return;
+
+  const idx = vis[current];
+  const card = CARDS[idx];
+  const topic = TOPICS[card.t];
+
+  qtext.textContent = card.q;
+  atext.textContent = card.a;
+  tagFront.textContent = topic.label;
+  tagBack.textContent = topic.label;
+  tagFront.style.background = topic.color;
+  tagBack.style.background = topic.color;
+  sealFront.style.background = topic.color;
+  sealBack.style.background = topic.color;
+
+  if (srEnabled) {
+    progressLabel.textContent = `${vis.length} due`;
+    progressFill.style.width = `${flipped ? 100 : 0}%`;
+  } else {
+    progressLabel.textContent = `${current + 1} / ${vis.length}`;
+    progressFill.style.width = `${((current + 1) / vis.length) * 100}%`;
+  }
+  topicLabel.textContent = activeTopic === "all" ? "All topics" : topic.label;
+
+  document.getElementById('prevBtn').disabled = current === 0;
+  document.getElementById('nextBtn').disabled = current === vis.length - 1;
+
+  const gradeRow = document.getElementById('gradeRow');
+  const mainControls = document.getElementById('mainControls');
+  if (srEnabled) {
+    gradeRow.classList.toggle('show', flipped);
+    mainControls.style.display = flipped ? 'none' : 'flex';
+  } else {
+    gradeRow.classList.remove('show');
+    mainControls.style.display = 'flex';
+  }
+}
+
+function flip() {
+  flipped = !flipped;
+  cardEl.classList.toggle('flipped', flipped);
+  if (srEnabled) render();
+}
+
+function next() {
+  const vis = visibleIndices();
+  if (current < vis.length - 1) {
+    current++;
+    flipped = false;
+    cardEl.classList.remove('flipped');
+    render();
+  }
+}
+function prev() {
+  if (current > 0) {
+    current--;
+    flipped = false;
+    cardEl.classList.remove('flipped');
+    render();
+  }
+}
+function shuffle() {
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+function resetOrder() {
+  order = CARDS.map((_, i) => i);
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+
+cardEl.addEventListener('click', flip);
+document.getElementById('flipBtn').addEventListener('click', flip);
+document.getElementById('nextBtn').addEventListener('click', next);
+document.getElementById('prevBtn').addEventListener('click', prev);
+document.getElementById('shuffleBtn').addEventListener('click', shuffle);
+document.getElementById('resetBtn').addEventListener('click', resetOrder);
+
+document.addEventListener('keydown', (e) => {
+  if (e.code === 'Space') { e.preventDefault(); flip(); }
+  if (e.code === 'ArrowRight') next();
+  if (e.code === 'ArrowLeft') prev();
+});
+
+document.getElementById('srToggle').addEventListener('click', () => {
+  srEnabled = !srEnabled;
+  document.getElementById('srToggle').classList.toggle('on', srEnabled);
+  document.getElementById('srStatus').textContent = srEnabled ? 'Reviewing due cards only' : '';
+  document.getElementById('filters').style.display = srEnabled ? 'none' : 'flex';
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+});
+
+document.getElementById('learningBtn').addEventListener('click', () => {
+  const vis = visibleIndices();
+  gradeCard(vis[current], false);
+});
+document.getElementById('gotItBtn').addEventListener('click', () => {
+  const vis = visibleIndices();
+  gradeCard(vis[current], true);
+});
+
+buildFilters();
+loadSrState().then(render);
+</script>
+</body>
+</html>
