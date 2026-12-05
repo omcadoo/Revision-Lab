@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-<script>try{document.documentElement.dataset.theme="a"}catch(e){document.documentElement.dataset.theme="a"}</script>
+<script>try{document.documentElement.dataset.theme="b"}catch(e){document.documentElement.dataset.theme="b"}</script>
 <meta charset="utf-8">
 <meta name="theme-color" content="#faf9f6">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -530,7 +530,8 @@ table.libt td{min-width:110px;background:transparent}
 html[data-theme=a] table.libt tbody th{background:var(--surface);color:#111;font:500 13px/1.35 var(--sans);text-transform:none;letter-spacing:0}
 html[data-theme=a] table.libt tbody th .mono{font-family:var(--monof)}
 .cwgrid{gap:1px!important;background:#111!important;border:3px solid #111!important;border-radius:0!important;padding:0!important}.cwgrid .b{background:#111!important;border-radius:0!important}.cwcell{border-radius:0!important;box-shadow:none!important;background:#fff}.cwcell .no{font-size:9px;line-height:1;top:2px;left:2px}.cwcell input{border-radius:0!important}
-</style>
+.crumbs{font-size:13px;margin:4px 0 2px;opacity:.8}.restitle{margin:2px 0 10px}.revnav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}.revl{display:inline-block;border:1px solid currentColor;padding:4px 9px;font:500 12.5px/1.3 var(--sans);text-decoration:none;color:inherit;background:transparent}.revl:hover,.revl:focus-visible{text-decoration:underline}.revl.on{background:#1B1F3B;color:#fff;border-color:#1B1F3B}.revcell{min-width:260px}.revcell .revl{margin:2px 3px 2px 0;font-size:11.5px;padding:3px 7px}
+html[data-theme] nav.revnav a.revl{display:inline-block;width:auto;margin:0;padding:6px 12px;border:1px solid var(--line2);border-radius:999px;background:var(--panelc);color:var(--ink);font:500 13px/1.3 var(--sans);text-decoration:none}html[data-theme] nav.revnav a.revl:hover{border-color:var(--accent);color:var(--accent)}html[data-theme] nav.revnav a.revl.on{background:var(--accent);border-color:var(--accent);color:#fff}html[data-theme] nav.revnav{display:flex;flex-direction:row;flex-wrap:wrap;align-items:flex-start;width:auto;gap:8px;margin:6px 0 18px}</style>
 </head>
 <body>
 <header class="top">
@@ -734,7 +735,7 @@ function header(){
  c.push('<div class="chip"><b>'+due+'</b><span>due now</span></div>');$('#count').innerHTML=c.join('');
  $('#nav').innerHTML=VIEWS.map(v=>'<a href="#'+v[0]+'"'+(ui.view===v[0]?' aria-current="page"':'')+'>'+v[1]+'</a>').join('');
 }
-function render(){const keep={};document.querySelectorAll('.row3d[id]').forEach(r=>keep[r.id]=r.scrollLeft);header();const f={home:vHome,setup:vSetup,diagnose:vDiagnose,timetable:vTimetable,make:vMake,library:vLibrary,study:vStudy,check:vCheck,track:vTrack}[ui.view]||vHome;$('#view').innerHTML=(state.demo?'<p class="demo">Example data. When you’re ready,&nbsp;<a href="#setup">start fresh in Set up</a></p>':'')+f();for(const id in keep){const r=document.getElementById(id);if(r)r.scrollLeft=keep[id]}}
+function render(){const keep={};document.querySelectorAll('.row3d[id]').forEach(r=>keep[r.id]=r.scrollLeft);header();const f={res:vRes,home:vHome,setup:vSetup,diagnose:vDiagnose,timetable:vTimetable,make:vMake,library:vLibrary,study:vStudy,check:vCheck,track:vTrack}[ui.view]||vHome;$('#view').innerHTML=(state.demo?'<p class="demo">Example data. When you’re ready,&nbsp;<a href="#setup">start fresh in Set up</a></p>':'')+f();for(const id in keep){const r=document.getElementById(id);if(r)r.scrollLeft=keep[id]}}
 
 const FAM={phil:'var(--phil)',psych:'var(--psych)'};
 const SUBJSYM={phil:'Ph',psych:'Ps'};
@@ -782,6 +783,15 @@ function vTimetable(){
 
 function resHead(r){const t=topicById(r.topicId);const lab=r.label==='library'?'<span class="tag ok">Course library</span> <span class="tag ai">Awaiting teacher check</span>':r.label==='example'?'<span class="tag">Example</span>':r.label==='notes'?'<span class="tag">From your notes + AI</span>':'<span class="tag ai">AI-made, unchecked</span>';const chk=r.checked?(r.checked.wrong?'<span class="tag bad">'+r.checked.wrong+' to fix</span>':'<span class="tag ok">Fact-checked '+fmt(r.checked.date)+'</span>'):'';return '<div class="reshead"><div><h3>'+esc(TYPES[r.type].label)+'</h3><span class="note">'+esc(t?SPEC[t.subj].name+' · '+t.name:'Topic not in your subjects')+'</span></div><div class="row">'+lab+chk+'<button class="s" data-act="toCheck" data-id="'+esc(r.id)+'">Fact-check</button><button class="s" data-act="exportRes" data-id="'+esc(r.id)+'">Download</button><button class="s" data-act="closeRes">Close</button></div></div>'+(arr(r.corrections).length?'<div><b>Corrections you accepted</b>'+r.corrections.map(c=>'<p class="corr"><s>'+esc(c.claim)+'</s><br>'+esc(c.correction)+'</p>').join('')+'</div>':'')}
 function fld(r,f,ph,tag){const v=esc((r.student||{})[f]||'');return tag==='input'?'<input data-res="'+esc(r.id)+'" data-f="'+f+'" value="'+v+'" placeholder="'+esc(ph)+'" style="width:100%">':'<textarea data-res="'+esc(r.id)+'" data-f="'+f+'" placeholder="'+esc(ph)+'">'+v+'</textarea>'}
+
+const REV=[['cornell','Cornell notes'],['flash','Flashcards'],['quizres','Quiz'],['crossword','Crossword'],['cloze','Fill the blanks'],['map','Mind map'],['blurtsheet','BLURT sheet'],['summary','Summary'],['model','Model answer'],['exam','Exam questions'],['course','Booklets, texts & videos']];
+function revLinks(tid,cur){const c=libFor(tid);if(!c)return '';const conv=libConvert(c);return REV.filter(([k])=>conv[k]).map(([k,l])=>'<a class="revl'+(k===cur?' on':'')+'" href="#r/'+encodeURIComponent(tid)+'/'+k+'"'+(k===cur?' aria-current="page"':'')+'>'+esc(l)+'</a>').join('')}
+function libRes(tid,type){const c=libFor(tid);if(!c)return null;const conv=libConvert(c);if(!conv[type])return null;let r=state.library.find(x=>x.topicId===tid&&x.type===type&&x.label==='library');if(!r){r={id:rid(),topicId:tid,type:type,created:new Date().toISOString(),data:conv[type],label:'library',student:{},corrections:[],checked:null};state.library.unshift(r);markRes(r)}else{r.data=conv[type]}return r}
+function vRes(){const q=ui.rr||{};const t=topicById(q.tid);if(!LIB)return '<div class="panel"><p>Loading the course resources…</p></div>';
+ if(!t||!libFor(q.tid))return '<div class="panel"><h2>Resource not found</h2><p>That link doesn’t match a spec point. <a href="#library">Go to the Library</a>.</p></div>';
+ const type=q.type||'cornell';const r=libRes(q.tid,type);ui.openRes=r?r.id:null;
+ const sec=SPEC[t.subj];
+ return '<p class="crumbs"><a href="#library">Library</a> › '+esc(sec.name)+' › '+esc(t.section)+'</p><h2 class="restitle">'+esc(t.name)+'</h2><nav class="revnav" aria-label="Resources for this spec point">'+revLinks(q.tid,type)+'</nav>'+(r?renderRes(r):'<div class="panel"><p>There isn’t a '+esc((TYPES[type]||{label:type}).label.toLowerCase())+' for this spec point yet.</p></div>')}
 function renderRes(r){const d=r.data||{};let b='';
  if(r.type==='cornell')b='<div class="cornell"><div class="cue"><h3>Cue questions</h3><p class="note">Write your own questions for each section first.</p>'+fld(r,'cues','Your cue questions…')+'<details><summary>Suggested cues</summary><ul class="pts">'+arr(d.cues).map(c=>'<li>'+esc(c)+'</li>').join('')+'</ul></details></div><div><h3>'+esc(d.title||'Notes')+'</h3>'+arr(d.sections).map(s=>'<b>'+esc(s.heading)+'</b><ul class="pts">'+arr(s.points).map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul>').join('')+(arr(d.terms).length?'<b>Key terms</b><ul class="pts">'+d.terms.map(t=>'<li><b>'+esc(t.term)+'</b>: '+esc(t.def)+'</li>').join('')+'</ul>':'')+'</div><div class="sum"><h3>Your summary</h3>'+fld(r,'summary','Sum up the topic in your own words, 3–4 sentences…')+'</div></div>';
  else if(r.type==='flash')b='<p class="note">Say or write your answer before you open each card. For spaced review, use Study → Flashcards.</p><div class="flash">'+arr(d.cards).map(c=>'<div class="card"><p><b>'+esc(c.q)+'</b></p><details><summary>Answer</summary><p>'+esc(c.a)+'</p></details></div>').join('')+'</div>';
@@ -863,7 +873,7 @@ const A={
  addLib:(b,id)=>{const c=libFor(id);if(!c)return;const conv=libConvert(c);let first=null;for(const ty of Object.keys(conv)){let r=state.library.find(x=>x.topicId===id&&x.type===ty&&x.label==='library');if(!r){r={id:rid(),topicId:id,type:ty,created:new Date().toISOString(),data:conv[ty],label:'library',student:{},corrections:[],checked:null};state.library.unshift(r);markRes(r)}first=first||r.id}ui.make.topic=id;ui.openRes=first;ui.make.log='Course library resources added to your library.';ui.make.err=false;location.hash==='#make'?render():(location.hash='make')},
  backupDl:()=>deliver('revision-lab-backup-'+today()+'.json',JSON.stringify(strip(state)),$('#bkmsg')),
  openRes:(b,id)=>{ui.openRes=id;render();const el=document.querySelector('.res');if(el)el.scrollIntoView({block:'start'})},
- closeRes:()=>{ui.openRes=null;render()},
+ closeRes:()=>{if(ui.view==='res'){location.hash='library';return}ui.openRes=null;render()},
  delRes:(b,id)=>{state.library=state.library.filter(r=>r.id!==id);deleted.push(id);if(ui.openRes===id)ui.openRes=null;save();render()},
  exportRes:(b,id)=>{const r=state.library.find(x=>x.id===id);if(!r)return;const t=topicById(r.topicId);const extra=Object.entries(r.student||{}).filter(([k,v])=>!k.startsWith('img')&&v).map(([k,v])=>'\n## My '+k+'\n'+v).join('\n');deliver(slug(TYPES[r.type].label+' '+(t?t.name:''))+'.md','# '+TYPES[r.type].label+(t?' — '+t.name:'')+'\n'+(r.label==='ai'?'(AI-made, check before relying on it)\n':'')+'\n'+(r.type==='cloze'?clozeSheet(r.data||{}):r.type==='crossword'?cwSheet(r):resText(r))+extra,null)},
  getBooklet:async(b)=>{const h=b.dataset.href,n=b.dataset.name||'Booklet.docx',m=$('#blmsg');if(m)m.textContent='Preparing '+n+'…';try{const r=await fetch(h);if(!r.ok)throw 0;const blob=await r.blob();if(DL){await DL.save({filename:n,data:blob});if(m)m.textContent='Saved '+n+'.';return}const u=URL.createObjectURL(blob);const a=document.createElement('a');a.href=u;a.download=n;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),3000);if(m)m.textContent='Downloading '+n+'.'}catch(e){if(m)m.textContent='That booklet could not be downloaded in this view.'}},
@@ -897,7 +907,7 @@ async function startQuick(id){const t=topicById(id);if(!t)return;ui.view='diagno
 async function markQuick(){const q=ui.quick;const t=topicById(q.id);q.busy=true;q.msg='Marking…';render();
  try{const d=clean(await ask(RULES+'\n'+ctx(t)+'\nTASK: Mark the student\'s answers. For each, a mark from 0 to 2 against the key points and one sentence of feedback; then an overall percentage.\n\n'+q.qs.map((x,i)=>'Q'+(i+1)+': '+x.q+'\nKey points: '+arr(x.points).join('; ')+'\nStudent: '+(q.ans[i]||'(blank)')).join('\n\n')+'\n\nJSON: {"results":[{"mark":0,"feedback":string}],"overall":0}','quick'));q.res=d;const p=Math.max(0,Math.min(100,Math.round(Number(d.overall)||0)));logReview(q.id,p);q.msg='Scored '+p+'% — added to your timetable.'}catch(e){q.msg=errMsg(e);q.err=true}q.busy=false;render()}
 async function generate(){const m=ui.make;const t=topicById(m.topic);if(!t){m.log='Choose a spec point first.';m.err=true;return render()}if(!m.types.length){m.log='Tick at least one resource.';m.err=true;return render()}
- m.busy=true;m.err=false;const made=[];for(const ty of m.types){m.log='Making '+TYPES[ty].label.toLowerCase()+' ('+(made.length+1)+' of '+m.types.length+')…';render();
+ m.busy=true;m.err=false;const made=[];for(const ty of m.types){const lr=(ty!=='cloze'||m.cloze==='both')?libRes(t.id,ty):null;if(lr){made.push(lr.id);continue}m.log='Making '+TYPES[ty].label.toLowerCase()+' ('+(made.length+1)+' of '+m.types.length+')…';render();
   try{const d=clean(await ask(RULES+'\n'+ctx(t)+'\nTASK: '+(ty==='cloze'?clozePrompt(m.cloze):TYPES[ty].prompt)));if(ty==='cloze')d.format=m.cloze;const r={id:rid(),topicId:t.id,type:ty,created:new Date().toISOString(),data:d,label:state.materials[t.subj]?'notes':'ai',student:{},corrections:[],checked:null};state.library.unshift(r);markRes(r);made.push(r.id)}catch(e){m.log=errMsg(e);m.err=true;break}}
  m.busy=false;if(made.length){ui.openRes=made[0];if(!m.err)m.log='Made '+made.length+' resource'+(made.length>1?'s':'')+'. The first is open below; the rest are in your library.'}render()}
 async function startMixed(){const picks=interleave(priority()).slice(0,4).map(p=>p.t);if(!picks.length)return;ui.study.mixed={busy:true,msg:'Mixing questions from '+picks.length+' topics…'};render();
@@ -958,7 +968,7 @@ function vLibrary(){
   const secRows=LSECTION.filter(([ty])=>tlFilterOk(ty)).map(([ty,v])=>'<div class="libslot"><span>'+esc(LT[ty].l)+(v?' · '+v:'')+'</span>'+tlCell(scope,ty,v)+'</div>').join('');
   const cols=LPOINT.filter(tlFilterOk);
   h+='<section class="libsec"><h3><span class="mono">'+(si+1)+'</span> '+esc(s[1])+' <small>'+esc(s[0])+'</small></h3>'+(secRows&&!q?'<div class="libslots">'+secRows+'</div>':'');
-  if(cols.length&&ts.length)h+='<div class="scroll"><table class="libt"><thead><tr><th>Spec point</th>'+cols.map(c=>'<th>'+esc(LT[c].c)+'</th>').join('')+'</tr></thead><tbody>'+ts.map(t=>{const n=pts.filter(p=>p.subj===k&&p.section===s[1]).indexOf(t)+1;return '<tr><th scope="row"><span class="mono">'+(si+1)+'.'+n+'</span> '+esc(t.name)+'</th>'+cols.map(c=>'<td>'+tlCell(t.id,c,null)+'</td>').join('')+'</tr>'}).join('')+'</tbody></table></div>';
+  if(cols.length&&ts.length)h+='<div class="scroll"><table class="libt"><thead><tr><th>Spec point</th><th>Revision resources (open straight away)</th>'+cols.map(c=>'<th>'+esc(LT[c].c)+'</th>').join('')+'</tr></thead><tbody>'+ts.map(t=>{const n=pts.filter(p=>p.subj===k&&p.section===s[1]).indexOf(t)+1;return '<tr><th scope="row"><span class="mono">'+(si+1)+'.'+n+'</span> '+esc(t.name)+'</th><td class="revcell">'+(revLinks(t.id,'')||'<span class="note">—</span>')+'</td>'+cols.map(c=>'<td>'+tlCell(t.id,c,null)+'</td>').join('')+'</tr>'}).join('')+'</tbody></table></div>';
   h+='</section>'})});
  return h}
 function tlForm(scope,type,variant,item){
@@ -1020,13 +1030,13 @@ document.addEventListener('keydown',e=>{const el=e.target;if(!el.dataset||!el.da
  if(e.key==='Enter'||e.key===' '){e.preventDefault();if(cwAt(L,k).length>1){st.dir=st.dir==='a'?'d':'a';cwHighlight(key,k)}return}
  if(e.key==='Tab'){const es=L.entries;const cur=cwAt(L,k).find(x=>x.d===st.dir);const i=es.indexOf(cur);const nx=es[(i+(e.shiftKey?es.length-1:1))%es.length];if(nx){e.preventDefault();st.dir=nx.d;const n=cwInput(key,cellKey(nx,0));if(n)n.focus()}return}
  if(/^[a-z]$/i.test(e.key)&&!e.ctrlKey&&!e.metaKey&&!e.altKey){e.preventDefault();el.value=e.key.toUpperCase();st.vals[k]=el.value;el.parentElement.classList.remove('ok','bad');cwStep(key,k,1)}});
-function route(){const h=location.hash.slice(1);ui.view=VIEWS.some(v=>v[0]===h)?h:'home';render();window.scrollTo({top:0})}
+function route(){const h=decodeURIComponent(location.hash.slice(1));if(h.startsWith('r/')){const p=h.slice(2).split('/');ui.view='res';ui.rr={tid:p[0],type:p[1]||''};render();window.scrollTo({top:0});return}ui.view=VIEWS.some(v=>v[0]===h)?h:'home';render();window.scrollTo({top:0})}
 window.addEventListener('hashchange',route);
 
 state=load()||demoState();
 Promise.all(['epistemology','moral','god','mind'].map(f=>fetch('data/aqa-7172/'+f+'.json').then(r=>r.ok?r.json():null).catch(()=>null))).then(js=>{const m={subject:'aqa-7172',topics:{}};js.forEach(j=>{if(j&&j.topics)Object.assign(m.topics,j.topics)});LIB=m;render()});
 ui.view=VIEWS.some(v=>v[0]===location.hash.slice(1))?location.hash.slice(1):'home';
-render();
+if(location.hash.startsWith('#r/')){route()}else render();
 setSync('Saved on this device, in this browser');
 (async()=>{const C=window.claude;if(!C||!C.use){setSync('Saved on this device, in this browser');return}
  C.use('sample').then(s=>{S=s;if(!s)setSync('AI not available in this view — saving in this browser')}).catch(()=>{});
