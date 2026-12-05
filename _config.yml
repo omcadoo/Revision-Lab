@@ -1,24 +1,37 @@
 # Jekyll settings. The Revision Lab app (index.html) has no front matter, so Jekyll copies it unchanged.
 # Only pages under trial/ use the theme.
 title: Revision Lab
+subtitle: AQA A-Level Philosophy (7172)
 description: AQA A-Level Philosophy (7172) revision resources
 baseurl: /Revision-Lab
 url: https://omcadoo.github.io
+locale: en-GB
 
-remote_theme: just-the-docs/just-the-docs@v0.10.1
+remote_theme: mmistakes/minimal-mistakes@4.28.1
+minimal_mistakes_skin: air
 plugins:
   - jekyll-remote-theme
+  - jekyll-include-cache
 
-color_scheme: revision
-search_enabled: true
-heading_anchors: true
-back_to_top: true
-back_to_top_text: "Back to top"
-aux_links:
-  "Open the Revision Lab app": "https://omcadoo.github.io/Revision-Lab/"
-aux_links_new_tab: false
-nav_external_links: []
-footer_content: "Revision Lab &middot; AQA A-Level Philosophy (7172)"
+search: true
+search_full_content: true
+breadcrumbs: true
+atom_feed:
+  hide: true
+footer:
+  links: []
+copyright: "Revision Lab &middot; AQA A-Level Philosophy (7172)"
+
+defaults:
+  - scope:
+      path: "trial"
+    values:
+      layout: single
+      author_profile: false
+      share: false
+      related: false
+      read_time: false
+      comments: false
 
 exclude:
   - README.md

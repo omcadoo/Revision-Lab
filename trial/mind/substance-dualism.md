@@ -1,60 +1,63 @@
 ---
 title: "Substance Dualism"
-parent: "Metaphysics of Mind"
-nav_order: 1
+excerpt: "Substance dualism holds that the mind is a non-physical substance distinct from, but interacting with, the body."
 permalink: /trial/mind/substance-dualism/
+toc: true
+toc_sticky: true
+toc_label: "On this page"
+sidebar:
+  nav: "trial"
+header:
+  overlay_color: "#1b1f3b"
+  actions:
+    - label: "Open the Revision Lab app"
+      url: "/"
 ---
-
-# Substance Dualism
-{: .no_toc }
-
-<p class="fs-5 fw-300">Substance dualism holds that the mind is a non-physical substance distinct from, but interacting with, the body.</p>
-<p><a class="btn btn-primary mr-2" href="../../../">Open the Revision Lab app</a></p>
 
 ## Booklets
 
-<ul>
-<li><a href="../../../booklets/Annotated%20Booklet%20-%20Substance%20Dualism.docx">Substance Dualism (annotated)</a> <span class="label label-blue">DOCX</span></li>
-<li><a href="../../../booklets/Booklet%20-%20Substance%20Dualism.docx">Substance Dualism (blank)</a> <span class="label label-blue">DOCX</span></li>
-<li><a href="../../../mind/Substance%20Dualism%20-%20Knowledge%20Organiser.pdf">Substance Dualism knowledge organiser</a> <span class="label label-blue">PDF</span></li>
+<ul class="rl-list">
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Substance%20Dualism.docx">Substance Dualism (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Substance%20Dualism.docx">Substance Dualism (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Substance%20Dualism%20-%20Knowledge%20Organiser.pdf">Substance Dualism knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
-<ul>
-<li><a href="../../../decks/Philosophy%20Deck%20-%20Substance%20Dualism.pptx">Substance Dualism lesson deck</a> <span class="label label-blue">PPTX</span></li>
+<ul class="rl-list">
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Substance%20Dualism.pptx">Substance Dualism lesson deck</a></li>
 </ul>
 
-## Worksheets & scaffolds
+## Worksheets
 
-<ul>
-<li><a href="../../../mind/Substance%20Dualism%20-%20Scaffold%20%28Advanced%29.docx">Substance Dualism essay scaffold (advanced)</a> <span class="label label-blue">DOCX</span></li>
-<li><a href="../../../mind/Substance%20Dualism%20-%20Scaffold%20%28Basic%29.docx">Substance Dualism essay scaffold (basic)</a> <span class="label label-blue">DOCX</span></li>
+<ul class="rl-list">
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Substance%20Dualism%20-%20Scaffold%20%28Advanced%29.docx">Substance Dualism essay scaffold (advanced)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Substance%20Dualism%20-%20Scaffold%20%28Basic%29.docx">Substance Dualism essay scaffold (basic)</a></li>
 </ul>
 
-## Model answers & plans
+## Model answers and plans
 
-<ul>
-<li><a href="../../../mind/Substance%20Dualism%20-%20Model%20Essay%20Plan.docx">Substance Dualism model essay plan (25 marks)</a> <span class="label label-blue">DOCX</span></li>
+<ul class="rl-list">
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Substance%20Dualism%20-%20Model%20Essay%20Plan.docx">Substance Dualism model essay plan (25 marks)</a></li>
 </ul>
 
 ## Handouts
 
-<ul>
-<li><a href="../../../mind/Substance%20Dualism%20-%20Flashcards.html">Substance Dualism flashcards (opens in a browser)</a> <span class="label label-blue">HTML</span></li>
-<li><a href="../../../mind/Substance%20Dualism%20-%20Mind%20Map.pdf">Substance Dualism mind map</a> <span class="label label-blue">PDF</span></li>
-<li><a href="../../../mind/Substance%20Dualism%20-%20Set%20Texts.docx">Substance Dualism set texts (citations)</a> <span class="label label-blue">DOCX</span></li>
+<ul class="rl-list">
+<li><span class="rl-badge">HTML</span><a href="../../../mind/Substance%20Dualism%20-%20Flashcards.html">Substance Dualism flashcards (opens in a browser)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Substance%20Dualism%20-%20Mind%20Map.pdf">Substance Dualism mind map</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Substance%20Dualism%20-%20Set%20Texts.docx">Substance Dualism set texts (citations)</a></li>
 </ul>
 
-## Videos
+## Videos and audio
 
-<ul>
-<li><a href="https://www.youtube.com/watch?v=3SJROTXnmus" target="_blank" rel="noopener">Where Does Your Mind Reside? (#22)</a> <span class="label label-purple">VIDEO</span> <span class="fs-2 text-grey-dk-000">Crash Course Philosophy</span></li>
-<li><a href="https://www.youtube.com/watch?v=v_qSC3LJOxc" target="_blank" rel="noopener">Substance dualism</a> <span class="label label-purple">VIDEO</span> <span class="fs-2 text-grey-dk-000">philosophyalevel.com (AQA 7172)</span></li>
-<li><a href="https://royalinstitutephilosophy.org/event/should-we-be-cartesian-dualists/" target="_blank" rel="noopener">Mind and Body: Cartesian Dualism (Emily Thomas)</a> <span class="label label-purple">VIDEO</span> <span class="fs-2 text-grey-dk-000">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
-<li><a href="https://www.wi-phi.com/videos/mind-body-dualism/" target="_blank" rel="noopener">Mind Body Dualism</a> <span class="label label-purple">VIDEO</span> <span class="fs-2 text-grey-dk-000">Wi-Phi (Wireless Philosophy)</span></li>
-<li><a href="https://www.bbc.co.uk/programmes/b010mvcp" target="_blank" rel="noopener">Cogito Ergo Sum</a> <span class="label label-blue">LINK</span> <span class="fs-2 text-grey-dk-000">BBC Radio 4 &#183; In Our Time (audio)</span></li>
-<li><a href="https://massolit.io/playlists/1129" target="_blank" rel="noopener">Metaphysics of Mind playlist (Descartes and dualism)</a> <span class="label label-purple">VIDEO</span> <span class="fs-2 text-grey-dk-000">MASSOLIT (subscription)</span></li>
+<ul class="rl-list">
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.youtube.com/watch?v=3SJROTXnmus" target="_blank" rel="noopener">Where Does Your Mind Reside? (#22)</a> <span class="rl-note">Crash Course Philosophy</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.youtube.com/watch?v=v_qSC3LJOxc" target="_blank" rel="noopener">Substance dualism</a> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://royalinstitutephilosophy.org/event/should-we-be-cartesian-dualists/" target="_blank" rel="noopener">Mind and Body: Cartesian Dualism (Emily Thomas)</a> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.wi-phi.com/videos/mind-body-dualism/" target="_blank" rel="noopener">Mind Body Dualism</a> <span class="rl-note">Wi-Phi (Wireless Philosophy)</span></li>
+<li><span class="rl-badge">LINK</span><a href="https://www.bbc.co.uk/programmes/b010mvcp" target="_blank" rel="noopener">Cogito Ergo Sum</a> <span class="rl-note">BBC Radio 4 &#183; In Our Time (audio)</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://massolit.io/playlists/1129" target="_blank" rel="noopener">Metaphysics of Mind playlist (Descartes and dualism)</a> <span class="rl-note">MASSOLIT (subscription)</span></li>
 </ul>
 
 ## Key points
@@ -63,10 +66,18 @@ permalink: /trial/mind/substance-dualism/
 - Conceivability argument: mind could exist without body.
 - Interactionism: mind and body causally affect each other.
 
+## Evaluation
+
+- Both arguments face strong replies.
+- Ryle: dualism rests on a category mistake.
+- Other minds becomes a serious problem.
+- Interaction is conceptually and empirically problematic.
+
 ## Exam questions
 
-<h3>12 marks</h3>
-<p class="fs-3 text-grey-dk-000">Two 5-mark explanations and one sentence linking them. No evaluation.</p>
+### 12 marks
+
+<p class="notice--info">Two 5-mark explanations and one sentence linking them. No evaluation.</p>
 <div class="exam-list">
 <details><summary>Explain substance dualism and the indivisibility argument for substance dualism (Descartes)</summary><ul><li>Part 1 (5 marks): Explain substance dualism.</li><li>Part 2 (5 marks): Explain the indivisibility argument for substance dualism (Descartes).</li><li>Link: one sentence showing how this supports substance dualism.</li><li>No evaluation: don&#39;t add responses, counter-arguments or a judgement that the question doesn&#39;t ask for.</li></ul></details>
 <details><summary>Explain substance dualism and the conceivability argument for substance dualism (Descartes)</summary><ul><li>Part 1 (5 marks): Explain substance dualism.</li><li>Part 2 (5 marks): Explain the conceivability argument for substance dualism (Descartes).</li><li>Link: one sentence showing how this supports substance dualism.</li><li>No evaluation: don&#39;t add responses, counter-arguments or a judgement that the question doesn&#39;t ask for.</li></ul></details>
@@ -82,7 +93,9 @@ permalink: /trial/mind/substance-dualism/
 <details><summary>Explain substance/interactionist dualism and the empirical interaction problem</summary><ul><li>Part 1 (5 marks): Explain substance/interactionist dualism.</li><li>Part 2 (5 marks): Explain the empirical interaction problem.</li><li>Link: one sentence naming the claim or premise of substance/interactionist dualism that this targets.</li><li>No evaluation: don&#39;t add responses, counter-arguments or a judgement that the question doesn&#39;t ask for.</li></ul></details>
 <details><summary>Outline the issues of conceptual and empirical interaction facing substance/interactionist dualism</summary><ul><li>Part 1 (5 marks): Explain the conceptual interaction problem: how can a non-spatial mind cause physical movement?</li><li>Part 2 (5 marks): Explain the empirical interaction problem: interaction appears to break the causal closure of the physical and the conservation of energy.</li><li>Link: one sentence showing that both target the interactionist claim that mind and body causally interact.</li><li>No evaluation: don&#39;t add responses, counter-arguments or a judgement that the question doesn&#39;t ask for.</li></ul></details>
 </div>
-<h3>25 marks</h3>
+
+### 25 marks
+
 <div class="exam-list">
 <details><summary>Is substance dualism a convincing account of mind?</summary><ul><li>Introduction states a clear thesis that answers the question.</li><li>Sets out the strongest arguments on each side, accurately and with examples.</li><li>Evaluates each objection and response rather than just describing them.</li><li>Reaches a reasoned conclusion consistent with the thesis.</li></ul></details>
 <details><summary>Critically assess whether substance dualism overcomes the mind-body problem</summary><ul><li>Introduction states a clear thesis that answers the question.</li><li>Sets out the strongest arguments on each side, accurately and with examples.</li><li>Evaluates each objection and response rather than just describing them.</li><li>Reaches a reasoned conclusion consistent with the thesis.</li></ul></details>

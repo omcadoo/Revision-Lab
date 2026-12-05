@@ -1,0 +1,58 @@
+---
+# Minimal Mistakes stylesheet with the Revision Lab house palette (navy, teal, maroon, gold on cream).
+---
+
+@charset "utf-8";
+
+$primary-color: #2f6f6b;
+$link-color: #2f6f6b;
+$link-color-hover: #1b1f3b;
+$link-color-visited: #2f6f6b;
+$text-color: #2a2a2e;
+$masthead-link-color: #1b1f3b;
+$masthead-link-color-hover: #2f6f6b;
+$navicon-link-color-hover: #2f6f6b;
+$footer-background-color: #1b1f3b;
+$sans-serif: Calibri, "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+$serif: Cambria, Georgia, "Times New Roman", serif;
+$global-font-family: $sans-serif;
+$header-font-family: $serif;
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+/* ---- Revision Lab touches ---- */
+.masthead { border-bottom: 4px solid #c9a227; }
+.site-title { font-family: $serif; font-weight: 700; color: #1b1f3b; }
+.site-subtitle { color: #6b6b70; }
+.page__footer { color: #e8e6df; border-top: 4px solid #c9a227; }
+.page__footer a, .page__footer-copyright { color: #e8e6df; }
+.page__hero--overlay { border-bottom: 4px solid #c9a227; }
+.page__hero--overlay .page__title { font-family: $serif; }
+.page__hero--overlay .btn--light-outline { border-color: #c9a227; color: #fff; }
+.page__hero--overlay .btn--light-outline:hover { background: #c9a227; color: #1b1f3b; }
+.page__content h2 { font-family: $serif; color: #1b1f3b; border-bottom: 3px solid #c9a227; padding-bottom: .3em; }
+.page__content h3 { font-family: $serif; color: #7a2e3b; }
+.nav__list .nav__sub-title { color: #1b1f3b; border-bottom-color: #c9a227; }
+
+.rl-list { list-style: none; margin-left: 0; padding-left: 0; }
+.rl-list li { display: flex; align-items: center; gap: .6em; padding: .45em .7em; margin: .3em 0; background: #fbfaf6; border: 1px solid #e4e1d6; border-left: 4px solid #2f6f6b; border-radius: 4px; }
+.rl-list li a { text-decoration: none; font-weight: 600; flex: 1 1 auto; }
+.rl-badge { display: inline-block; font-size: .62em; font-weight: 700; letter-spacing: .06em; padding: .2em .6em; border-radius: 3px; background: #1b1f3b; color: #fff; text-transform: uppercase; }
+.rl-badge--video { background: #7a2e3b; }
+.rl-badge--pdf { background: #3e6b4f; }
+.rl-badge--pptx { background: #c9a227; color: #1b1f3b; }
+.rl-note { font-size: .8em; color: #6b6b70; }
+
+.exam-list details { border: 1px solid #e4e1d6; border-radius: 4px; padding: .5em .8em; margin: .4em 0; background: #fbfaf6; }
+.exam-list summary { cursor: pointer; font-weight: 600; color: #1b1f3b; }
+.exam-list details ul { margin-top: .5em; }
+
+.feature__item .archive__item { border-top: 6px solid #2f6f6b; background: #fff; border-radius: 4px; padding: 0 1em 1em; box-shadow: 0 1px 3px rgba(27,31,59,.12); }
+.feature__item:nth-child(2) .archive__item { border-top-color: #7a2e3b; }
+.feature__item:nth-child(3) .archive__item { border-top-color: #1b1f3b; }
+.feature__item:nth-child(4) .archive__item { border-top-color: #c9a227; }
+.archive__item-title { font-family: $serif; }
+
+@media (min-width: 64em) { .feature__wrapper .feature__item { width: calc(50% - 1em); } }
+

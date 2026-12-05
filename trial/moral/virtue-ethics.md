@@ -1,50 +1,53 @@
 ---
 title: "Aristotelian Virtue Ethics"
-parent: "Moral Philosophy"
-nav_order: 3
+excerpt: "Aristotle's ethics says we flourish by developing virtues of character, means between extremes, through habit and practical wisdom."
 permalink: /trial/moral/virtue-ethics/
+toc: true
+toc_sticky: true
+toc_label: "On this page"
+sidebar:
+  nav: "trial"
+header:
+  overlay_color: "#1b1f3b"
+  actions:
+    - label: "Open the Revision Lab app"
+      url: "/"
 ---
-
-# Aristotelian Virtue Ethics
-{: .no_toc }
-
-<p class="fs-5 fw-300">Aristotle&#39;s ethics says we flourish by developing virtues of character, means between extremes, through habit and practical wisdom.</p>
-<p><a class="btn btn-primary mr-2" href="../../../">Open the Revision Lab app</a></p>
 
 ## Booklets
 
-<ul>
-<li><a href="../../../booklets/Annotated%20Booklet%20-%20Virtue%20Ethics.docx">Virtue Ethics (annotated)</a> <span class="label label-blue">DOCX</span></li>
-<li><a href="../../../booklets/Booklet%20-%20Virtue%20Ethics.docx">Virtue Ethics (blank)</a> <span class="label label-blue">DOCX</span></li>
+<ul class="rl-list">
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Virtue%20Ethics.docx">Virtue Ethics (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Virtue%20Ethics.docx">Virtue Ethics (blank)</a></li>
 </ul>
 
 ## Lesson deck
 
-<ul>
-<li><a href="../../../decks/Philosophy%20Deck%20-%20Aristotelian%20Virtue%20Ethics.pptx">Aristotelian Virtue Ethics lesson deck</a> <span class="label label-blue">PPTX</span></li>
+<ul class="rl-list">
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Aristotelian%20Virtue%20Ethics.pptx">Aristotelian Virtue Ethics lesson deck</a></li>
 </ul>
 
-## Worksheets & scaffolds
+## Worksheets
 
-<ul>
-<li><a href="../../../moral/Virtue%20Ethics%2025%20Mark%20Scaffold.docx">Virtue ethics 25-mark essay scaffold</a> <span class="label label-blue">DOCX</span></li>
+<ul class="rl-list">
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Virtue%20Ethics%2025%20Mark%20Scaffold.docx">Virtue ethics 25-mark essay scaffold</a></li>
 </ul>
 
-## Model answers & plans
+## Model answers and plans
 
-<ul>
-<li><a href="../../../moral/Virtue%20Ethics%20Model%20Essay.docx">Virtue ethics model essay (25 marks)</a> <span class="label label-blue">DOCX</span></li>
+<ul class="rl-list">
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Virtue%20Ethics%20Model%20Essay.docx">Virtue ethics model essay (25 marks)</a></li>
 </ul>
 
-## Videos
+## Videos and audio
 
-<ul>
-<li><a href="https://www.youtube.com/watch?v=PrvtOWEXDIQ" target="_blank" rel="noopener">Aristotle &amp; Virtue Theory (#38)</a> <span class="label label-purple">VIDEO</span> <span class="fs-2 text-grey-dk-000">Crash Course Philosophy</span></li>
-<li><a href="https://www.youtube.com/watch?v=Fjl9GZ9t2-c" target="_blank" rel="noopener">Aristotelian virtue ethics</a> <span class="label label-purple">VIDEO</span> <span class="fs-2 text-grey-dk-000">philosophyalevel.com (AQA 7172)</span></li>
-<li><a href="https://royalinstitutephilosophy.org/event/why-study-aristotles-virtue-ethics/" target="_blank" rel="noopener">Aristotle: Ethics and the Virtues (Angie Hobbs)</a> <span class="label label-purple">VIDEO</span> <span class="fs-2 text-grey-dk-000">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
-<li><a href="https://royalinstitutephilosophy.org/event/what-is-the-good-life/" target="_blank" rel="noopener">Aristotle: Human Nature and the Good Life (Angie Hobbs)</a> <span class="label label-purple">VIDEO</span> <span class="fs-2 text-grey-dk-000">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
-<li><a href="https://www.wi-phi.com/videos/the-good-life-aristotle/" target="_blank" rel="noopener">The Good Life: Aristotle</a> <span class="label label-purple">VIDEO</span> <span class="fs-2 text-grey-dk-000">Wi-Phi (Wireless Philosophy)</span></li>
-<li><a href="https://www.bbc.co.uk/programmes/p005489r" target="_blank" rel="noopener">Virtue</a> <span class="label label-blue">LINK</span> <span class="fs-2 text-grey-dk-000">BBC Radio 4 &#183; In Our Time (audio)</span></li>
+<ul class="rl-list">
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.youtube.com/watch?v=PrvtOWEXDIQ" target="_blank" rel="noopener">Aristotle &amp; Virtue Theory (#38)</a> <span class="rl-note">Crash Course Philosophy</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.youtube.com/watch?v=Fjl9GZ9t2-c" target="_blank" rel="noopener">Aristotelian virtue ethics</a> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://royalinstitutephilosophy.org/event/why-study-aristotles-virtue-ethics/" target="_blank" rel="noopener">Aristotle: Ethics and the Virtues (Angie Hobbs)</a> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://royalinstitutephilosophy.org/event/what-is-the-good-life/" target="_blank" rel="noopener">Aristotle: Human Nature and the Good Life (Angie Hobbs)</a> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.wi-phi.com/videos/the-good-life-aristotle/" target="_blank" rel="noopener">The Good Life: Aristotle</a> <span class="rl-note">Wi-Phi (Wireless Philosophy)</span></li>
+<li><span class="rl-badge">LINK</span><a href="https://www.bbc.co.uk/programmes/p005489r" target="_blank" rel="noopener">Virtue</a> <span class="rl-note">BBC Radio 4 &#183; In Our Time (audio)</span></li>
 </ul>
 
 ## Key points
@@ -56,10 +59,19 @@ permalink: /trial/moral/virtue-ethics/
 - Practical wisdom finds the right action in context.
 - Responsibility requires voluntary action: control and knowledge.
 
+## Evaluation
+
+- Strength: focuses on character, emotions and the whole life; allows partiality and friendship.
+- Gives limited guidance in hard cases.
+- Virtues can seem to clash.
+- Possible circularity between virtuous acts and persons.
+- Doubts about whether virtue always serves flourishing, and whether self-focus is egoistic.
+
 ## Exam questions
 
-<h3>12 marks</h3>
-<p class="fs-3 text-grey-dk-000">Two 5-mark explanations and one sentence linking them. No evaluation.</p>
+### 12 marks
+
+<p class="notice--info">Two 5-mark explanations and one sentence linking them. No evaluation.</p>
 <div class="exam-list">
 <details><summary>Explain Aristotelian virtue ethics and the relationship between Eudaimonia and pleasure</summary><ul><li>Part 1 (5 marks): Explain Aristotelian virtue ethics.</li><li>Part 2 (5 marks): Explain the relationship between Eudaimonia and pleasure.</li><li>Link: one sentence showing where this fits within Aristotelian virtue ethics.</li><li>No evaluation: don&#39;t add responses, counter-arguments or a judgement that the question doesn&#39;t ask for.</li></ul></details>
 <details><summary>Explain Aristotle&#39;s function argument and the relationship between virtues and function</summary><ul><li>Part 1 (5 marks): Explain Aristotle&#39;s function argument.</li><li>Part 2 (5 marks): Explain the relationship between virtues and function.</li><li>Link: one sentence showing where this fits within Aristotle&#39;s function argument.</li><li>No evaluation: don&#39;t add responses, counter-arguments or a judgement that the question doesn&#39;t ask for.</li></ul></details>
@@ -76,7 +88,9 @@ permalink: /trial/moral/virtue-ethics/
 <details><summary>Explain how Aristotelian virtue ethics could be applied to the issue of eating animals</summary><ul><li>Part 1 (5 marks): Explain the key principles of Aristotelian virtue ethics that bear on eating animals.</li><li>Part 2 (5 marks): Apply them to eating animals: what the theory would say and why, using one consistent example.</li><li>Link: one sentence giving the theory&#39;s verdict on eating animals and the principle it rests on.</li><li>No evaluation: don&#39;t add responses, counter-arguments or a judgement that the question doesn&#39;t ask for.</li></ul></details>
 <details><summary>Explain how Aristotelian virtue ethics could be applied to the issue of telling lies</summary><ul><li>Part 1 (5 marks): Explain the key principles of Aristotelian virtue ethics that bear on telling lies.</li><li>Part 2 (5 marks): Apply them to telling lies: what the theory would say and why, using one consistent example.</li><li>Link: one sentence giving the theory&#39;s verdict on telling lies and the principle it rests on.</li><li>No evaluation: don&#39;t add responses, counter-arguments or a judgement that the question doesn&#39;t ask for.</li></ul></details>
 </div>
-<h3>25 marks</h3>
+
+### 25 marks
+
 <div class="exam-list">
 <details><summary>Assess Aristotelian virtue ethics</summary><ul><li>Introduction states a clear thesis that answers the question.</li><li>Sets out the strongest arguments on each side, accurately and with examples.</li><li>Evaluates each objection and response rather than just describing them.</li><li>Reaches a reasoned conclusion consistent with the thesis.</li></ul></details>
 <details><summary>To what extent can Aristotelian virtue ethics be defended?</summary><ul><li>Introduction states a clear thesis that answers the question.</li><li>Sets out the strongest arguments on each side, accurately and with examples.</li><li>Evaluates each objection and response rather than just describing them.</li><li>Reaches a reasoned conclusion consistent with the thesis.</li></ul></details>
