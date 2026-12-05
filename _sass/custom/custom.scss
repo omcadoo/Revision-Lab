@@ -1,0 +1,21 @@
+// Revision Lab touches on top of Just the Docs.
+h1, h2, h3, .site-title { font-family: Cambria, Georgia, "Times New Roman", serif; }
+body { font-family: Calibri, "Segoe UI", system-ui, -apple-system, sans-serif; }
+.site-title { color: #1b1f3b; font-weight: 700; }
+.main-content h2 { border-bottom: 3px solid #c9a227; padding-bottom: .25rem; }
+.label-blue { background-color: #2f6f6b !important; }
+.label-purple { background-color: #7a2e3b !important; }
+.exam-list details { border: 1px solid #e4e1d6; border-radius: 6px; padding: .5rem .75rem; margin: .4rem 0; background: #fbfaf6; }
+.exam-list summary { cursor: pointer; font-weight: 600; color: #1b1f3b; }
+.exam-list details ul { margin-top: .5rem; }
+.hero { background: #1b1f3b; color: #fff; border-radius: 10px; padding: 2rem 2rem 1.5rem; margin-bottom: 2rem; }
+.hero h1 { color: #fff; margin-top: 0; }
+.hero p { color: #e8e6df; }
+.hero .btn-primary { background-color: #c9a227; color: #1b1f3b; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; }
+.cards a { display: block; border: 1px solid #e4e1d6; border-top: 6px solid #2f6f6b; border-radius: 8px; padding: 1rem; text-decoration: none; background: #fff; }
+.cards a:nth-child(2) { border-top-color: #7a2e3b; }
+.cards a:nth-child(3) { border-top-color: #1b1f3b; }
+.cards a:nth-child(4) { border-top-color: #c9a227; }
+.cards strong { display: block; color: #1b1f3b; font-size: 1.1rem; }
+.cards span { color: #6b6b70; font-size: .9rem; }
