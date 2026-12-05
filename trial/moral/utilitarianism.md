@@ -1,51 +1,58 @@
 ---
 title: "Utilitarianism"
-kind: topic
-section: moral
-slug: utilitarianism
 excerpt: "Utilitarianism judges actions solely by whether they maximise happiness (or preference satisfaction) for the greatest number."
 permalink: /trial/moral/utilitarianism/
+toc: true
+toc_sticky: true
+toc_label: "On this page"
+sidebar:
+  nav: "trial"
+header:
+  overlay_color: "#1b1f3b"
+  actions:
+    - label: "Open the Revision Lab app"
+      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><a href="../../../booklets/Annotated%20Booklet%20-%20Utilitarianism.docx" download>Utilitarianism (annotated)</a> <span class="rl-badge">DOCX</span></li>
-<li><a href="../../../booklets/Booklet%20-%20Utilitarianism.docx" download>Utilitarianism (blank)</a> <span class="rl-badge">DOCX</span></li>
-<li><a href="../../../moral/Utilitarianism%20-%20Knowledge%20Organiser.pdf" download>Utilitarianism knowledge organiser</a> <span class="rl-badge rl-badge--pdf">PDF</span></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Utilitarianism.docx">Utilitarianism (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Utilitarianism.docx">Utilitarianism (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../moral/Utilitarianism%20-%20Knowledge%20Organiser.pdf">Utilitarianism knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><a href="../../../decks/Philosophy%20Deck%20-%20Utilitarianism.pptx" download>Utilitarianism lesson deck</a> <span class="rl-badge rl-badge--pptx">PPTX</span></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Utilitarianism.pptx">Utilitarianism lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><a href="../../../moral/Utilitarianism%2025%20Mark%20Scaffold.docx" download>Utilitarianism 25-mark essay scaffold</a> <span class="rl-badge">DOCX</span></li>
-<li><a href="../../../moral/Utilitarianism%20-%20Key%20Terms.docx" download>Utilitarianism key terms worksheet (with answer sheet)</a> <span class="rl-badge">DOCX</span></li>
-<li><a href="../../../moral/Utilitarianism%20-%20Exam%20Practice.docx" download>Utilitarianism exam practice worksheet</a> <span class="rl-badge">DOCX</span></li>
-<li><a href="../../../moral/Utilitarianism%20-%20Argument%20Reconstruction.docx" download>Utilitarianism argument reconstruction worksheet (with answer key)</a> <span class="rl-badge">DOCX</span></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Utilitarianism%2025%20Mark%20Scaffold.docx">Utilitarianism 25-mark essay scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Utilitarianism%20-%20Key%20Terms.docx">Utilitarianism key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Utilitarianism%20-%20Exam%20Practice.docx">Utilitarianism exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Utilitarianism%20-%20Argument%20Reconstruction.docx">Utilitarianism argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><a href="../../../moral/Utilitarianism%20Model%20Essay.docx" download>Utilitarianism model essay (25 marks)</a> <span class="rl-badge">DOCX</span></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Utilitarianism%20Model%20Essay.docx">Utilitarianism model essay (25 marks)</a></li>
 </ul>
 
 ## Videos and audio
 
 <ul class="rl-list">
-<li><a href="https://www.youtube.com/watch?v=-a739VjqdSI" target="_blank" rel="noopener">Utilitarianism (#36)</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Crash Course Philosophy</span></li>
-<li><a href="https://www.youtube.com/watch?v=tzYVfVf6940" target="_blank" rel="noopener">Utilitarianism</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
-<li><a href="https://royalinstitutephilosophy.org/event/what-is-utilitarianism/" target="_blank" rel="noopener">The Rights and Wrongs of Utilitarianism (Kwame Anthony Appiah)</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
-<li><a href="https://www.wi-phi.com/videos/utilitarianism-part-1/" target="_blank" rel="noopener">Utilitarianism Part 1</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Wi-Phi (Wireless Philosophy)</span></li>
-<li><a href="https://www.wi-phi.com/videos/utilitarianism-part-2/" target="_blank" rel="noopener">Utilitarianism Part 2</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Wi-Phi (Wireless Philosophy)</span></li>
-<li><a href="https://ed.ted.com/lessons/would-you-sacrifice-one-person-to-save-five-eleanor-nelsen" target="_blank" rel="noopener">Would you sacrifice one person to save five?</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">TED-Ed</span></li>
-<li><a href="https://www.bbc.co.uk/programmes/b05xhwqf" target="_blank" rel="noopener">Utilitarianism</a> <span class="rl-badge">LINK</span> <span class="rl-note">BBC Radio 4 &#183; In Our Time (audio)</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.youtube.com/watch?v=-a739VjqdSI" target="_blank" rel="noopener">Utilitarianism (#36)</a> <span class="rl-note">Crash Course Philosophy</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.youtube.com/watch?v=tzYVfVf6940" target="_blank" rel="noopener">Utilitarianism</a> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://royalinstitutephilosophy.org/event/what-is-utilitarianism/" target="_blank" rel="noopener">The Rights and Wrongs of Utilitarianism (Kwame Anthony Appiah)</a> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.wi-phi.com/videos/utilitarianism-part-1/" target="_blank" rel="noopener">Utilitarianism Part 1</a> <span class="rl-note">Wi-Phi (Wireless Philosophy)</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.wi-phi.com/videos/utilitarianism-part-2/" target="_blank" rel="noopener">Utilitarianism Part 2</a> <span class="rl-note">Wi-Phi (Wireless Philosophy)</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://ed.ted.com/lessons/would-you-sacrifice-one-person-to-save-five-eleanor-nelsen" target="_blank" rel="noopener">Would you sacrifice one person to save five?</a> <span class="rl-note">TED-Ed</span></li>
+<li><span class="rl-badge">LINK</span><a href="https://www.bbc.co.uk/programmes/b05xhwqf" target="_blank" rel="noopener">Utilitarianism</a> <span class="rl-note">BBC Radio 4 &#183; In Our Time (audio)</span></li>
 </ul>
 
 ## Key points

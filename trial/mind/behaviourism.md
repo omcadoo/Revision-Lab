@@ -1,55 +1,62 @@
 ---
 title: "Philosophical Behaviourism"
-kind: topic
-section: mind
-slug: behaviourism
 excerpt: "Philosophical behaviourism analyses mental states as behaviour or dispositions to behave."
 permalink: /trial/mind/behaviourism/
+toc: true
+toc_sticky: true
+toc_label: "On this page"
+sidebar:
+  nav: "trial"
+header:
+  overlay_color: "#1b1f3b"
+  actions:
+    - label: "Open the Revision Lab app"
+      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><a href="../../../booklets/Annotated%20Booklet%20-%20Behaviourism.docx" download>Behaviourism (annotated)</a> <span class="rl-badge">DOCX</span></li>
-<li><a href="../../../booklets/Booklet%20-%20Behaviourism.docx" download>Behaviourism (blank)</a> <span class="rl-badge">DOCX</span></li>
-<li><a href="../../../mind/Behaviourism%20-%20Knowledge%20Organiser.pdf" download>Behaviourism knowledge organiser</a> <span class="rl-badge rl-badge--pdf">PDF</span></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Behaviourism.docx">Behaviourism (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Behaviourism.docx">Behaviourism (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Behaviourism%20-%20Knowledge%20Organiser.pdf">Behaviourism knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><a href="../../../decks/Philosophy%20Deck%20-%20Behaviourism.pptx" download>Behaviourism lesson deck</a> <span class="rl-badge rl-badge--pptx">PPTX</span></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Behaviourism.pptx">Behaviourism lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><a href="../../../mind/Behaviourism%20-%20Scaffold%20%28Advanced%29.docx" download>Behaviourism essay scaffold (advanced)</a> <span class="rl-badge">DOCX</span></li>
-<li><a href="../../../mind/Behaviourism%20-%20Scaffold%20%28Basic%29.docx" download>Behaviourism essay scaffold (basic)</a> <span class="rl-badge">DOCX</span></li>
-<li><a href="../../../mind/Behaviourism%20-%20Key%20Terms.docx" download>Behaviourism key terms worksheet (with answer sheet)</a> <span class="rl-badge">DOCX</span></li>
-<li><a href="../../../mind/Behaviourism%20-%20Exam%20Practice.docx" download>Behaviourism exam practice worksheet</a> <span class="rl-badge">DOCX</span></li>
-<li><a href="../../../mind/Behaviourism%20-%20Argument%20Reconstruction.docx" download>Behaviourism argument reconstruction worksheet (with answer key)</a> <span class="rl-badge">DOCX</span></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Behaviourism%20-%20Scaffold%20%28Advanced%29.docx">Behaviourism essay scaffold (advanced)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Behaviourism%20-%20Scaffold%20%28Basic%29.docx">Behaviourism essay scaffold (basic)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Behaviourism%20-%20Key%20Terms.docx">Behaviourism key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Behaviourism%20-%20Exam%20Practice.docx">Behaviourism exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Behaviourism%20-%20Argument%20Reconstruction.docx">Behaviourism argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><a href="../../../mind/Behaviourism%20-%20Model%20Essay%20Plan.docx" download>Behaviourism model essay plan (25 marks)</a> <span class="rl-badge">DOCX</span></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Behaviourism%20-%20Model%20Essay%20Plan.docx">Behaviourism model essay plan (25 marks)</a></li>
 </ul>
 
 ## Handouts
 
 <ul class="rl-list">
-<li><a href="../../../mind/Behaviourism%20-%20Flashcards.html" download>Behaviourism flashcards (opens in a browser)</a> <span class="rl-badge">HTML</span></li>
-<li><a href="../../../mind/Behaviourism%20-%20Mind%20Map.pdf" download>Behaviourism mind map</a> <span class="rl-badge rl-badge--pdf">PDF</span></li>
-<li><a href="../../../mind/Behaviourism%20-%20Set%20Texts.docx" download>Behaviourism set texts (citations)</a> <span class="rl-badge">DOCX</span></li>
+<li><span class="rl-badge">HTML</span><a href="../../../mind/Behaviourism%20-%20Flashcards.html">Behaviourism flashcards (opens in a browser)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Behaviourism%20-%20Mind%20Map.pdf">Behaviourism mind map</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Behaviourism%20-%20Set%20Texts.docx">Behaviourism set texts (citations)</a></li>
 </ul>
 
 ## Videos and audio
 
 <ul class="rl-list">
-<li><a href="https://youtu.be/dVTfg5W5OWg" target="_blank" rel="noopener">Philosophical behaviourism</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
-<li><a href="https://www.bbc.co.uk/programmes/p003k9b8" target="_blank" rel="noopener">The Mind/Body Problem</a> <span class="rl-badge">LINK</span> <span class="rl-note">BBC Radio 4 &#183; In Our Time (audio)</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://youtu.be/dVTfg5W5OWg" target="_blank" rel="noopener">Philosophical behaviourism</a> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
+<li><span class="rl-badge">LINK</span><a href="https://www.bbc.co.uk/programmes/p003k9b8" target="_blank" rel="noopener">The Mind/Body Problem</a> <span class="rl-note">BBC Radio 4 &#183; In Our Time (audio)</span></li>
 </ul>
 
 ## Key points

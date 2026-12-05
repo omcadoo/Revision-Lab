@@ -1,48 +1,55 @@
 ---
 title: "Indirect Realism"
-kind: topic
-section: epistemology
-slug: indirect-realism
 excerpt: "Indirect realism holds that we perceive mind-independent objects via mind-dependent sense-data that they cause."
 permalink: /trial/epistemology/indirect-realism/
+toc: true
+toc_sticky: true
+toc_label: "On this page"
+sidebar:
+  nav: "trial"
+header:
+  overlay_color: "#1b1f3b"
+  actions:
+    - label: "Open the Revision Lab app"
+      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><a href="../../../booklets/Annotated%20Booklet%20-%20Indirect%20Realism.docx" download>Indirect Realism (annotated)</a> <span class="rl-badge">DOCX</span></li>
-<li><a href="../../../booklets/Booklet%20-%20Indirect%20Realism.docx" download>Indirect Realism (blank)</a> <span class="rl-badge">DOCX</span></li>
-<li><a href="../../../epistemology/Indirect%20Realism%20-%20Knowledge%20Organiser.pdf" download>Indirect Realism knowledge organiser</a> <span class="rl-badge rl-badge--pdf">PDF</span></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Indirect%20Realism.docx">Indirect Realism (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Indirect%20Realism.docx">Indirect Realism (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Indirect%20Realism%20-%20Knowledge%20Organiser.pdf">Indirect Realism knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><a href="../../../decks/Philosophy%20Deck%20-%20Indirect%20Realism.pptx" download>Indirect Realism lesson deck</a> <span class="rl-badge rl-badge--pptx">PPTX</span></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Indirect%20Realism.pptx">Indirect Realism lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><a href="../../../epistemology/Indirect%20Realism%2025%20Mark%20Scaffold.docx" download>Indirect realism 25-mark essay scaffold</a> <span class="rl-badge">DOCX</span></li>
-<li><a href="../../../epistemology/Indirect%20Realism%20-%20Key%20Terms.docx" download>Indirect Realism key terms worksheet (with answer sheet)</a> <span class="rl-badge">DOCX</span></li>
-<li><a href="../../../epistemology/Indirect%20Realism%20-%20Exam%20Practice.docx" download>Indirect Realism exam practice worksheet</a> <span class="rl-badge">DOCX</span></li>
-<li><a href="../../../epistemology/Indirect%20Realism%20-%20Argument%20Reconstruction.docx" download>Indirect Realism argument reconstruction worksheet (with answer key)</a> <span class="rl-badge">DOCX</span></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Indirect%20Realism%2025%20Mark%20Scaffold.docx">Indirect realism 25-mark essay scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Indirect%20Realism%20-%20Key%20Terms.docx">Indirect Realism key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Indirect%20Realism%20-%20Exam%20Practice.docx">Indirect Realism exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Indirect%20Realism%20-%20Argument%20Reconstruction.docx">Indirect Realism argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><a href="../../../epistemology/Indirect%20Realism%20Model%20Essay.docx" download>Indirect realism model essay (25 marks)</a> <span class="rl-badge">DOCX</span></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Indirect%20Realism%20Model%20Essay.docx">Indirect realism model essay (25 marks)</a></li>
 </ul>
 
 ## Videos and audio
 
 <ul class="rl-list">
-<li><a href="https://www.youtube.com/watch?v=hs-jJMTjHoo" target="_blank" rel="noopener">Direct vs Indirect Realism</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Philosophy Vibe</span></li>
-<li><a href="https://www.youtube.com/watch?v=3wyWce-bV70" target="_blank" rel="noopener">Perception: direct realism, indirect realism, Berkeley</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
-<li><a href="https://royalinstitutephilosophy.org/event/how-does-perception-work/" target="_blank" rel="noopener">Perception: Locke and Indirect Realism (Emily Thomas)</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
-<li><a href="https://www.wi-phi.com/videos/paradoxes-of-perception-1-argument-from-illusion/" target="_blank" rel="noopener">Paradoxes of Perception 1: Argument from Illusion</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Wi-Phi (Wireless Philosophy)</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.youtube.com/watch?v=hs-jJMTjHoo" target="_blank" rel="noopener">Direct vs Indirect Realism</a> <span class="rl-note">Philosophy Vibe</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.youtube.com/watch?v=3wyWce-bV70" target="_blank" rel="noopener">Perception: direct realism, indirect realism, Berkeley</a> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://royalinstitutephilosophy.org/event/how-does-perception-work/" target="_blank" rel="noopener">Perception: Locke and Indirect Realism (Emily Thomas)</a> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.wi-phi.com/videos/paradoxes-of-perception-1-argument-from-illusion/" target="_blank" rel="noopener">Paradoxes of Perception 1: Argument from Illusion</a> <span class="rl-note">Wi-Phi (Wireless Philosophy)</span></li>
 </ul>
 
 ## Key points

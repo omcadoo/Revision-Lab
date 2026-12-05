@@ -1,50 +1,57 @@
 ---
 title: "Kantian Deontology"
-kind: topic
-section: moral
-slug: deontology
 excerpt: "Kantian deontology holds that the right act is one done from duty, on a maxim that can be universalised and that respects persons as ends."
 permalink: /trial/moral/deontology/
+toc: true
+toc_sticky: true
+toc_label: "On this page"
+sidebar:
+  nav: "trial"
+header:
+  overlay_color: "#1b1f3b"
+  actions:
+    - label: "Open the Revision Lab app"
+      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><a href="../../../booklets/Annotated%20Booklet%20-%20Deontology.docx" download>Deontology (annotated)</a> <span class="rl-badge">DOCX</span></li>
-<li><a href="../../../booklets/Booklet%20-%20Deontology.docx" download>Deontology (blank)</a> <span class="rl-badge">DOCX</span></li>
-<li><a href="../../../moral/Deontology%20-%20Knowledge%20Organiser.pdf" download>Deontology knowledge organiser</a> <span class="rl-badge rl-badge--pdf">PDF</span></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Deontology.docx">Deontology (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Deontology.docx">Deontology (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../moral/Deontology%20-%20Knowledge%20Organiser.pdf">Deontology knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><a href="../../../decks/Philosophy%20Deck%20-%20Kantian%20Deontology.pptx" download>Kantian Deontology lesson deck</a> <span class="rl-badge rl-badge--pptx">PPTX</span></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Kantian%20Deontology.pptx">Kantian Deontology lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><a href="../../../moral/Deontology%2025%20Mark%20Scaffold.docx" download>Kantian deontology 25-mark essay scaffold</a> <span class="rl-badge">DOCX</span></li>
-<li><a href="../../../moral/Deontology%20-%20Key%20Terms.docx" download>Deontology key terms worksheet (with answer sheet)</a> <span class="rl-badge">DOCX</span></li>
-<li><a href="../../../moral/Deontology%20-%20Exam%20Practice.docx" download>Deontology exam practice worksheet</a> <span class="rl-badge">DOCX</span></li>
-<li><a href="../../../moral/Deontology%20-%20Argument%20Reconstruction.docx" download>Deontology argument reconstruction worksheet (with answer key)</a> <span class="rl-badge">DOCX</span></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Deontology%2025%20Mark%20Scaffold.docx">Kantian deontology 25-mark essay scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Deontology%20-%20Key%20Terms.docx">Deontology key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Deontology%20-%20Exam%20Practice.docx">Deontology exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Deontology%20-%20Argument%20Reconstruction.docx">Deontology argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><a href="../../../moral/Deontology%20Model%20Essay.docx" download>Kantian deontology model essay (25 marks)</a> <span class="rl-badge">DOCX</span></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Deontology%20Model%20Essay.docx">Kantian deontology model essay (25 marks)</a></li>
 </ul>
 
 ## Videos and audio
 
 <ul class="rl-list">
-<li><a href="https://www.youtube.com/watch?v=8bIys6JoEDw" target="_blank" rel="noopener">Kant &amp; Categorical Imperatives (#35)</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Crash Course Philosophy</span></li>
-<li><a href="https://www.youtube.com/watch?v=5HvXhs9-cb8" target="_blank" rel="noopener">Kantian deontological ethics</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
-<li><a href="https://royalinstitutephilosophy.org/event/how-does-kant-identify-the-supreme-principle-of-morality/" target="_blank" rel="noopener">Kant&#39;s Ethics: The Idea of a Good Will (Robert Stern)</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
-<li><a href="https://royalinstitutephilosophy.org/event/what-are-kants-formulations-of-the-supreme-principle-of-morality/" target="_blank" rel="noopener">Kant&#39;s Ethics: The Categorical Imperative (Robert Stern)</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
-<li><a href="https://www.wi-phi.com/videos/the-good-life-kant/" target="_blank" rel="noopener">The Good Life: Kant</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Wi-Phi (Wireless Philosophy)</span></li>
-<li><a href="https://www.bbc.co.uk/programmes/b0952zl3" target="_blank" rel="noopener">Kant&#39;s Categorical Imperative</a> <span class="rl-badge">LINK</span> <span class="rl-note">BBC Radio 4 &#183; In Our Time (audio)</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.youtube.com/watch?v=8bIys6JoEDw" target="_blank" rel="noopener">Kant &amp; Categorical Imperatives (#35)</a> <span class="rl-note">Crash Course Philosophy</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.youtube.com/watch?v=5HvXhs9-cb8" target="_blank" rel="noopener">Kantian deontological ethics</a> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://royalinstitutephilosophy.org/event/how-does-kant-identify-the-supreme-principle-of-morality/" target="_blank" rel="noopener">Kant&#39;s Ethics: The Idea of a Good Will (Robert Stern)</a> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://royalinstitutephilosophy.org/event/what-are-kants-formulations-of-the-supreme-principle-of-morality/" target="_blank" rel="noopener">Kant&#39;s Ethics: The Categorical Imperative (Robert Stern)</a> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
+<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.wi-phi.com/videos/the-good-life-kant/" target="_blank" rel="noopener">The Good Life: Kant</a> <span class="rl-note">Wi-Phi (Wireless Philosophy)</span></li>
+<li><span class="rl-badge">LINK</span><a href="https://www.bbc.co.uk/programmes/b0952zl3" target="_blank" rel="noopener">Kant&#39;s Categorical Imperative</a> <span class="rl-note">BBC Radio 4 &#183; In Our Time (audio)</span></li>
 </ul>
 
 ## Key points
