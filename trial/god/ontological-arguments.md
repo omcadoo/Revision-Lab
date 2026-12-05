@@ -33,6 +33,9 @@ header:
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../god/Ontological%20Arguments%20-%20Scaffold%20%28Advanced%29.docx">Ontological Arguments essay scaffold (advanced)</a></li>
 <li><span class="rl-badge">DOCX</span><a href="../../../god/Ontological%20Arguments%20-%20Scaffold%20%28Basic%29.docx">Ontological Arguments essay scaffold (basic)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Ontological%20Arguments%20-%20Key%20Terms.docx">Ontological Arguments key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Ontological%20Arguments%20-%20Exam%20Practice.docx">Ontological Arguments exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Ontological%20Arguments%20-%20Argument%20Reconstruction.docx">Ontological Arguments argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans

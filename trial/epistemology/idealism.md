@@ -31,6 +31,9 @@ header:
 
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Idealism%2025%20Mark%20Scaffold.docx">Idealism 25-mark essay scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Idealism%20-%20Key%20Terms.docx">Idealism key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Idealism%20-%20Exam%20Practice.docx">Idealism exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Idealism%20-%20Argument%20Reconstruction.docx">Idealism argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans

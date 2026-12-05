@@ -31,6 +31,9 @@ header:
 
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../epistemology/The%20Limits%20of%20Knowledge%2025%20Mark%20Scaffold.docx">Limits of knowledge 25-mark essay scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Scepticism%20-%20Key%20Terms.docx">Scepticism key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Scepticism%20-%20Exam%20Practice.docx">Scepticism exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Scepticism%20-%20Argument%20Reconstruction.docx">Scepticism argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans

@@ -31,6 +31,9 @@ header:
 
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../moral/Deontology%2025%20Mark%20Scaffold.docx">Kantian deontology 25-mark essay scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Deontology%20-%20Key%20Terms.docx">Deontology key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Deontology%20-%20Exam%20Practice.docx">Deontology exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Deontology%20-%20Argument%20Reconstruction.docx">Deontology argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans

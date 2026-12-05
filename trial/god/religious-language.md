@@ -33,6 +33,9 @@ header:
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../god/Religious%20Language%20-%20Scaffold%20%28Advanced%29.docx">Religious Language essay scaffold (advanced)</a></li>
 <li><span class="rl-badge">DOCX</span><a href="../../../god/Religious%20Language%20-%20Scaffold%20%28Basic%29.docx">Religious Language essay scaffold (basic)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Religious%20Language%20-%20Key%20Terms.docx">Religious Language key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Religious%20Language%20-%20Exam%20Practice.docx">Religious Language exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Religious%20Language%20-%20Argument%20Reconstruction.docx">Religious Language argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans

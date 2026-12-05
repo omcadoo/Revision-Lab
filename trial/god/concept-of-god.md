@@ -33,6 +33,9 @@ header:
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../god/Concept%20of%20God%20-%20Scaffold%20%28Advanced%29.docx">Concept of God essay scaffold (advanced)</a></li>
 <li><span class="rl-badge">DOCX</span><a href="../../../god/Concept%20of%20God%20-%20Scaffold%20%28Basic%29.docx">Concept of God essay scaffold (basic)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Concept%20of%20God%20-%20Key%20Terms.docx">Concept of God key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Concept%20of%20God%20-%20Exam%20Practice.docx">Concept of God exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Concept%20of%20God%20-%20Argument%20Reconstruction.docx">Concept of God argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans

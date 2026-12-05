@@ -34,6 +34,9 @@ header:
 <li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%20-%20Scaffold%20%28Advanced%29.docx">Direct Realism essay scaffold (advanced)</a></li>
 <li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%20-%20Scaffold%20%28Basic%29.docx">Direct Realism essay scaffold (basic)</a></li>
 <li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%2025%20Mark%20Scaffold.docx">Direct realism 25-mark essay scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%20-%20Key%20Terms.docx">Direct Realism key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%20-%20Exam%20Practice.docx">Direct Realism exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%20-%20Argument%20Reconstruction.docx">Direct Realism argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans

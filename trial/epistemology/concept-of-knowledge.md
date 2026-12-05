@@ -31,6 +31,9 @@ header:
 
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../epistemology/What%20is%20Knowledge%2025%20Mark%20Scaffold.docx">What is knowledge? 25-mark essay scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Key%20Terms.docx">Concept of Knowledge key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Exam%20Practice.docx">Concept of Knowledge exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Argument%20Reconstruction.docx">Concept of Knowledge argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans

@@ -35,6 +35,9 @@ header:
 <li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20Deontology%2012%20Mark%20Scaffold.docx">Applied ethics: Kantian deontology 12-mark scaffold</a></li>
 <li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20Virtue%20Ethics%2012%20Mark%20Scaffold.docx">Applied ethics: virtue ethics 12-mark scaffold</a></li>
 <li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20Meta%20Ethics%2012%20Mark%20Scaffold.docx">Applied ethics: meta-ethics 12-mark scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20-%20Key%20Terms.docx">Applied Ethics key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20-%20Exam%20Practice.docx">Applied Ethics exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20-%20Argument%20Reconstruction.docx">Applied Ethics argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans

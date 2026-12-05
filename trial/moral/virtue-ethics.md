@@ -31,6 +31,9 @@ header:
 
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../moral/Virtue%20Ethics%2025%20Mark%20Scaffold.docx">Virtue ethics 25-mark essay scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Virtue%20Ethics%20-%20Key%20Terms.docx">Virtue Ethics key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Virtue%20Ethics%20-%20Exam%20Practice.docx">Virtue Ethics exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Virtue%20Ethics%20-%20Argument%20Reconstruction.docx">Virtue Ethics argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans

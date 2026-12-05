@@ -31,6 +31,9 @@ header:
 
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Innatism%2025%20Mark%20Scaffold.docx">Innatism 25-mark essay scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Innatism%20-%20Key%20Terms.docx">Innatism key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Innatism%20-%20Exam%20Practice.docx">Innatism exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Innatism%20-%20Argument%20Reconstruction.docx">Innatism argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans

@@ -31,6 +31,9 @@ header:
 
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../epistemology/The%20Intuition%20and%20Deduction%20Thesis%2025%20Mark%20Scaffold.docx">Intuition and deduction 25-mark essay scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Key%20Terms.docx">Intuition and Deduction key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Exam%20Practice.docx">Intuition and Deduction exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Argument%20Reconstruction.docx">Intuition and Deduction argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
