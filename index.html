@@ -3,11 +3,11 @@
 <head>
 <script>try{document.documentElement.dataset.theme="b"}catch(e){document.documentElement.dataset.theme="b"}</script>
 <meta charset="utf-8">
-<meta name="theme-color" content="#faf9f6">
+<meta name="theme-color" content="#002147">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Revision Lab</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&family=Inter+Tight:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&family=Inter+Tight:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 <style>
 /* VOICE calm, intelligent, confident: a study instrument, never a toy
    IDEA a quiet lab notebook: the course laid out precisely, colour only where it means something
@@ -531,7 +531,47 @@ html[data-theme=a] table.libt tbody th{background:var(--surface);color:#111;font
 html[data-theme=a] table.libt tbody th .mono{font-family:var(--monof)}
 .cwgrid{gap:1px!important;background:#111!important;border:3px solid #111!important;border-radius:0!important;padding:0!important}.cwgrid .b{background:#111!important;border-radius:0!important}.cwcell{border-radius:0!important;box-shadow:none!important;background:#fff}.cwcell .no{font-size:9px;line-height:1;top:2px;left:2px}.cwcell input{border-radius:0!important}
 .crumbs{font-size:13px;margin:4px 0 2px;opacity:.8}.restitle{margin:2px 0 10px}.revnav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}.revl{display:inline-block;border:1px solid currentColor;padding:4px 9px;font:500 12.5px/1.3 var(--sans);text-decoration:none;color:inherit;background:transparent}.revl:hover,.revl:focus-visible{text-decoration:underline}.revl.on{background:#1B1F3B;color:#fff;border-color:#1B1F3B}.revcell{min-width:260px}.revcell .revl{margin:2px 3px 2px 0;font-size:11.5px;padding:3px 7px}
-html[data-theme] nav.revnav a.revl{display:inline-block;width:auto;margin:0;padding:6px 12px;border:1px solid var(--line2);border-radius:999px;background:var(--panelc);color:var(--ink);font:500 13px/1.3 var(--sans);text-decoration:none}html[data-theme] nav.revnav a.revl:hover{border-color:var(--accent);color:var(--accent)}html[data-theme] nav.revnav a.revl.on{background:var(--accent);border-color:var(--accent);color:#fff}html[data-theme] nav.revnav{display:flex;flex-direction:row;flex-wrap:wrap;align-items:flex-start;width:auto;gap:8px;margin:6px 0 18px}</style>
+html[data-theme] nav.revnav a.revl{display:inline-block;width:auto;margin:0;padding:6px 12px;border:1px solid var(--line2);border-radius:999px;background:var(--panelc);color:var(--ink);font:500 13px/1.3 var(--sans);text-decoration:none}html[data-theme] nav.revnav a.revl:hover{border-color:var(--accent);color:var(--accent)}html[data-theme] nav.revnav a.revl.on{background:var(--accent);border-color:var(--accent);color:#fff}html[data-theme] nav.revnav{display:flex;flex-direction:row;flex-wrap:wrap;align-items:flex-start;width:auto;gap:8px;margin:6px 0 18px}
+/* ===================== OXFORD HOUSE STYLE (matches the resource pages) ===================== */
+html[data-theme]{--bg:#f6f4ef;--surface:#eef1f5;--panelc:#fff;--ink:#1f2430;--mute:#5d6472;--soft:#7a8190;--line:#dfe3ea;--line2:#cbd2dd;--accent:#2E7FA6;--accentH:#256b8d;--accentT:#e6f0f6;--phil:#002147;--navy:#002147;--gold:#C9A227;--rad:4px;--radP:6px;--side:256px;--sans:"DM Sans","Segoe UI",Helvetica,Arial,sans-serif;--serif:"Libre Caslon Text",Georgia,"Times New Roman",serif}
+html[data-theme] body{font-size:15px;letter-spacing:0;background:var(--bg)}
+html[data-theme] h2{font:400 30px/1.2 var(--serif);color:var(--navy);letter-spacing:0}
+html[data-theme] h3{color:var(--navy)}
+html[data-theme] .top{background:var(--navy);color:#fff;border-right:0;box-shadow:inset -4px 0 0 var(--gold)}
+html[data-theme] .logo{display:none}
+html[data-theme] .brand{flex-direction:column;align-items:flex-start;gap:8px}
+html[data-theme] .brand h1{display:inline-block;border:1px solid #fff;padding:8px 12px;font:400 14px/1.1 var(--serif);letter-spacing:.08em;text-transform:uppercase;color:#fff;max-width:7.5em;text-align:center}
+html[data-theme] .toprow p{color:#b9c3d4}
+html[data-theme] .count{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16);border-radius:var(--radP)}
+html[data-theme] .chip{border-color:rgba(255,255,255,.12)}
+html[data-theme] .chip span{color:#b9c3d4}
+html[data-theme] .chip b{color:#fff}
+html[data-theme] .top nav a{color:#dfe4ee;border-radius:0 4px 4px 0;font-size:14px;padding:7px 12px}
+html[data-theme] .top nav a:hover{background:rgba(255,255,255,.08);color:#fff}
+html[data-theme] .top nav a[aria-current=page]{background:rgba(255,255,255,.1);color:#fff;box-shadow:inset 3px 0 0 var(--gold)}
+html[data-theme] .top nav.reslinks{margin-top:auto;padding-top:14px;border-top:1px solid rgba(255,255,255,.14)}
+html[data-theme] .top nav.reslinks span{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);padding:0 12px 6px}
+html[data-theme] .hero{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:var(--radP)}
+html[data-theme] .hero h2{font-size:34px;letter-spacing:0}
+html[data-theme] .hero .eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:12px}
+html[data-theme] .subjtitle h2{font-size:26px}
+html[data-theme] .panel,html[data-theme] .paper,html[data-theme] .res,html[data-theme] .argbox,html[data-theme] .studycard{border-radius:var(--radP)}
+html[data-theme] .tgrid{border-radius:var(--radP)}
+html[data-theme] th{background:var(--surface);color:var(--navy);font-weight:700}
+html[data-theme] button{border-radius:4px}
+html[data-theme] button.p{background:var(--accent);border-color:var(--accent)}
+html[data-theme] .mode button{border-radius:var(--radP)}
+html[data-theme] .mode button[aria-pressed=true]{border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy);background:#eef1f5}
+html[data-theme] .studycard .q{font-family:var(--serif)}
+html[data-theme] .foot{color:var(--mute)}
+html[data-theme] .lk{border-radius:4px;border-color:var(--line2);font-family:var(--sans);text-transform:none;letter-spacing:0;color:var(--navy)}html[data-theme] .lk b{color:var(--accent);font-family:var(--sans);font-weight:700}html[data-theme] .lk:hover{border-color:var(--accent)}
+html[data-theme] .tlchips{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;margin-top:12px}
+html[data-theme] .tlchips>span:first-child{grid-column:1/-1;font:700 11px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+html[data-theme] .tlchips .lk{display:block;height:100%;border:1px solid var(--line);border-radius:4px;padding:10px 12px;background:#fff;text-transform:none;letter-spacing:0;font:500 14px/1.35 var(--sans);color:var(--navy);text-decoration:none}
+html[data-theme] .tlchips .lk:hover{border-color:var(--accent)}
+html[data-theme] .tlchips .lk b{display:block;font:700 10.5px var(--sans);letter-spacing:.08em;color:var(--accent);margin-bottom:2px}
+html[data-theme] .tlchips .lvc{display:block;font:400 12.5px var(--sans);color:var(--mute);text-transform:none}@media(max-width:900px){html[data-theme] .top{background:var(--navy);box-shadow:inset 0 -3px 0 var(--gold);backdrop-filter:none}html[data-theme] .brand{flex-direction:row;align-items:center}html[data-theme] .top nav.reslinks{display:none}html[data-theme] .top nav a[aria-current=page]{box-shadow:inset 0 -2px 0 var(--gold);border-radius:4px}}
+</style>
 </head>
 <body>
 <header class="top">
@@ -543,6 +583,7 @@ html[data-theme] nav.revnav a.revl{display:inline-block;width:auto;margin:0;padd
     <div class="count" id="count"></div>
   </div>
   <nav id="nav" aria-label="Revision Lab sections"></nav>
+  <nav class="reslinks" aria-label="Resources"><span>Resources by topic</span><a href="trial/">All resources</a><a href="trial/epistemology/">Epistemology</a><a href="trial/moral/">Moral Philosophy</a><a href="trial/god/">Metaphysics of God</a><a href="trial/mind/">Metaphysics of Mind</a></nav>
 </header>
 <main>
   <div id="view"></div>
