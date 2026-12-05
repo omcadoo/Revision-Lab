@@ -10,41 +10,41 @@ permalink: /trial/epistemology/concept-of-knowledge/
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Concept%20of%20Knowledge.docx" download>Concept of Knowledge (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Concept%20of%20Knowledge.docx" download>Concept of Knowledge (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Knowledge%20Organiser.pdf" download>Concept of Knowledge knowledge organiser</a></li>
+<li><a href="../../../booklets/Annotated%20Booklet%20-%20Concept%20of%20Knowledge.docx" download>Concept of Knowledge (annotated)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../booklets/Booklet%20-%20Concept%20of%20Knowledge.docx" download>Concept of Knowledge (blank)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Knowledge%20Organiser.pdf" download>Concept of Knowledge knowledge organiser</a> <span class="rl-badge rl-badge--pdf">PDF</span></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Concept%20of%20Knowledge.pptx" download>Concept of Knowledge lesson deck</a></li>
+<li><a href="../../../decks/Philosophy%20Deck%20-%20Concept%20of%20Knowledge.pptx" download>Concept of Knowledge lesson deck</a> <span class="rl-badge rl-badge--pptx">PPTX</span></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/What%20is%20Knowledge%2025%20Mark%20Scaffold.docx" download>What is knowledge? 25-mark essay scaffold</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Key%20Terms.docx" download>Concept of Knowledge key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Exam%20Practice.docx" download>Concept of Knowledge exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Argument%20Reconstruction.docx" download>Concept of Knowledge argument reconstruction worksheet (with answer key)</a></li>
+<li><a href="../../../epistemology/What%20is%20Knowledge%2025%20Mark%20Scaffold.docx" download>What is knowledge? 25-mark essay scaffold</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Key%20Terms.docx" download>Concept of Knowledge key terms worksheet (with answer sheet)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Exam%20Practice.docx" download>Concept of Knowledge exam practice worksheet</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Argument%20Reconstruction.docx" download>Concept of Knowledge argument reconstruction worksheet (with answer key)</a> <span class="rl-badge">DOCX</span></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/What%20is%20Knowledge%20Model%20Essay.docx" download>What is knowledge? model essay (25 marks)</a></li>
+<li><a href="../../../epistemology/What%20is%20Knowledge%20Model%20Essay.docx" download>What is knowledge? model essay (25 marks)</a> <span class="rl-badge">DOCX</span></li>
 </ul>
 
 ## Videos and audio
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.youtube.com/watch?v=kXhJ3hHK9hQ" target="_blank" rel="noopener">The Meaning of Knowledge (#7)</a> <span class="rl-note">Crash Course Philosophy</span></li>
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.youtube.com/watch?v=GMx8CKX-xAE" target="_blank" rel="noopener">What is knowledge?</a> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://royalinstitutephilosophy.org/event/what-is-epistemology/" target="_blank" rel="noopener">The Theory of Knowledge: The Basics (Sarah Sawyer)</a> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://royalinstitutephilosophy.org/event/what-is-the-recipe-for-knowledge-part-1/" target="_blank" rel="noopener">What is Knowledge? Part 1 (Steph Rennick)</a> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://royalinstitutephilosophy.org/event/what-is-the-recipe-for-knowledge-part-2/" target="_blank" rel="noopener">What is Knowledge? Part 2 (Steph Rennick)</a> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.wi-phi.com/videos/analyzing-knowledge-part-1-the-gettier-problem/" target="_blank" rel="noopener">Analyzing Knowledge 1: The Gettier Problem</a> <span class="rl-note">Wi-Phi (Wireless Philosophy)</span></li>
+<li><a href="https://www.youtube.com/watch?v=kXhJ3hHK9hQ" target="_blank" rel="noopener">The Meaning of Knowledge (#7)</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Crash Course Philosophy</span></li>
+<li><a href="https://www.youtube.com/watch?v=GMx8CKX-xAE" target="_blank" rel="noopener">What is knowledge?</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
+<li><a href="https://royalinstitutephilosophy.org/event/what-is-epistemology/" target="_blank" rel="noopener">The Theory of Knowledge: The Basics (Sarah Sawyer)</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
+<li><a href="https://royalinstitutephilosophy.org/event/what-is-the-recipe-for-knowledge-part-1/" target="_blank" rel="noopener">What is Knowledge? Part 1 (Steph Rennick)</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
+<li><a href="https://royalinstitutephilosophy.org/event/what-is-the-recipe-for-knowledge-part-2/" target="_blank" rel="noopener">What is Knowledge? Part 2 (Steph Rennick)</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
+<li><a href="https://www.wi-phi.com/videos/analyzing-knowledge-part-1-the-gettier-problem/" target="_blank" rel="noopener">Analyzing Knowledge 1: The Gettier Problem</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Wi-Phi (Wireless Philosophy)</span></li>
 </ul>
 
 ## Key points

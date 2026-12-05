@@ -19,7 +19,7 @@
 <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | escape }}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body class="k-{{ page.kind }}">
@@ -29,7 +29,12 @@
   {%- assign appv = 'home:Lab bench,setup:Set up,diagnose:Diagnose,timetable:Timetable,make:Make,library:Library,study:Study,track:Track' | split: ',' -%}
   {%- for v in appv %}{% assign p = v | split: ':' %}<a href="{{ '/' | relative_url }}#{{ p[0] }}">{{ p[1] }}</a>{% endfor %}
 </nav>
+
+{% if page.kind == 'topic' %}
+<header class="hero hero--topic" style="--c:{{ sec.col }}">
+{% else %}
 <header class="hero hero--{{ page.kind }}" style="background-image:url('{{ commons }}{{ img }}?width=1800')">
+{% endif %}
   <div class="bar">
     <a class="crest" href="{{ '/trial/' | relative_url }}">REVISION<br>LAB</a>
     <nav aria-label="Sections">
@@ -37,42 +42,68 @@
       <a class="app" href="{{ '/' | relative_url }}">Open the app</a>
     </nav>
   </div>
-  <div class="hero-text">
-    {% if page.kind == 'home' %}
-      <h1>{{ page.heading }}</h1>
-      <p class="dek">{{ page.excerpt }}</p>
-      <a class="btn btn--gold" href="{{ '/' | relative_url }}">Open the Revision Lab app</a>
-    {% elsif page.kind == 'section' %}
-      <p class="kicker">{{ sec.paper }} &middot; {{ sec.topics | size }} topics</p>
-      <h1>{{ sec.title }}</h1>
-      <p class="dek">{{ sec.question }}</p>
-    {% else %}
-      <a class="tag" href="{{ '/trial/' | append: sec.key | append: '/' | relative_url }}">{{ sec.title }} | Topic {{ top.n }}</a>
+  {% if page.kind == 'topic' %}
+  <div class="topic-hero">
+    <div class="hero-text">
+      <a class="tag" href="{{ '/trial/' | append: sec.key | append: '/' | relative_url }}">{{ sec.title }} / topic {{ top.n }}</a>
       <h1>{{ top.title }}</h1>
       <p class="dek">{{ page.excerpt }}</p>
       <a class="btn" href="{{ '/' | relative_url }}">Open the Revision Lab app &rsaquo;</a>
+    </div>
+    <figure class="portrait">
+      <div class="im" style="background-image:url('{{ commons }}{{ img }}?width=700')"></div>
+      {% include el.html sym=top.sym el=top.el name=top.title col=sec.col size='lg' %}
+      <figcaption><a href="https://commons.wikimedia.org/wiki/File:{{ img }}" target="_blank" rel="noopener">{{ credit }}</a></figcaption>
+    </figure>
+  </div>
+  {% else %}
+  <div class="hero-text">
+    {% if page.kind == 'home' %}
+      <p class="kicker">Specimen collection / AQA 7172</p>
+      <h1>{{ page.heading }}</h1>
+      <p class="dek">{{ page.excerpt }}</p>
+      <a class="btn btn--gold" href="{{ '/' | relative_url }}">Open the Revision Lab app</a>
+    {% else %}
+      <p class="kicker">{{ sec.paper }} / {{ sec.topics | size }} topics</p>
+      <h1>{{ sec.title }}</h1>
+      <p class="dek">{{ sec.question }}</p>
     {% endif %}
   </div>
   <a class="credit" href="https://commons.wikimedia.org/wiki/File:{{ img }}" target="_blank" rel="noopener">{{ credit }}</a>
+  {% endif %}
 </header>
 
 {% if page.kind == 'home' %}
 <div class="secs">
   {%- for s in rl.sections %}
-  <a class="scard" href="{{ '/trial/' | append: s.key | append: '/' | relative_url }}">
+  <a class="scard" href="{{ '/trial/' | append: s.key | append: '/' | relative_url }}" style="--c:{{ s.col }}">
     <div class="im" style="background-image:url('{{ commons }}{{ s.img }}?width=700')"></div>
-    <div class="tx"><b>{{ s.title }}</b><p>{{ s.ask }}</p><span>{{ s.paper }} &middot; {{ s.topics | size }} topics</span></div>
+    <div class="tx"><b>{{ s.title }}</b><p>{{ s.ask }}</p><span>{{ s.paper }} / {{ s.topics | size }} topics</span></div>
   </a>
   {%- endfor %}
 </div>
+<section class="ptable">
+  <h2>The periodic table of A-Level Philosophy</h2>
+  <p class="ptable-note">Every topic on the course, grouped by section. Pick an element to open its resources.</p>
+  <div class="ptable-grid">
+    {%- for s in rl.sections %}
+    <div class="pcol">
+      <div class="pcol-h" style="--c:{{ s.col }}">{{ s.title }}</div>
+      {%- for t in s.topics %}
+      <a href="{{ '/trial/' | append: s.key | append: '/' | append: t.slug | append: '/' | relative_url }}" title="{{ t.title }}">{% include el.html sym=t.sym el=t.el name=t.title col=s.col %}</a>
+      {%- endfor %}
+    </div>
+    {%- endfor %}
+  </div>
+</section>
 <main class="prose prose--home">{{ content }}</main>
 
 {% elsif page.kind == 'section' %}
 <div class="grid">
   {%- for t in sec.topics %}
   <a class="card" href="{{ '/trial/' | append: sec.key | append: '/' | append: t.slug | append: '/' | relative_url }}">
-    <div class="im" style="background-image:url('{{ commons }}{{ t.img }}?width=700')"></div>
-    <div class="tx"><span class="lb">Topic {{ t.n }}</span><b>{{ t.title }}</b><p>{{ t.line }}</p></div>
+    <div class="im" style="background-image:url('{{ commons }}{{ t.img }}?width=700')">{% include el.html sym=t.sym el=t.el name=t.title col=sec.col %}</div>
+    <div class="tx"><span class="lb">Topic {{ t.n }} / {{ t.credit }}</span><b>{{ t.title }}</b><p>{{ t.line }}</p></div>
   </a>
   {%- endfor %}
 </div>
@@ -83,9 +114,9 @@
   <h2>More in {{ sec.title }}</h2>
   <div class="row">
     {%- for t in sec.topics %}{% if t.slug != page.slug %}
-    <a class="card card--sm" href="{{ '/trial/' | append: sec.key | append: '/' | append: t.slug | append: '/' | relative_url }}">
-      <div class="im" style="background-image:url('{{ commons }}{{ t.img }}?width=600')"></div>
-      <div class="tx"><b>{{ t.title }}</b></div>
+    <a class="mini" href="{{ '/trial/' | append: sec.key | append: '/' | append: t.slug | append: '/' | relative_url }}">
+      {% include el.html sym=t.sym el=t.el name=t.title col=sec.col %}
+      <span><b>{{ t.title }}</b><small>{{ t.credit }}</small></span>
     </a>
     {% endif %}{% endfor %}
   </div>
@@ -94,7 +125,7 @@
 
 <footer class="foot">
   <a class="crest crest--sm" href="{{ '/trial/' | relative_url }}">REVISION<br>LAB</a>
-  <p>AQA A-Level Philosophy (7172). Set texts: Lacewing (Routledge); Cardinal, Hayward and Jones (Hodder).<br>Images from Wikimedia Commons; follow each image credit for its source and licence.</p>
+  <p>AQA A-Level Philosophy (7172). Set texts: Lacewing (Routledge); Cardinal, Hayward and Jones (Hodder).<br>Portraits and paintings from Wikimedia Commons; follow each image credit for its source and licence.</p>
   <a href="{{ '/' | relative_url }}">Open the app &rsaquo;</a>
 </footer>
 </body>

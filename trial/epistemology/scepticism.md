@@ -10,41 +10,41 @@ permalink: /trial/epistemology/scepticism/
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Scepticism.docx" download>Scepticism (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Scepticism.docx" download>Scepticism (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Scepticism%20-%20Knowledge%20Organiser.pdf" download>Scepticism knowledge organiser</a></li>
+<li><a href="../../../booklets/Annotated%20Booklet%20-%20Scepticism.docx" download>Scepticism (annotated)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../booklets/Booklet%20-%20Scepticism.docx" download>Scepticism (blank)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../epistemology/Scepticism%20-%20Knowledge%20Organiser.pdf" download>Scepticism knowledge organiser</a> <span class="rl-badge rl-badge--pdf">PDF</span></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Scepticism.pptx" download>Limits of Knowledge (scepticism) lesson deck</a></li>
+<li><a href="../../../decks/Philosophy%20Deck%20-%20Scepticism.pptx" download>Limits of Knowledge (scepticism) lesson deck</a> <span class="rl-badge rl-badge--pptx">PPTX</span></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/The%20Limits%20of%20Knowledge%2025%20Mark%20Scaffold.docx" download>Limits of knowledge 25-mark essay scaffold</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Scepticism%20-%20Key%20Terms.docx" download>Scepticism key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Scepticism%20-%20Exam%20Practice.docx" download>Scepticism exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Scepticism%20-%20Argument%20Reconstruction.docx" download>Scepticism argument reconstruction worksheet (with answer key)</a></li>
+<li><a href="../../../epistemology/The%20Limits%20of%20Knowledge%2025%20Mark%20Scaffold.docx" download>Limits of knowledge 25-mark essay scaffold</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../epistemology/Scepticism%20-%20Key%20Terms.docx" download>Scepticism key terms worksheet (with answer sheet)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../epistemology/Scepticism%20-%20Exam%20Practice.docx" download>Scepticism exam practice worksheet</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../epistemology/Scepticism%20-%20Argument%20Reconstruction.docx" download>Scepticism argument reconstruction worksheet (with answer key)</a> <span class="rl-badge">DOCX</span></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/The%20Limits%20of%20Knowledge%20Model%20Essay.docx" download>Limits of knowledge model essay (25 marks)</a></li>
+<li><a href="../../../epistemology/The%20Limits%20of%20Knowledge%20Model%20Essay.docx" download>Limits of knowledge model essay (25 marks)</a> <span class="rl-badge">DOCX</span></li>
 </ul>
 
 ## Videos and audio
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.youtube.com/watch?v=MLKrmw906TM" target="_blank" rel="noopener">Cartesian Skepticism: Neo, Meet Ren&#233; (#5)</a> <span class="rl-note">Crash Course Philosophy</span></li>
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.youtube.com/watch?v=zOXQTy23fKA" target="_blank" rel="noopener">The limits of knowledge</a> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://royalinstitutephilosophy.org/event/the-limits-of-knowledge-what-can-i-know/" target="_blank" rel="noopener">The Limits of Knowledge: What Can I Know? (Glenn Skelhorn)</a> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.wi-phi.com/videos/the-problem-of-skepticism/" target="_blank" rel="noopener">Epistemology 2: The Problem of Skepticism</a> <span class="rl-note">Wi-Phi (Wireless Philosophy)</span></li>
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.wi-phi.com/videos/three-responses-to-skepticism/" target="_blank" rel="noopener">Epistemology 3: Three Responses to Skepticism</a> <span class="rl-note">Wi-Phi (Wireless Philosophy)</span></li>
-<li><span class="rl-badge">LINK</span><a href="https://www.bbc.co.uk/programmes/b01kblc3" target="_blank" rel="noopener">Scepticism</a> <span class="rl-note">BBC Radio 4 &#183; In Our Time (audio)</span></li>
+<li><a href="https://www.youtube.com/watch?v=MLKrmw906TM" target="_blank" rel="noopener">Cartesian Skepticism: Neo, Meet Ren&#233; (#5)</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Crash Course Philosophy</span></li>
+<li><a href="https://www.youtube.com/watch?v=zOXQTy23fKA" target="_blank" rel="noopener">The limits of knowledge</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
+<li><a href="https://royalinstitutephilosophy.org/event/the-limits-of-knowledge-what-can-i-know/" target="_blank" rel="noopener">The Limits of Knowledge: What Can I Know? (Glenn Skelhorn)</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
+<li><a href="https://www.wi-phi.com/videos/the-problem-of-skepticism/" target="_blank" rel="noopener">Epistemology 2: The Problem of Skepticism</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Wi-Phi (Wireless Philosophy)</span></li>
+<li><a href="https://www.wi-phi.com/videos/three-responses-to-skepticism/" target="_blank" rel="noopener">Epistemology 3: Three Responses to Skepticism</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Wi-Phi (Wireless Philosophy)</span></li>
+<li><a href="https://www.bbc.co.uk/programmes/b01kblc3" target="_blank" rel="noopener">Scepticism</a> <span class="rl-badge">LINK</span> <span class="rl-note">BBC Radio 4 &#183; In Our Time (audio)</span></li>
 </ul>
 
 ## Key points

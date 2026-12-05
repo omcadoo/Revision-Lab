@@ -10,38 +10,38 @@ permalink: /trial/moral/moral-realism/
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Moral%20Realism.docx" download>Moral Realism (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Moral%20Realism.docx" download>Moral Realism (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../moral/Moral%20Realism%20-%20Knowledge%20Organiser.pdf" download>Moral Realism knowledge organiser</a></li>
+<li><a href="../../../booklets/Annotated%20Booklet%20-%20Moral%20Realism.docx" download>Moral Realism (annotated)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../booklets/Booklet%20-%20Moral%20Realism.docx" download>Moral Realism (blank)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../moral/Moral%20Realism%20-%20Knowledge%20Organiser.pdf" download>Moral Realism knowledge organiser</a> <span class="rl-badge rl-badge--pdf">PDF</span></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Moral%20Realism.pptx" download>Moral Realism lesson deck</a></li>
+<li><a href="../../../decks/Philosophy%20Deck%20-%20Moral%20Realism.pptx" download>Moral Realism lesson deck</a> <span class="rl-badge rl-badge--pptx">PPTX</span></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Realism%2025%20Mark%20Scaffold.docx" download>Moral realism 25-mark essay scaffold</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Realism%20-%20Key%20Terms.docx" download>Moral Realism key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Realism%20-%20Exam%20Practice.docx" download>Moral Realism exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Realism%20-%20Argument%20Reconstruction.docx" download>Moral Realism argument reconstruction worksheet (with answer key)</a></li>
+<li><a href="../../../moral/Moral%20Realism%2025%20Mark%20Scaffold.docx" download>Moral realism 25-mark essay scaffold</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../moral/Moral%20Realism%20-%20Key%20Terms.docx" download>Moral Realism key terms worksheet (with answer sheet)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../moral/Moral%20Realism%20-%20Exam%20Practice.docx" download>Moral Realism exam practice worksheet</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../moral/Moral%20Realism%20-%20Argument%20Reconstruction.docx" download>Moral Realism argument reconstruction worksheet (with answer key)</a> <span class="rl-badge">DOCX</span></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Realism%20Model%20Essay.docx" download>Moral realism model essay (25 marks)</a></li>
+<li><a href="../../../moral/Moral%20Realism%20Model%20Essay.docx" download>Moral realism model essay (25 marks)</a> <span class="rl-badge">DOCX</span></li>
 </ul>
 
 ## Videos and audio
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.youtube.com/watch?v=FOoffXFpAlU" target="_blank" rel="noopener">Metaethics (#32)</a> <span class="rl-note">Crash Course Philosophy</span></li>
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.youtube.com/watch?v=2gUEAT6Pp2I" target="_blank" rel="noopener">Meta-ethics</a> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://royalinstitutephilosophy.org/event/is-anything-really-wrong/" target="_blank" rel="noopener">Is Anything Really Wrong? (Robert Cowan)</a> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
+<li><a href="https://www.youtube.com/watch?v=FOoffXFpAlU" target="_blank" rel="noopener">Metaethics (#32)</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Crash Course Philosophy</span></li>
+<li><a href="https://www.youtube.com/watch?v=2gUEAT6Pp2I" target="_blank" rel="noopener">Meta-ethics</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
+<li><a href="https://royalinstitutephilosophy.org/event/is-anything-really-wrong/" target="_blank" rel="noopener">Is Anything Really Wrong? (Robert Cowan)</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
 </ul>
 
 ## Key points

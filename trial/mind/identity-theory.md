@@ -10,47 +10,47 @@ permalink: /trial/mind/identity-theory/
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Identity%20Theory.docx" download>Identity Theory (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Identity%20Theory.docx" download>Identity Theory (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Identity%20Theory%20-%20Knowledge%20Organiser.pdf" download>Identity Theory knowledge organiser</a></li>
+<li><a href="../../../booklets/Annotated%20Booklet%20-%20Identity%20Theory.docx" download>Identity Theory (annotated)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../booklets/Booklet%20-%20Identity%20Theory.docx" download>Identity Theory (blank)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../mind/Identity%20Theory%20-%20Knowledge%20Organiser.pdf" download>Identity Theory knowledge organiser</a> <span class="rl-badge rl-badge--pdf">PDF</span></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Identity%20Theory.pptx" download>Identity Theory lesson deck</a></li>
+<li><a href="../../../decks/Philosophy%20Deck%20-%20Identity%20Theory.pptx" download>Identity Theory lesson deck</a> <span class="rl-badge rl-badge--pptx">PPTX</span></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Identity%20Theory%20-%20Scaffold%20%28Advanced%29.docx" download>Identity Theory essay scaffold (advanced)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Identity%20Theory%20-%20Scaffold%20%28Basic%29.docx" download>Identity Theory essay scaffold (basic)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Identity%20Theory%20-%20Key%20Terms.docx" download>Identity Theory key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Identity%20Theory%20-%20Exam%20Practice.docx" download>Identity Theory exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Identity%20Theory%20-%20Argument%20Reconstruction.docx" download>Identity Theory argument reconstruction worksheet (with answer key)</a></li>
+<li><a href="../../../mind/Identity%20Theory%20-%20Scaffold%20%28Advanced%29.docx" download>Identity Theory essay scaffold (advanced)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../mind/Identity%20Theory%20-%20Scaffold%20%28Basic%29.docx" download>Identity Theory essay scaffold (basic)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../mind/Identity%20Theory%20-%20Key%20Terms.docx" download>Identity Theory key terms worksheet (with answer sheet)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../mind/Identity%20Theory%20-%20Exam%20Practice.docx" download>Identity Theory exam practice worksheet</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../mind/Identity%20Theory%20-%20Argument%20Reconstruction.docx" download>Identity Theory argument reconstruction worksheet (with answer key)</a> <span class="rl-badge">DOCX</span></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Identity%20Theory%20-%20Model%20Essay%20Plan.docx" download>Identity Theory model essay plan (25 marks)</a></li>
+<li><a href="../../../mind/Identity%20Theory%20-%20Model%20Essay%20Plan.docx" download>Identity Theory model essay plan (25 marks)</a> <span class="rl-badge">DOCX</span></li>
 </ul>
 
 ## Handouts
 
 <ul class="rl-list">
-<li><span class="rl-badge">HTML</span><a href="../../../mind/Identity%20Theory%20-%20Flashcards.html" download>Identity Theory flashcards (opens in a browser)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Identity%20Theory%20-%20Mind%20Map.pdf" download>Identity Theory mind map</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Identity%20Theory%20-%20Set%20Texts.docx" download>Identity Theory set texts (citations)</a></li>
+<li><a href="../../../mind/Identity%20Theory%20-%20Flashcards.html" download>Identity Theory flashcards (opens in a browser)</a> <span class="rl-badge">HTML</span></li>
+<li><a href="../../../mind/Identity%20Theory%20-%20Mind%20Map.pdf" download>Identity Theory mind map</a> <span class="rl-badge rl-badge--pdf">PDF</span></li>
+<li><a href="../../../mind/Identity%20Theory%20-%20Set%20Texts.docx" download>Identity Theory set texts (citations)</a> <span class="rl-badge">DOCX</span></li>
 </ul>
 
 ## Videos and audio
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.youtube.com/watch?v=3SJROTXnmus" target="_blank" rel="noopener">Where Does Your Mind Reside? (#22)</a> <span class="rl-note">Crash Course Philosophy</span></li>
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://royalinstitutephilosophy.org/event/what-is-the-notion-of-identity/" target="_blank" rel="noopener">Is the Mental Identical with the Physical? (Mihretu Guta)</a> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
-<li><span class="rl-badge">LINK</span><a href="https://www.bbc.co.uk/programmes/p003k9b8" target="_blank" rel="noopener">The Mind/Body Problem</a> <span class="rl-note">BBC Radio 4 &#183; In Our Time (audio)</span></li>
+<li><a href="https://www.youtube.com/watch?v=3SJROTXnmus" target="_blank" rel="noopener">Where Does Your Mind Reside? (#22)</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Crash Course Philosophy</span></li>
+<li><a href="https://royalinstitutephilosophy.org/event/what-is-the-notion-of-identity/" target="_blank" rel="noopener">Is the Mental Identical with the Physical? (Mihretu Guta)</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
+<li><a href="https://www.bbc.co.uk/programmes/p003k9b8" target="_blank" rel="noopener">The Mind/Body Problem</a> <span class="rl-badge">LINK</span> <span class="rl-note">BBC Radio 4 &#183; In Our Time (audio)</span></li>
 </ul>
 
 ## Key points

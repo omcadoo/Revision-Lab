@@ -10,50 +10,50 @@ permalink: /trial/god/cosmological-arguments/
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Cosmological%20Arguments.docx" download>Cosmological Arguments (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Cosmological%20Arguments.docx" download>Cosmological Arguments (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Cosmological%20Arguments%20-%20Knowledge%20Organiser.pdf" download>Cosmological Arguments knowledge organiser</a></li>
+<li><a href="../../../booklets/Annotated%20Booklet%20-%20Cosmological%20Arguments.docx" download>Cosmological Arguments (annotated)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../booklets/Booklet%20-%20Cosmological%20Arguments.docx" download>Cosmological Arguments (blank)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../god/Cosmological%20Arguments%20-%20Knowledge%20Organiser.pdf" download>Cosmological Arguments knowledge organiser</a> <span class="rl-badge rl-badge--pdf">PDF</span></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Cosmological%20Arguments.pptx" download>Cosmological Arguments lesson deck</a></li>
+<li><a href="../../../decks/Philosophy%20Deck%20-%20Cosmological%20Arguments.pptx" download>Cosmological Arguments lesson deck</a> <span class="rl-badge rl-badge--pptx">PPTX</span></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Cosmological%20Arguments%20-%20Scaffold%20%28Advanced%29.docx" download>Cosmological Arguments essay scaffold (advanced)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Cosmological%20Arguments%20-%20Scaffold%20%28Basic%29.docx" download>Cosmological Arguments essay scaffold (basic)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Cosmological%20Arguments%20-%20Key%20Terms.docx" download>Cosmological Arguments key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Cosmological%20Arguments%20-%20Exam%20Practice.docx" download>Cosmological Arguments exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Cosmological%20Arguments%20-%20Argument%20Reconstruction.docx" download>Cosmological Arguments argument reconstruction worksheet (with answer key)</a></li>
+<li><a href="../../../god/Cosmological%20Arguments%20-%20Scaffold%20%28Advanced%29.docx" download>Cosmological Arguments essay scaffold (advanced)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../god/Cosmological%20Arguments%20-%20Scaffold%20%28Basic%29.docx" download>Cosmological Arguments essay scaffold (basic)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../god/Cosmological%20Arguments%20-%20Key%20Terms.docx" download>Cosmological Arguments key terms worksheet (with answer sheet)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../god/Cosmological%20Arguments%20-%20Exam%20Practice.docx" download>Cosmological Arguments exam practice worksheet</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../god/Cosmological%20Arguments%20-%20Argument%20Reconstruction.docx" download>Cosmological Arguments argument reconstruction worksheet (with answer key)</a> <span class="rl-badge">DOCX</span></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Cosmological%20Arguments%20-%20Model%20Essay%20Plan.docx" download>Cosmological Arguments model essay plan (25 marks)</a></li>
+<li><a href="../../../god/Cosmological%20Arguments%20-%20Model%20Essay%20Plan.docx" download>Cosmological Arguments model essay plan (25 marks)</a> <span class="rl-badge">DOCX</span></li>
 </ul>
 
 ## Handouts
 
 <ul class="rl-list">
-<li><span class="rl-badge">HTML</span><a href="../../../god/Cosmological%20Arguments%20-%20Flashcards.html" download>Cosmological Arguments flashcards (opens in a browser)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Cosmological%20Arguments%20-%20Mind%20Map.pdf" download>Cosmological Arguments mind map</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Cosmological%20Arguments%20-%20Set%20Texts.docx" download>Cosmological Arguments set texts (citations)</a></li>
+<li><a href="../../../god/Cosmological%20Arguments%20-%20Flashcards.html" download>Cosmological Arguments flashcards (opens in a browser)</a> <span class="rl-badge">HTML</span></li>
+<li><a href="../../../god/Cosmological%20Arguments%20-%20Mind%20Map.pdf" download>Cosmological Arguments mind map</a> <span class="rl-badge rl-badge--pdf">PDF</span></li>
+<li><a href="../../../god/Cosmological%20Arguments%20-%20Set%20Texts.docx" download>Cosmological Arguments set texts (citations)</a> <span class="rl-badge">DOCX</span></li>
 </ul>
 
 ## Videos and audio
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.youtube.com/watch?v=TgisehuGOyY" target="_blank" rel="noopener">Aquinas and the Cosmological Arguments (#10)</a> <span class="rl-note">Crash Course Philosophy</span></li>
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.youtube.com/watch?v=uWAheBiIwqE" target="_blank" rel="noopener">Cosmological arguments</a> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://royalinstitutephilosophy.org/event/what-is-the-cosmological-argument/" target="_blank" rel="noopener">The Cosmological Argument (Julian Baggini)</a> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.wi-phi.com/videos/cosmological-argument-part-1-2/" target="_blank" rel="noopener">Cosmological Argument Part 1</a> <span class="rl-note">Wi-Phi (Wireless Philosophy)</span></li>
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.wi-phi.com/videos/cosmological-argument-part-2-2/" target="_blank" rel="noopener">Cosmological Argument Part 2</a> <span class="rl-note">Wi-Phi (Wireless Philosophy)</span></li>
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://massolit.io/courses/philosophy-of-religion-the-existence-of-god" target="_blank" rel="noopener">Philosophy of Religion: The Existence of God (John Cottingham)</a> <span class="rl-note">MASSOLIT (subscription)</span></li>
+<li><a href="https://www.youtube.com/watch?v=TgisehuGOyY" target="_blank" rel="noopener">Aquinas and the Cosmological Arguments (#10)</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Crash Course Philosophy</span></li>
+<li><a href="https://www.youtube.com/watch?v=uWAheBiIwqE" target="_blank" rel="noopener">Cosmological arguments</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
+<li><a href="https://royalinstitutephilosophy.org/event/what-is-the-cosmological-argument/" target="_blank" rel="noopener">The Cosmological Argument (Julian Baggini)</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
+<li><a href="https://www.wi-phi.com/videos/cosmological-argument-part-1-2/" target="_blank" rel="noopener">Cosmological Argument Part 1</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Wi-Phi (Wireless Philosophy)</span></li>
+<li><a href="https://www.wi-phi.com/videos/cosmological-argument-part-2-2/" target="_blank" rel="noopener">Cosmological Argument Part 2</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Wi-Phi (Wireless Philosophy)</span></li>
+<li><a href="https://massolit.io/courses/philosophy-of-religion-the-existence-of-god" target="_blank" rel="noopener">Philosophy of Religion: The Existence of God (John Cottingham)</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">MASSOLIT (subscription)</span></li>
 </ul>
 
 ## Key points

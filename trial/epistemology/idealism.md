@@ -10,38 +10,38 @@ permalink: /trial/epistemology/idealism/
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Idealism.docx" download>Idealism (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Idealism.docx" download>Idealism (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Idealism%20-%20Knowledge%20Organiser.pdf" download>Idealism knowledge organiser</a></li>
+<li><a href="../../../booklets/Annotated%20Booklet%20-%20Idealism.docx" download>Idealism (annotated)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../booklets/Booklet%20-%20Idealism.docx" download>Idealism (blank)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../epistemology/Idealism%20-%20Knowledge%20Organiser.pdf" download>Idealism knowledge organiser</a> <span class="rl-badge rl-badge--pdf">PDF</span></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Idealism.pptx" download>Idealism lesson deck</a></li>
+<li><a href="../../../decks/Philosophy%20Deck%20-%20Idealism.pptx" download>Idealism lesson deck</a> <span class="rl-badge rl-badge--pptx">PPTX</span></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Idealism%2025%20Mark%20Scaffold.docx" download>Idealism 25-mark essay scaffold</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Idealism%20-%20Key%20Terms.docx" download>Idealism key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Idealism%20-%20Exam%20Practice.docx" download>Idealism exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Idealism%20-%20Argument%20Reconstruction.docx" download>Idealism argument reconstruction worksheet (with answer key)</a></li>
+<li><a href="../../../epistemology/Idealism%2025%20Mark%20Scaffold.docx" download>Idealism 25-mark essay scaffold</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../epistemology/Idealism%20-%20Key%20Terms.docx" download>Idealism key terms worksheet (with answer sheet)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../epistemology/Idealism%20-%20Exam%20Practice.docx" download>Idealism exam practice worksheet</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../epistemology/Idealism%20-%20Argument%20Reconstruction.docx" download>Idealism argument reconstruction worksheet (with answer key)</a> <span class="rl-badge">DOCX</span></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Idealism%20Model%20Essay.docx" download>Idealism model essay (25 marks)</a></li>
+<li><a href="../../../epistemology/Idealism%20Model%20Essay.docx" download>Idealism model essay (25 marks)</a> <span class="rl-badge">DOCX</span></li>
 </ul>
 
 ## Videos and audio
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.youtube.com/watch?v=3wyWce-bV70" target="_blank" rel="noopener">Perception: direct realism, indirect realism, Berkeley</a> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://royalinstitutephilosophy.org/event/is-there-anything-outside-the-mind/" target="_blank" rel="noopener">Is There Anything Outside the Mind? (Arif Ahmed on Berkeley)</a> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
-<li><span class="rl-badge">LINK</span><a href="https://www.bbc.co.uk/programmes/b03y36vr" target="_blank" rel="noopener">Bishop Berkeley</a> <span class="rl-note">BBC Radio 4 &#183; In Our Time (audio)</span></li>
+<li><a href="https://www.youtube.com/watch?v=3wyWce-bV70" target="_blank" rel="noopener">Perception: direct realism, indirect realism, Berkeley</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
+<li><a href="https://royalinstitutephilosophy.org/event/is-there-anything-outside-the-mind/" target="_blank" rel="noopener">Is There Anything Outside the Mind? (Arif Ahmed on Berkeley)</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
+<li><a href="https://www.bbc.co.uk/programmes/b03y36vr" target="_blank" rel="noopener">Bishop Berkeley</a> <span class="rl-badge">LINK</span> <span class="rl-note">BBC Radio 4 &#183; In Our Time (audio)</span></li>
 </ul>
 
 ## Key points

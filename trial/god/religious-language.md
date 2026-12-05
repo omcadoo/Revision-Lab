@@ -10,46 +10,46 @@ permalink: /trial/god/religious-language/
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Religious%20Language.docx" download>Religious Language (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Religious%20Language.docx" download>Religious Language (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Religious%20Language%20-%20Knowledge%20Organiser.pdf" download>Religious Language knowledge organiser</a></li>
+<li><a href="../../../booklets/Annotated%20Booklet%20-%20Religious%20Language.docx" download>Religious Language (annotated)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../booklets/Booklet%20-%20Religious%20Language.docx" download>Religious Language (blank)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../god/Religious%20Language%20-%20Knowledge%20Organiser.pdf" download>Religious Language knowledge organiser</a> <span class="rl-badge rl-badge--pdf">PDF</span></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Religious%20Language.pptx" download>Religious Language lesson deck</a></li>
+<li><a href="../../../decks/Philosophy%20Deck%20-%20Religious%20Language.pptx" download>Religious Language lesson deck</a> <span class="rl-badge rl-badge--pptx">PPTX</span></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Religious%20Language%20-%20Scaffold%20%28Advanced%29.docx" download>Religious Language essay scaffold (advanced)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Religious%20Language%20-%20Scaffold%20%28Basic%29.docx" download>Religious Language essay scaffold (basic)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Religious%20Language%20-%20Key%20Terms.docx" download>Religious Language key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Religious%20Language%20-%20Exam%20Practice.docx" download>Religious Language exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Religious%20Language%20-%20Argument%20Reconstruction.docx" download>Religious Language argument reconstruction worksheet (with answer key)</a></li>
+<li><a href="../../../god/Religious%20Language%20-%20Scaffold%20%28Advanced%29.docx" download>Religious Language essay scaffold (advanced)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../god/Religious%20Language%20-%20Scaffold%20%28Basic%29.docx" download>Religious Language essay scaffold (basic)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../god/Religious%20Language%20-%20Key%20Terms.docx" download>Religious Language key terms worksheet (with answer sheet)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../god/Religious%20Language%20-%20Exam%20Practice.docx" download>Religious Language exam practice worksheet</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../god/Religious%20Language%20-%20Argument%20Reconstruction.docx" download>Religious Language argument reconstruction worksheet (with answer key)</a> <span class="rl-badge">DOCX</span></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Religious%20Language%20-%20Model%20Essay%20Plan.docx" download>Religious Language model essay plan (25 marks)</a></li>
+<li><a href="../../../god/Religious%20Language%20-%20Model%20Essay%20Plan.docx" download>Religious Language model essay plan (25 marks)</a> <span class="rl-badge">DOCX</span></li>
 </ul>
 
 ## Handouts
 
 <ul class="rl-list">
-<li><span class="rl-badge">HTML</span><a href="../../../god/Religious%20Language%20-%20Flashcards.html" download>Religious Language flashcards (opens in a browser)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Religious%20Language%20-%20Mind%20Map.pdf" download>Religious Language mind map</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Religious%20Language%20-%20Set%20Texts.docx" download>Religious Language set texts (citations)</a></li>
+<li><a href="../../../god/Religious%20Language%20-%20Flashcards.html" download>Religious Language flashcards (opens in a browser)</a> <span class="rl-badge">HTML</span></li>
+<li><a href="../../../god/Religious%20Language%20-%20Mind%20Map.pdf" download>Religious Language mind map</a> <span class="rl-badge rl-badge--pdf">PDF</span></li>
+<li><a href="../../../god/Religious%20Language%20-%20Set%20Texts.docx" download>Religious Language set texts (citations)</a> <span class="rl-badge">DOCX</span></li>
 </ul>
 
 ## Videos and audio
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.youtube.com/watch?v=icP3TRtCn7c" target="_blank" rel="noopener">Religious language</a> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
-<li><span class="rl-badge">LINK</span><a href="https://www.bbc.co.uk/programmes/b00lbsj3" target="_blank" rel="noopener">Logical Positivism</a> <span class="rl-note">BBC Radio 4 &#183; In Our Time (audio)</span></li>
+<li><a href="https://www.youtube.com/watch?v=icP3TRtCn7c" target="_blank" rel="noopener">Religious language</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
+<li><a href="https://www.bbc.co.uk/programmes/b00lbsj3" target="_blank" rel="noopener">Logical Positivism</a> <span class="rl-badge">LINK</span> <span class="rl-note">BBC Radio 4 &#183; In Our Time (audio)</span></li>
 </ul>
 
 ## Key points

@@ -11,49 +11,64 @@ sections:
     question: "What is knowledge, and what can we know about the world around us?"
     credit: "Johannes Vermeer, The Astronomer"
     img: "Jan_Vermeer_-_The_Astronomer.JPG"
+    col: "#1F4E79"
     topics:
       - slug: concept-of-knowledge
         n: 1
         title: "What is Knowledge?"
         line: "Propositional knowledge was traditionally defined as justified true belief, but Gettier cases show this is not sufficient, prompting several revisions."
-        img: "Plato_Silanion_Musei_Capitolini_MC1377.jpg"
-        credit: "Bust of Plato, Capitoline Museums"
+        img: "Edmund_L_Gettier_III_ca_1960s_umass.jpg"
+        credit: "Edmund Gettier"
+        sym: "Kn"
+        el: 1
       - slug: direct-realism
         n: 2
         title: "Direct Realism"
         line: "Direct realism holds that we perceive mind-independent objects directly, but faces arguments from time-lag, illusion, hallucination and perceptual variation."
-        img: "Sanzio_01_Plato_Aristotle.jpg"
-        credit: "Raphael, The School of Athens (detail)"
+        img: "ThomasReid.jpg"
+        credit: "Thomas Reid"
+        sym: "Dr"
+        el: 2
       - slug: indirect-realism
         n: 3
         title: "Indirect Realism"
         line: "Indirect realism holds that we perceive mind-independent objects via mind-dependent sense-data that they cause."
-        img: "1646_Athanasius_Kircher_-_Camera_obscura.jpg"
-        credit: "Athanasius Kircher, camera obscura (1646)"
+        img: "Godfrey_Kneller_-_Portrait_of_John_Locke_%28Hermitage%29.jpg"
+        credit: "John Locke"
+        sym: "Ir"
+        el: 3
       - slug: idealism
         n: 4
         title: "Berkeley's Idealism"
         line: "Berkeley's idealism holds that physical objects are collections of ideas: to be is to be perceived, with God sustaining them."
-        img: "George_Berkeley_by_John_Smibert.jpg"
-        credit: "John Smibert, George Berkeley"
+        img: "John_Smibert_-_Bishop_George_Berkeley_-_Google_Art_Project_%28cropped%29.jpg"
+        credit: "George Berkeley"
+        sym: "Bi"
+        el: 4
       - slug: innatism
         n: 5
         title: "Innatism"
         line: "Innatism claims some knowledge is present from birth; empiricists reply that the mind is a blank slate filled by experience."
-        img: "Gottfried_Wilhelm_Leibniz%2C_Bernhard_Christoph_Francke.jpg"
-        credit: "Christoph Bernhard Francke, Gottfried Wilhelm Leibniz"
+        img: "Plato_Silanion_Musei_Capitolini_MC1377.jpg"
+        credit: "Plato"
+        sym: "In"
+        el: 5
       - slug: intuition-and-deduction
         n: 6
         title: "Intuition and Deduction"
         line: "The intuition and deduction thesis holds that reason can give us substantive knowledge of the world, as Descartes claims; Hume's fork denies it."
-        img: "Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg"
-        credit: "After Frans Hals, Rene Descartes"
+        img: "Christoph_Bernhard_Francke_-_Bildnis_des_Philosophen_Leibniz_%28ca._1695%29.jpg"
+        credit: "Gottfried Wilhelm Leibniz"
+        sym: "Id"
+        el: 6
       - slug: scepticism
         n: 7
         title: "Philosophical Scepticism"
         line: "Philosophical scepticism challenges whether we can know anything by raising possibilities of error we cannot rule out."
-        img: "Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg"
-        credit: "Caspar David Friedrich, Wanderer above the Sea of Fog"
+        img: "Bertrand_Russell_in_1936.jpg"
+        credit: "Bertrand Russell"
+        sym: "Sc"
+        el: 7
   - key: moral
     title: "Moral Philosophy"
     short: "Moral"
@@ -62,43 +77,56 @@ sections:
     question: "What makes an action right, and what is morality itself?"
     credit: "Jacques-Louis David, The Death of Socrates"
     img: "David_-_The_Death_of_Socrates.jpg"
+    col: "#7A2E3B"
     topics:
       - slug: utilitarianism
         n: 1
         title: "Utilitarianism"
         line: "Utilitarianism judges actions solely by whether they maximise happiness (or preference satisfaction) for the greatest number."
-        img: "Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg"
-        credit: "Henry William Pickersgill, Jeremy Bentham"
+        img: "Jeremy_Bentham_by_Henry_William_Pickersgill.jpg"
+        credit: "Jeremy Bentham"
+        sym: "Ut"
+        el: 8
       - slug: deontology
         n: 2
         title: "Kantian Deontology"
         line: "Kantian deontology holds that the right act is one done from duty, on a maxim that can be universalised and that respects persons as ends."
-        img: "Immanuel_Kant_%28painted_portrait%29.jpg"
-        credit: "Portrait of Immanuel Kant"
+        img: "Immanuel_Kant_-_Gemaelde_1.jpg"
+        credit: "Immanuel Kant"
+        sym: "Kd"
+        el: 9
       - slug: virtue-ethics
         n: 3
         title: "Aristotelian Virtue Ethics"
         line: "Aristotle's ethics says we flourish by developing virtues of character, means between extremes, through habit and practical wisdom."
         img: "Aristotle_Altemps_Inv8575.jpg"
-        credit: "Bust of Aristotle, Palazzo Altemps"
+        credit: "Aristotle"
+        sym: "Ve"
+        el: 10
       - slug: applied-ethics
         n: 4
         title: "Applied Ethics"
         line: "Applied ethics tests the normative theories on lying, stealing, eating animals and simulated killing."
-        img: "William_Hogarth_-_Gin_Lane.jpg"
-        credit: "William Hogarth, Gin Lane"
+        img: "Peter_Singer_2017_%28cropped%29.jpg"
+        credit: "Peter Singer"
+        sym: "Ae"
+        el: 11
       - slug: moral-realism
         n: 5
         title: "Moral Realism"
         line: "Moral realism holds that moral facts exist independently of us, either as natural facts or as non-natural facts known by intuition."
-        img: "Plato-raphael.jpg"
-        credit: "Raphael, Plato (detail from The School of Athens)"
+        img: "1914_George_Edward_Moore_%28cropped%29.jpg"
+        credit: "G. E. Moore"
+        sym: "Mr"
+        el: 12
       - slug: moral-anti-realism
         n: 6
         title: "Moral Anti-realism"
         line: "Moral anti-realists deny that there are mind-independent moral facts, treating moral claims as false (Mackie), emotional (Ayer) or prescriptive (Hare)."
-        img: "Painting_of_David_Hume.jpg"
-        credit: "Portrait of David Hume"
+        img: "David_Hume_Ramsay.jpg"
+        credit: "David Hume"
+        sym: "Ma"
+        el: 13
   - key: god
     title: "Metaphysics of God"
     short: "God"
@@ -107,43 +135,56 @@ sections:
     question: "Does God exist, and can we even talk meaningfully about God?"
     credit: "Michelangelo, The Creation of Adam"
     img: "Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg"
+    col: "#8A6A10"
     topics:
       - slug: concept-of-god
         n: 1
         title: "The Concept of God"
         line: "The God of classical theism is omnipotent, omniscient and omnibenevolent; the question is whether these attributes are coherent."
-        img: "God2-Sistine_Chapel.png"
-        credit: "Michelangelo, Sistine Chapel ceiling (detail)"
+        img: "Boethius.jpeg"
+        credit: "Boethius"
+        sym: "Cg"
+        el: 14
       - slug: ontological-arguments
         n: 2
         title: "Ontological Arguments"
         line: "Ontological arguments try to prove a priori that God exists from the very concept of God."
         img: "Anselm_of_Canterbury.jpg"
         credit: "Anselm of Canterbury"
+        sym: "On"
+        el: 15
       - slug: teleological-arguments
         n: 3
         title: "Teleological Arguments"
         line: "Design arguments infer an intelligent designer from order in the universe: purposive arrangement or regular laws."
         img: "William_Paley_by_George_Romney.jpg"
-        credit: "George Romney, William Paley"
+        credit: "William Paley"
+        sym: "Te"
+        el: 16
       - slug: cosmological-arguments
         n: 4
         title: "Cosmological Arguments"
         line: "Cosmological arguments reason from the existence of a caused or contingent universe to a first cause or necessary being."
-        img: "Flammarion.jpg"
-        credit: "The Flammarion engraving"
+        img: "St-thomas-aquinasFXD.jpg"
+        credit: "Thomas Aquinas"
+        sym: "Co"
+        el: 17
       - slug: problem-of-evil
         n: 5
         title: "The Problem of Evil"
         line: "The problem of evil asks whether an all-powerful, all-knowing, all-good God is compatible with, or made unlikely by, the evil in the world."
-        img: "Hieronymus_Bosch_-_The_Garden_of_Earthly_Delights_-_Hell.jpg"
-        credit: "Hieronymus Bosch, The Garden of Earthly Delights (detail)"
+        img: "Epikouros_BM_1843.jpg"
+        credit: "Epicurus"
+        sym: "Ev"
+        el: 18
       - slug: religious-language
         n: 6
         title: "Religious Language"
         line: "The religious language debate asks whether religious claims are meaningful, and if so whether they state facts or express attitudes."
-        img: "Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg"
-        credit: "Pieter Bruegel the Elder, The Tower of Babel"
+        img: "Alfred_Jules_Ayer.png"
+        credit: "A. J. Ayer"
+        sym: "Rl"
+        el: 19
   - key: mind
     title: "Metaphysics of Mind"
     short: "Mind"
@@ -152,40 +193,53 @@ sections:
     question: "What is the mind, and how does it relate to the body?"
     credit: "Rembrandt, The Anatomy Lesson of Dr Nicolaes Tulp"
     img: "Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg"
+    col: "#2F6F6B"
     topics:
       - slug: substance-dualism
         n: 1
         title: "Substance Dualism"
         line: "Substance dualism holds that the mind is a non-physical substance distinct from, but interacting with, the body."
-        img: "Descartes_mind_and_body.gif"
-        credit: "Rene Descartes, illustration of mind and body"
+        img: "Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg"
+        credit: "Rene Descartes"
+        sym: "Sd"
+        el: 20
       - slug: property-dualism
         n: 2
         title: "Property Dualism"
         line: "Property dualism holds that there is one physical substance with irreducibly mental properties, supported by the zombie and knowledge arguments."
-        img: "Vesalius_Fabrica_p174.jpg"
-        credit: "Andreas Vesalius, De humani corporis fabrica"
+        img: "David_chalmers.jpg"
+        credit: "David Chalmers"
+        sym: "Pd"
+        el: 21
       - slug: behaviourism
         n: 3
         title: "Philosophical Behaviourism"
         line: "Philosophical behaviourism analyses mental states as behaviour or dispositions to behave."
-        img: "Ivan_Pavlov_NLM3.jpg"
-        credit: "Ivan Pavlov"
+        img: "Ludwig_Wittgenstein_1929.jpg"
+        credit: "Ludwig Wittgenstein"
+        sym: "Bh"
+        el: 22
       - slug: identity-theory
         n: 4
         title: "Mind-Brain Identity Theory"
         line: "Type identity theory holds that each kind of mental state is a kind of brain state, an identity discovered by science."
-        img: "Gray728.svg"
-        credit: "Gray's Anatomy, the brain"
+        img: "Hilary_Putnam.jpg"
+        credit: "Hilary Putnam"
+        sym: "It"
+        el: 23
       - slug: functionalism
         n: 5
         title: "Functionalism"
         line: "Functionalism defines mental states by their causal roles, which many different physical systems can realise."
-        img: "Babbages_Analytical_Engine%2C_1834-1871._%289660574685%29.jpg"
-        credit: "Charles Babbage's Analytical Engine"
+        img: "Jerry_Fodor.jpg"
+        credit: "Jerry Fodor"
+        sym: "Fn"
+        el: 24
       - slug: eliminativism
         n: 6
         title: "Eliminative Materialism"
         line: "Eliminative materialism holds that folk-psychological mental states, such as beliefs and desires, do not exist."
-        img: "Phrenology1.jpg"
-        credit: "A nineteenth-century phrenology chart"
+        img: "Patricia_Churchland%2C_2015_%28cropped%29.jpg"
+        credit: "Patricia Churchland"
+        sym: "Em"
+        el: 25

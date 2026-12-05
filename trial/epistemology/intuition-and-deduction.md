@@ -10,39 +10,39 @@ permalink: /trial/epistemology/intuition-and-deduction/
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Intuition%20and%20Deduction.docx" download>Intuition and Deduction (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Intuition%20and%20Deduction.docx" download>Intuition and Deduction (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Knowledge%20Organiser.pdf" download>Intuition and Deduction knowledge organiser</a></li>
+<li><a href="../../../booklets/Annotated%20Booklet%20-%20Intuition%20and%20Deduction.docx" download>Intuition and Deduction (annotated)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../booklets/Booklet%20-%20Intuition%20and%20Deduction.docx" download>Intuition and Deduction (blank)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Knowledge%20Organiser.pdf" download>Intuition and Deduction knowledge organiser</a> <span class="rl-badge rl-badge--pdf">PDF</span></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Intuition%20and%20Deduction.pptx" download>Intuition and Deduction lesson deck</a></li>
+<li><a href="../../../decks/Philosophy%20Deck%20-%20Intuition%20and%20Deduction.pptx" download>Intuition and Deduction lesson deck</a> <span class="rl-badge rl-badge--pptx">PPTX</span></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/The%20Intuition%20and%20Deduction%20Thesis%2025%20Mark%20Scaffold.docx" download>Intuition and deduction 25-mark essay scaffold</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Key%20Terms.docx" download>Intuition and Deduction key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Exam%20Practice.docx" download>Intuition and Deduction exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Argument%20Reconstruction.docx" download>Intuition and Deduction argument reconstruction worksheet (with answer key)</a></li>
+<li><a href="../../../epistemology/The%20Intuition%20and%20Deduction%20Thesis%2025%20Mark%20Scaffold.docx" download>Intuition and deduction 25-mark essay scaffold</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Key%20Terms.docx" download>Intuition and Deduction key terms worksheet (with answer sheet)</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Exam%20Practice.docx" download>Intuition and Deduction exam practice worksheet</a> <span class="rl-badge">DOCX</span></li>
+<li><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Argument%20Reconstruction.docx" download>Intuition and Deduction argument reconstruction worksheet (with answer key)</a> <span class="rl-badge">DOCX</span></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/The%20Intuition%20and%20Deduction%20Thesis%20Model%20Essay.docx" download>Intuition and deduction model essay (25 marks)</a></li>
+<li><a href="../../../epistemology/The%20Intuition%20and%20Deduction%20Thesis%20Model%20Essay.docx" download>Intuition and deduction model essay (25 marks)</a> <span class="rl-badge">DOCX</span></li>
 </ul>
 
 ## Videos and audio
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.youtube.com/watch?v=4rhiNbx0fnc" target="_blank" rel="noopener">Innatism; intuition and deduction</a> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://royalinstitutephilosophy.org/event/does-all-knowledge-come-from-experience/" target="_blank" rel="noopener">Does All Knowledge Come From Experience? (Michael Lacewing)</a> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
-<li><span class="rl-badge rl-badge--video">VIDEO</span><a href="https://www.wi-phi.com/videos/descartes-cogito-argument/" target="_blank" rel="noopener">Descartes&#39; Cogito Argument</a> <span class="rl-note">Wi-Phi (Wireless Philosophy)</span></li>
-<li><span class="rl-badge">LINK</span><a href="https://www.bbc.co.uk/programmes/b010mvcp" target="_blank" rel="noopener">Cogito Ergo Sum</a> <span class="rl-note">BBC Radio 4 &#183; In Our Time (audio)</span></li>
+<li><a href="https://www.youtube.com/watch?v=4rhiNbx0fnc" target="_blank" rel="noopener">Innatism; intuition and deduction</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">philosophyalevel.com (AQA 7172)</span></li>
+<li><a href="https://royalinstitutephilosophy.org/event/does-all-knowledge-come-from-experience/" target="_blank" rel="noopener">Does All Knowledge Come From Experience? (Michael Lacewing)</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Royal Institute of Philosophy &#183; Philosophy Briefings</span></li>
+<li><a href="https://www.wi-phi.com/videos/descartes-cogito-argument/" target="_blank" rel="noopener">Descartes&#39; Cogito Argument</a> <span class="rl-badge rl-badge--video">VIDEO</span> <span class="rl-note">Wi-Phi (Wireless Philosophy)</span></li>
+<li><a href="https://www.bbc.co.uk/programmes/b010mvcp" target="_blank" rel="noopener">Cogito Ergo Sum</a> <span class="rl-badge">LINK</span> <span class="rl-note">BBC Radio 4 &#183; In Our Time (audio)</span></li>
 </ul>
 
 ## Key points
