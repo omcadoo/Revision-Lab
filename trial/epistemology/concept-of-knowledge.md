@@ -1,46 +1,39 @@
 ---
 title: "What is Knowledge?"
+kind: topic
+section: epistemology
+slug: concept-of-knowledge
 excerpt: "Propositional knowledge was traditionally defined as justified true belief, but Gettier cases show this is not sufficient, prompting several revisions."
 permalink: /trial/epistemology/concept-of-knowledge/
-toc: true
-toc_sticky: true
-toc_label: "On this page"
-sidebar:
-  nav: "trial"
-header:
-  overlay_color: "#1b1f3b"
-  actions:
-    - label: "Open the Revision Lab app"
-      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Concept%20of%20Knowledge.docx">Concept of Knowledge (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Concept%20of%20Knowledge.docx">Concept of Knowledge (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Knowledge%20Organiser.pdf">Concept of Knowledge knowledge organiser</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Concept%20of%20Knowledge.docx" download>Concept of Knowledge (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Concept%20of%20Knowledge.docx" download>Concept of Knowledge (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Knowledge%20Organiser.pdf" download>Concept of Knowledge knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Concept%20of%20Knowledge.pptx">Concept of Knowledge lesson deck</a></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Concept%20of%20Knowledge.pptx" download>Concept of Knowledge lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/What%20is%20Knowledge%2025%20Mark%20Scaffold.docx">What is knowledge? 25-mark essay scaffold</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Key%20Terms.docx">Concept of Knowledge key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Exam%20Practice.docx">Concept of Knowledge exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Argument%20Reconstruction.docx">Concept of Knowledge argument reconstruction worksheet (with answer key)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/What%20is%20Knowledge%2025%20Mark%20Scaffold.docx" download>What is knowledge? 25-mark essay scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Key%20Terms.docx" download>Concept of Knowledge key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Exam%20Practice.docx" download>Concept of Knowledge exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Argument%20Reconstruction.docx" download>Concept of Knowledge argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/What%20is%20Knowledge%20Model%20Essay.docx">What is knowledge? model essay (25 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/What%20is%20Knowledge%20Model%20Essay.docx" download>What is knowledge? model essay (25 marks)</a></li>
 </ul>
 
 ## Videos and audio

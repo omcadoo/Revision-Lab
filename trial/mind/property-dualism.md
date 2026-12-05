@@ -1,55 +1,48 @@
 ---
 title: "Property Dualism"
+kind: topic
+section: mind
+slug: property-dualism
 excerpt: "Property dualism holds that there is one physical substance with irreducibly mental properties, supported by the zombie and knowledge arguments."
 permalink: /trial/mind/property-dualism/
-toc: true
-toc_sticky: true
-toc_label: "On this page"
-sidebar:
-  nav: "trial"
-header:
-  overlay_color: "#1b1f3b"
-  actions:
-    - label: "Open the Revision Lab app"
-      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Property%20Dualism.docx">Property Dualism (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Property%20Dualism.docx">Property Dualism (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Property%20Dualism%20-%20Knowledge%20Organiser.pdf">Property Dualism knowledge organiser</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Property%20Dualism.docx" download>Property Dualism (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Property%20Dualism.docx" download>Property Dualism (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Property%20Dualism%20-%20Knowledge%20Organiser.pdf" download>Property Dualism knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Property%20Dualism.pptx">Property Dualism lesson deck</a></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Property%20Dualism.pptx" download>Property Dualism lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Property%20Dualism%20-%20Scaffold%20%28Advanced%29.docx">Property Dualism essay scaffold (advanced)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Property%20Dualism%20-%20Scaffold%20%28Basic%29.docx">Property Dualism essay scaffold (basic)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Property%20Dualism%20-%20Key%20Terms.docx">Property Dualism key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Property%20Dualism%20-%20Exam%20Practice.docx">Property Dualism exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Property%20Dualism%20-%20Argument%20Reconstruction.docx">Property Dualism argument reconstruction worksheet (with answer key)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Property%20Dualism%20-%20Scaffold%20%28Advanced%29.docx" download>Property Dualism essay scaffold (advanced)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Property%20Dualism%20-%20Scaffold%20%28Basic%29.docx" download>Property Dualism essay scaffold (basic)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Property%20Dualism%20-%20Key%20Terms.docx" download>Property Dualism key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Property%20Dualism%20-%20Exam%20Practice.docx" download>Property Dualism exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Property%20Dualism%20-%20Argument%20Reconstruction.docx" download>Property Dualism argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Property%20Dualism%20-%20Model%20Essay%20Plan.docx">Property Dualism model essay plan (25 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Property%20Dualism%20-%20Model%20Essay%20Plan.docx" download>Property Dualism model essay plan (25 marks)</a></li>
 </ul>
 
 ## Handouts
 
 <ul class="rl-list">
-<li><span class="rl-badge">HTML</span><a href="../../../mind/Property%20Dualism%20-%20Flashcards.html">Property Dualism flashcards (opens in a browser)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Property%20Dualism%20-%20Mind%20Map.pdf">Property Dualism mind map</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Property%20Dualism%20-%20Set%20Texts.docx">Property Dualism set texts (citations)</a></li>
+<li><span class="rl-badge">HTML</span><a href="../../../mind/Property%20Dualism%20-%20Flashcards.html" download>Property Dualism flashcards (opens in a browser)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Property%20Dualism%20-%20Mind%20Map.pdf" download>Property Dualism mind map</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Property%20Dualism%20-%20Set%20Texts.docx" download>Property Dualism set texts (citations)</a></li>
 </ul>
 
 ## Videos and audio

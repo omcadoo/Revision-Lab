@@ -1,46 +1,39 @@
 ---
 title: "Utilitarianism"
+kind: topic
+section: moral
+slug: utilitarianism
 excerpt: "Utilitarianism judges actions solely by whether they maximise happiness (or preference satisfaction) for the greatest number."
 permalink: /trial/moral/utilitarianism/
-toc: true
-toc_sticky: true
-toc_label: "On this page"
-sidebar:
-  nav: "trial"
-header:
-  overlay_color: "#1b1f3b"
-  actions:
-    - label: "Open the Revision Lab app"
-      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Utilitarianism.docx">Utilitarianism (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Utilitarianism.docx">Utilitarianism (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../moral/Utilitarianism%20-%20Knowledge%20Organiser.pdf">Utilitarianism knowledge organiser</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Utilitarianism.docx" download>Utilitarianism (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Utilitarianism.docx" download>Utilitarianism (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../moral/Utilitarianism%20-%20Knowledge%20Organiser.pdf" download>Utilitarianism knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Utilitarianism.pptx">Utilitarianism lesson deck</a></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Utilitarianism.pptx" download>Utilitarianism lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Utilitarianism%2025%20Mark%20Scaffold.docx">Utilitarianism 25-mark essay scaffold</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Utilitarianism%20-%20Key%20Terms.docx">Utilitarianism key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Utilitarianism%20-%20Exam%20Practice.docx">Utilitarianism exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Utilitarianism%20-%20Argument%20Reconstruction.docx">Utilitarianism argument reconstruction worksheet (with answer key)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Utilitarianism%2025%20Mark%20Scaffold.docx" download>Utilitarianism 25-mark essay scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Utilitarianism%20-%20Key%20Terms.docx" download>Utilitarianism key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Utilitarianism%20-%20Exam%20Practice.docx" download>Utilitarianism exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Utilitarianism%20-%20Argument%20Reconstruction.docx" download>Utilitarianism argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Utilitarianism%20Model%20Essay.docx">Utilitarianism model essay (25 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Utilitarianism%20Model%20Essay.docx" download>Utilitarianism model essay (25 marks)</a></li>
 </ul>
 
 ## Videos and audio

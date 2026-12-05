@@ -1,46 +1,39 @@
 ---
 title: "Moral Realism"
+kind: topic
+section: moral
+slug: moral-realism
 excerpt: "Moral realism holds that moral facts exist independently of us, either as natural facts or as non-natural facts known by intuition."
 permalink: /trial/moral/moral-realism/
-toc: true
-toc_sticky: true
-toc_label: "On this page"
-sidebar:
-  nav: "trial"
-header:
-  overlay_color: "#1b1f3b"
-  actions:
-    - label: "Open the Revision Lab app"
-      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Moral%20Realism.docx">Moral Realism (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Moral%20Realism.docx">Moral Realism (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../moral/Moral%20Realism%20-%20Knowledge%20Organiser.pdf">Moral Realism knowledge organiser</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Moral%20Realism.docx" download>Moral Realism (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Moral%20Realism.docx" download>Moral Realism (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../moral/Moral%20Realism%20-%20Knowledge%20Organiser.pdf" download>Moral Realism knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Moral%20Realism.pptx">Moral Realism lesson deck</a></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Moral%20Realism.pptx" download>Moral Realism lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Realism%2025%20Mark%20Scaffold.docx">Moral realism 25-mark essay scaffold</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Realism%20-%20Key%20Terms.docx">Moral Realism key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Realism%20-%20Exam%20Practice.docx">Moral Realism exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Realism%20-%20Argument%20Reconstruction.docx">Moral Realism argument reconstruction worksheet (with answer key)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Realism%2025%20Mark%20Scaffold.docx" download>Moral realism 25-mark essay scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Realism%20-%20Key%20Terms.docx" download>Moral Realism key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Realism%20-%20Exam%20Practice.docx" download>Moral Realism exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Realism%20-%20Argument%20Reconstruction.docx" download>Moral Realism argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Realism%20Model%20Essay.docx">Moral realism model essay (25 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Realism%20Model%20Essay.docx" download>Moral realism model essay (25 marks)</a></li>
 </ul>
 
 ## Videos and audio

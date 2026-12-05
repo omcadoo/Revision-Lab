@@ -1,56 +1,49 @@
 ---
 title: "Direct Realism"
+kind: topic
+section: epistemology
+slug: direct-realism
 excerpt: "Direct realism holds that we perceive mind-independent objects directly, but faces arguments from time-lag, illusion, hallucination and perceptual variation."
 permalink: /trial/epistemology/direct-realism/
-toc: true
-toc_sticky: true
-toc_label: "On this page"
-sidebar:
-  nav: "trial"
-header:
-  overlay_color: "#1b1f3b"
-  actions:
-    - label: "Open the Revision Lab app"
-      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Direct%20Realism.docx">Direct Realism (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Direct%20Realism.docx">Direct Realism (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Direct%20Realism%20-%20Knowledge%20Organiser.pdf">Direct Realism knowledge organiser</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Direct%20Realism.docx" download>Direct Realism (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Direct%20Realism.docx" download>Direct Realism (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Direct%20Realism%20-%20Knowledge%20Organiser.pdf" download>Direct Realism knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Direct%20Realism.pptx">Direct Realism lesson deck</a></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Direct%20Realism.pptx" download>Direct Realism lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%20-%20Scaffold%20%28Advanced%29.docx">Direct Realism essay scaffold (advanced)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%20-%20Scaffold%20%28Basic%29.docx">Direct Realism essay scaffold (basic)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%2025%20Mark%20Scaffold.docx">Direct realism 25-mark essay scaffold</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%20-%20Key%20Terms.docx">Direct Realism key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%20-%20Exam%20Practice.docx">Direct Realism exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%20-%20Argument%20Reconstruction.docx">Direct Realism argument reconstruction worksheet (with answer key)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%20-%20Scaffold%20%28Advanced%29.docx" download>Direct Realism essay scaffold (advanced)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%20-%20Scaffold%20%28Basic%29.docx" download>Direct Realism essay scaffold (basic)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%2025%20Mark%20Scaffold.docx" download>Direct realism 25-mark essay scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%20-%20Key%20Terms.docx" download>Direct Realism key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%20-%20Exam%20Practice.docx" download>Direct Realism exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%20-%20Argument%20Reconstruction.docx" download>Direct Realism argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%20-%20Model%20Essay%20Plan.docx">Direct Realism model essay plan (25 marks)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%20Model%20Essay.docx">Direct realism model essay (25 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%20-%20Model%20Essay%20Plan.docx" download>Direct Realism model essay plan (25 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%20Model%20Essay.docx" download>Direct realism model essay (25 marks)</a></li>
 </ul>
 
 ## Handouts
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Direct%20Realism%20-%20Mind%20Map.pdf">Direct Realism mind map</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%20-%20Set%20Texts.docx">Direct Realism set texts (citations)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Direct%20Realism%20-%20Mind%20Map.pdf" download>Direct Realism mind map</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%20-%20Set%20Texts.docx" download>Direct Realism set texts (citations)</a></li>
 </ul>
 
 ## Videos and audio

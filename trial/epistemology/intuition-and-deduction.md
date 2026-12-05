@@ -1,46 +1,39 @@
 ---
 title: "Intuition and Deduction"
+kind: topic
+section: epistemology
+slug: intuition-and-deduction
 excerpt: "The intuition and deduction thesis holds that reason can give us substantive knowledge of the world, as Descartes claims; Hume's fork denies it."
 permalink: /trial/epistemology/intuition-and-deduction/
-toc: true
-toc_sticky: true
-toc_label: "On this page"
-sidebar:
-  nav: "trial"
-header:
-  overlay_color: "#1b1f3b"
-  actions:
-    - label: "Open the Revision Lab app"
-      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Intuition%20and%20Deduction.docx">Intuition and Deduction (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Intuition%20and%20Deduction.docx">Intuition and Deduction (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Knowledge%20Organiser.pdf">Intuition and Deduction knowledge organiser</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Intuition%20and%20Deduction.docx" download>Intuition and Deduction (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Intuition%20and%20Deduction.docx" download>Intuition and Deduction (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Knowledge%20Organiser.pdf" download>Intuition and Deduction knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Intuition%20and%20Deduction.pptx">Intuition and Deduction lesson deck</a></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Intuition%20and%20Deduction.pptx" download>Intuition and Deduction lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/The%20Intuition%20and%20Deduction%20Thesis%2025%20Mark%20Scaffold.docx">Intuition and deduction 25-mark essay scaffold</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Key%20Terms.docx">Intuition and Deduction key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Exam%20Practice.docx">Intuition and Deduction exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Argument%20Reconstruction.docx">Intuition and Deduction argument reconstruction worksheet (with answer key)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/The%20Intuition%20and%20Deduction%20Thesis%2025%20Mark%20Scaffold.docx" download>Intuition and deduction 25-mark essay scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Key%20Terms.docx" download>Intuition and Deduction key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Exam%20Practice.docx" download>Intuition and Deduction exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Argument%20Reconstruction.docx" download>Intuition and Deduction argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/The%20Intuition%20and%20Deduction%20Thesis%20Model%20Essay.docx">Intuition and deduction model essay (25 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/The%20Intuition%20and%20Deduction%20Thesis%20Model%20Essay.docx" download>Intuition and deduction model essay (25 marks)</a></li>
 </ul>
 
 ## Videos and audio

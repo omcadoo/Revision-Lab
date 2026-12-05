@@ -1,55 +1,48 @@
 ---
 title: "Mind-Brain Identity Theory"
+kind: topic
+section: mind
+slug: identity-theory
 excerpt: "Type identity theory holds that each kind of mental state is a kind of brain state, an identity discovered by science."
 permalink: /trial/mind/identity-theory/
-toc: true
-toc_sticky: true
-toc_label: "On this page"
-sidebar:
-  nav: "trial"
-header:
-  overlay_color: "#1b1f3b"
-  actions:
-    - label: "Open the Revision Lab app"
-      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Identity%20Theory.docx">Identity Theory (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Identity%20Theory.docx">Identity Theory (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Identity%20Theory%20-%20Knowledge%20Organiser.pdf">Identity Theory knowledge organiser</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Identity%20Theory.docx" download>Identity Theory (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Identity%20Theory.docx" download>Identity Theory (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Identity%20Theory%20-%20Knowledge%20Organiser.pdf" download>Identity Theory knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Identity%20Theory.pptx">Identity Theory lesson deck</a></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Identity%20Theory.pptx" download>Identity Theory lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Identity%20Theory%20-%20Scaffold%20%28Advanced%29.docx">Identity Theory essay scaffold (advanced)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Identity%20Theory%20-%20Scaffold%20%28Basic%29.docx">Identity Theory essay scaffold (basic)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Identity%20Theory%20-%20Key%20Terms.docx">Identity Theory key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Identity%20Theory%20-%20Exam%20Practice.docx">Identity Theory exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Identity%20Theory%20-%20Argument%20Reconstruction.docx">Identity Theory argument reconstruction worksheet (with answer key)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Identity%20Theory%20-%20Scaffold%20%28Advanced%29.docx" download>Identity Theory essay scaffold (advanced)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Identity%20Theory%20-%20Scaffold%20%28Basic%29.docx" download>Identity Theory essay scaffold (basic)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Identity%20Theory%20-%20Key%20Terms.docx" download>Identity Theory key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Identity%20Theory%20-%20Exam%20Practice.docx" download>Identity Theory exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Identity%20Theory%20-%20Argument%20Reconstruction.docx" download>Identity Theory argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Identity%20Theory%20-%20Model%20Essay%20Plan.docx">Identity Theory model essay plan (25 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Identity%20Theory%20-%20Model%20Essay%20Plan.docx" download>Identity Theory model essay plan (25 marks)</a></li>
 </ul>
 
 ## Handouts
 
 <ul class="rl-list">
-<li><span class="rl-badge">HTML</span><a href="../../../mind/Identity%20Theory%20-%20Flashcards.html">Identity Theory flashcards (opens in a browser)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Identity%20Theory%20-%20Mind%20Map.pdf">Identity Theory mind map</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Identity%20Theory%20-%20Set%20Texts.docx">Identity Theory set texts (citations)</a></li>
+<li><span class="rl-badge">HTML</span><a href="../../../mind/Identity%20Theory%20-%20Flashcards.html" download>Identity Theory flashcards (opens in a browser)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Identity%20Theory%20-%20Mind%20Map.pdf" download>Identity Theory mind map</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Identity%20Theory%20-%20Set%20Texts.docx" download>Identity Theory set texts (citations)</a></li>
 </ul>
 
 ## Videos and audio

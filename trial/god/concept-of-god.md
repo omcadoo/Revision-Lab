@@ -1,55 +1,48 @@
 ---
 title: "The Concept of God"
+kind: topic
+section: god
+slug: concept-of-god
 excerpt: "The God of classical theism is omnipotent, omniscient and omnibenevolent; the question is whether these attributes are coherent."
 permalink: /trial/god/concept-of-god/
-toc: true
-toc_sticky: true
-toc_label: "On this page"
-sidebar:
-  nav: "trial"
-header:
-  overlay_color: "#1b1f3b"
-  actions:
-    - label: "Open the Revision Lab app"
-      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Concept%20of%20God.docx">Concept of God (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Concept%20of%20God.docx">Concept of God (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Concept%20of%20God%20-%20Knowledge%20Organiser.pdf">Concept of God knowledge organiser</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Concept%20of%20God.docx" download>Concept of God (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Concept%20of%20God.docx" download>Concept of God (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Concept%20of%20God%20-%20Knowledge%20Organiser.pdf" download>Concept of God knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Concept%20of%20God.pptx">Concept of God lesson deck</a></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Concept%20of%20God.pptx" download>Concept of God lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Concept%20of%20God%20-%20Scaffold%20%28Advanced%29.docx">Concept of God essay scaffold (advanced)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Concept%20of%20God%20-%20Scaffold%20%28Basic%29.docx">Concept of God essay scaffold (basic)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Concept%20of%20God%20-%20Key%20Terms.docx">Concept of God key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Concept%20of%20God%20-%20Exam%20Practice.docx">Concept of God exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Concept%20of%20God%20-%20Argument%20Reconstruction.docx">Concept of God argument reconstruction worksheet (with answer key)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Concept%20of%20God%20-%20Scaffold%20%28Advanced%29.docx" download>Concept of God essay scaffold (advanced)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Concept%20of%20God%20-%20Scaffold%20%28Basic%29.docx" download>Concept of God essay scaffold (basic)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Concept%20of%20God%20-%20Key%20Terms.docx" download>Concept of God key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Concept%20of%20God%20-%20Exam%20Practice.docx" download>Concept of God exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Concept%20of%20God%20-%20Argument%20Reconstruction.docx" download>Concept of God argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Concept%20of%20God%20-%20Model%20Essay%20Plan.docx">Concept of God model essay plan (25 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Concept%20of%20God%20-%20Model%20Essay%20Plan.docx" download>Concept of God model essay plan (25 marks)</a></li>
 </ul>
 
 ## Handouts
 
 <ul class="rl-list">
-<li><span class="rl-badge">HTML</span><a href="../../../god/Concept%20of%20God%20-%20Flashcards.html">Concept of God flashcards (opens in a browser)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Concept%20of%20God%20-%20Mind%20Map.pdf">Concept of God mind map</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Concept%20of%20God%20-%20Set%20Texts.docx">Concept of God set texts (citations)</a></li>
+<li><span class="rl-badge">HTML</span><a href="../../../god/Concept%20of%20God%20-%20Flashcards.html" download>Concept of God flashcards (opens in a browser)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Concept%20of%20God%20-%20Mind%20Map.pdf" download>Concept of God mind map</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Concept%20of%20God%20-%20Set%20Texts.docx" download>Concept of God set texts (citations)</a></li>
 </ul>
 
 ## Videos and audio

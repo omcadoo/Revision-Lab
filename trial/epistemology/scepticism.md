@@ -1,46 +1,39 @@
 ---
 title: "Philosophical Scepticism"
+kind: topic
+section: epistemology
+slug: scepticism
 excerpt: "Philosophical scepticism challenges whether we can know anything by raising possibilities of error we cannot rule out."
 permalink: /trial/epistemology/scepticism/
-toc: true
-toc_sticky: true
-toc_label: "On this page"
-sidebar:
-  nav: "trial"
-header:
-  overlay_color: "#1b1f3b"
-  actions:
-    - label: "Open the Revision Lab app"
-      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Scepticism.docx">Scepticism (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Scepticism.docx">Scepticism (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Scepticism%20-%20Knowledge%20Organiser.pdf">Scepticism knowledge organiser</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Scepticism.docx" download>Scepticism (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Scepticism.docx" download>Scepticism (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Scepticism%20-%20Knowledge%20Organiser.pdf" download>Scepticism knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Scepticism.pptx">Limits of Knowledge (scepticism) lesson deck</a></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Scepticism.pptx" download>Limits of Knowledge (scepticism) lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/The%20Limits%20of%20Knowledge%2025%20Mark%20Scaffold.docx">Limits of knowledge 25-mark essay scaffold</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Scepticism%20-%20Key%20Terms.docx">Scepticism key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Scepticism%20-%20Exam%20Practice.docx">Scepticism exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Scepticism%20-%20Argument%20Reconstruction.docx">Scepticism argument reconstruction worksheet (with answer key)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/The%20Limits%20of%20Knowledge%2025%20Mark%20Scaffold.docx" download>Limits of knowledge 25-mark essay scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Scepticism%20-%20Key%20Terms.docx" download>Scepticism key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Scepticism%20-%20Exam%20Practice.docx" download>Scepticism exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Scepticism%20-%20Argument%20Reconstruction.docx" download>Scepticism argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/The%20Limits%20of%20Knowledge%20Model%20Essay.docx">Limits of knowledge model essay (25 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/The%20Limits%20of%20Knowledge%20Model%20Essay.docx" download>Limits of knowledge model essay (25 marks)</a></li>
 </ul>
 
 ## Videos and audio

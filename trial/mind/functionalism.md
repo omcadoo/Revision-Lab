@@ -1,55 +1,48 @@
 ---
 title: "Functionalism"
+kind: topic
+section: mind
+slug: functionalism
 excerpt: "Functionalism defines mental states by their causal roles, which many different physical systems can realise."
 permalink: /trial/mind/functionalism/
-toc: true
-toc_sticky: true
-toc_label: "On this page"
-sidebar:
-  nav: "trial"
-header:
-  overlay_color: "#1b1f3b"
-  actions:
-    - label: "Open the Revision Lab app"
-      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Functionalism.docx">Functionalism (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Functionalism.docx">Functionalism (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Functionalism%20-%20Knowledge%20Organiser.pdf">Functionalism knowledge organiser</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Functionalism.docx" download>Functionalism (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Functionalism.docx" download>Functionalism (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Functionalism%20-%20Knowledge%20Organiser.pdf" download>Functionalism knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Functionalism.pptx">Functionalism lesson deck</a></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Functionalism.pptx" download>Functionalism lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Functionalism%20-%20Scaffold%20%28Advanced%29.docx">Functionalism essay scaffold (advanced)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Functionalism%20-%20Scaffold%20%28Basic%29.docx">Functionalism essay scaffold (basic)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Functionalism%20-%20Key%20Terms.docx">Functionalism key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Functionalism%20-%20Exam%20Practice.docx">Functionalism exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Functionalism%20-%20Argument%20Reconstruction.docx">Functionalism argument reconstruction worksheet (with answer key)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Functionalism%20-%20Scaffold%20%28Advanced%29.docx" download>Functionalism essay scaffold (advanced)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Functionalism%20-%20Scaffold%20%28Basic%29.docx" download>Functionalism essay scaffold (basic)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Functionalism%20-%20Key%20Terms.docx" download>Functionalism key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Functionalism%20-%20Exam%20Practice.docx" download>Functionalism exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Functionalism%20-%20Argument%20Reconstruction.docx" download>Functionalism argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Functionalism%20-%20Model%20Essay%20Plan.docx">Functionalism model essay plan (25 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Functionalism%20-%20Model%20Essay%20Plan.docx" download>Functionalism model essay plan (25 marks)</a></li>
 </ul>
 
 ## Handouts
 
 <ul class="rl-list">
-<li><span class="rl-badge">HTML</span><a href="../../../mind/Functionalism%20-%20Flashcards.html">Functionalism flashcards (opens in a browser)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Functionalism%20-%20Mind%20Map.pdf">Functionalism mind map</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Functionalism%20-%20Set%20Texts.docx">Functionalism set texts (citations)</a></li>
+<li><span class="rl-badge">HTML</span><a href="../../../mind/Functionalism%20-%20Flashcards.html" download>Functionalism flashcards (opens in a browser)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Functionalism%20-%20Mind%20Map.pdf" download>Functionalism mind map</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Functionalism%20-%20Set%20Texts.docx" download>Functionalism set texts (citations)</a></li>
 </ul>
 
 ## Videos and audio

@@ -1,46 +1,39 @@
 ---
 title: "Kantian Deontology"
+kind: topic
+section: moral
+slug: deontology
 excerpt: "Kantian deontology holds that the right act is one done from duty, on a maxim that can be universalised and that respects persons as ends."
 permalink: /trial/moral/deontology/
-toc: true
-toc_sticky: true
-toc_label: "On this page"
-sidebar:
-  nav: "trial"
-header:
-  overlay_color: "#1b1f3b"
-  actions:
-    - label: "Open the Revision Lab app"
-      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Deontology.docx">Deontology (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Deontology.docx">Deontology (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../moral/Deontology%20-%20Knowledge%20Organiser.pdf">Deontology knowledge organiser</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Deontology.docx" download>Deontology (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Deontology.docx" download>Deontology (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../moral/Deontology%20-%20Knowledge%20Organiser.pdf" download>Deontology knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Kantian%20Deontology.pptx">Kantian Deontology lesson deck</a></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Kantian%20Deontology.pptx" download>Kantian Deontology lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Deontology%2025%20Mark%20Scaffold.docx">Kantian deontology 25-mark essay scaffold</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Deontology%20-%20Key%20Terms.docx">Deontology key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Deontology%20-%20Exam%20Practice.docx">Deontology exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Deontology%20-%20Argument%20Reconstruction.docx">Deontology argument reconstruction worksheet (with answer key)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Deontology%2025%20Mark%20Scaffold.docx" download>Kantian deontology 25-mark essay scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Deontology%20-%20Key%20Terms.docx" download>Deontology key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Deontology%20-%20Exam%20Practice.docx" download>Deontology exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Deontology%20-%20Argument%20Reconstruction.docx" download>Deontology argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Deontology%20Model%20Essay.docx">Kantian deontology model essay (25 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Deontology%20Model%20Essay.docx" download>Kantian deontology model essay (25 marks)</a></li>
 </ul>
 
 ## Videos and audio

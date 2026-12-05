@@ -1,55 +1,48 @@
 ---
 title: "Teleological Arguments"
+kind: topic
+section: god
+slug: teleological-arguments
 excerpt: "Design arguments infer an intelligent designer from order in the universe: purposive arrangement or regular laws."
 permalink: /trial/god/teleological-arguments/
-toc: true
-toc_sticky: true
-toc_label: "On this page"
-sidebar:
-  nav: "trial"
-header:
-  overlay_color: "#1b1f3b"
-  actions:
-    - label: "Open the Revision Lab app"
-      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Teleological%20Arguments.docx">Teleological Arguments (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Teleological%20Arguments.docx">Teleological Arguments (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Teleological%20Arguments%20-%20Knowledge%20Organiser.pdf">Teleological Arguments knowledge organiser</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Teleological%20Arguments.docx" download>Teleological Arguments (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Teleological%20Arguments.docx" download>Teleological Arguments (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Teleological%20Arguments%20-%20Knowledge%20Organiser.pdf" download>Teleological Arguments knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Teleological%20Arguments.pptx">Teleological Arguments lesson deck</a></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Teleological%20Arguments.pptx" download>Teleological Arguments lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Teleological%20Arguments%20-%20Scaffold%20%28Advanced%29.docx">Teleological Arguments essay scaffold (advanced)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Teleological%20Arguments%20-%20Scaffold%20%28Basic%29.docx">Teleological Arguments essay scaffold (basic)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Teleological%20Arguments%20-%20Key%20Terms.docx">Teleological Arguments key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Teleological%20Arguments%20-%20Exam%20Practice.docx">Teleological Arguments exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Teleological%20Arguments%20-%20Argument%20Reconstruction.docx">Teleological Arguments argument reconstruction worksheet (with answer key)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Teleological%20Arguments%20-%20Scaffold%20%28Advanced%29.docx" download>Teleological Arguments essay scaffold (advanced)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Teleological%20Arguments%20-%20Scaffold%20%28Basic%29.docx" download>Teleological Arguments essay scaffold (basic)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Teleological%20Arguments%20-%20Key%20Terms.docx" download>Teleological Arguments key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Teleological%20Arguments%20-%20Exam%20Practice.docx" download>Teleological Arguments exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Teleological%20Arguments%20-%20Argument%20Reconstruction.docx" download>Teleological Arguments argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Teleological%20Arguments%20-%20Model%20Essay%20Plan.docx">Teleological Arguments model essay plan (25 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Teleological%20Arguments%20-%20Model%20Essay%20Plan.docx" download>Teleological Arguments model essay plan (25 marks)</a></li>
 </ul>
 
 ## Handouts
 
 <ul class="rl-list">
-<li><span class="rl-badge">HTML</span><a href="../../../god/Teleological%20Arguments%20-%20Flashcards.html">Teleological Arguments flashcards (opens in a browser)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Teleological%20Arguments%20-%20Mind%20Map.pdf">Teleological Arguments mind map</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Teleological%20Arguments%20-%20Set%20Texts.docx">Teleological Arguments set texts (citations)</a></li>
+<li><span class="rl-badge">HTML</span><a href="../../../god/Teleological%20Arguments%20-%20Flashcards.html" download>Teleological Arguments flashcards (opens in a browser)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Teleological%20Arguments%20-%20Mind%20Map.pdf" download>Teleological Arguments mind map</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Teleological%20Arguments%20-%20Set%20Texts.docx" download>Teleological Arguments set texts (citations)</a></li>
 </ul>
 
 ## Videos and audio

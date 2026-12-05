@@ -1,55 +1,48 @@
 ---
 title: "Ontological Arguments"
+kind: topic
+section: god
+slug: ontological-arguments
 excerpt: "Ontological arguments try to prove a priori that God exists from the very concept of God."
 permalink: /trial/god/ontological-arguments/
-toc: true
-toc_sticky: true
-toc_label: "On this page"
-sidebar:
-  nav: "trial"
-header:
-  overlay_color: "#1b1f3b"
-  actions:
-    - label: "Open the Revision Lab app"
-      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Ontological%20Arguments.docx">Ontological Arguments (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Ontological%20Arguments.docx">Ontological Arguments (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Ontological%20Arguments%20-%20Knowledge%20Organiser.pdf">Ontological Arguments knowledge organiser</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Ontological%20Arguments.docx" download>Ontological Arguments (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Ontological%20Arguments.docx" download>Ontological Arguments (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Ontological%20Arguments%20-%20Knowledge%20Organiser.pdf" download>Ontological Arguments knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Ontological%20Arguments.pptx">Ontological Arguments lesson deck</a></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Ontological%20Arguments.pptx" download>Ontological Arguments lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Ontological%20Arguments%20-%20Scaffold%20%28Advanced%29.docx">Ontological Arguments essay scaffold (advanced)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Ontological%20Arguments%20-%20Scaffold%20%28Basic%29.docx">Ontological Arguments essay scaffold (basic)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Ontological%20Arguments%20-%20Key%20Terms.docx">Ontological Arguments key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Ontological%20Arguments%20-%20Exam%20Practice.docx">Ontological Arguments exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Ontological%20Arguments%20-%20Argument%20Reconstruction.docx">Ontological Arguments argument reconstruction worksheet (with answer key)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Ontological%20Arguments%20-%20Scaffold%20%28Advanced%29.docx" download>Ontological Arguments essay scaffold (advanced)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Ontological%20Arguments%20-%20Scaffold%20%28Basic%29.docx" download>Ontological Arguments essay scaffold (basic)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Ontological%20Arguments%20-%20Key%20Terms.docx" download>Ontological Arguments key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Ontological%20Arguments%20-%20Exam%20Practice.docx" download>Ontological Arguments exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Ontological%20Arguments%20-%20Argument%20Reconstruction.docx" download>Ontological Arguments argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Ontological%20Arguments%20-%20Model%20Essay%20Plan.docx">Ontological Arguments model essay plan (25 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Ontological%20Arguments%20-%20Model%20Essay%20Plan.docx" download>Ontological Arguments model essay plan (25 marks)</a></li>
 </ul>
 
 ## Handouts
 
 <ul class="rl-list">
-<li><span class="rl-badge">HTML</span><a href="../../../god/Ontological%20Arguments%20-%20Flashcards.html">Ontological Arguments flashcards (opens in a browser)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Ontological%20Arguments%20-%20Mind%20Map.pdf">Ontological Arguments mind map</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Ontological%20Arguments%20-%20Set%20Texts.docx">Ontological Arguments set texts (citations)</a></li>
+<li><span class="rl-badge">HTML</span><a href="../../../god/Ontological%20Arguments%20-%20Flashcards.html" download>Ontological Arguments flashcards (opens in a browser)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Ontological%20Arguments%20-%20Mind%20Map.pdf" download>Ontological Arguments mind map</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Ontological%20Arguments%20-%20Set%20Texts.docx" download>Ontological Arguments set texts (citations)</a></li>
 </ul>
 
 ## Videos and audio

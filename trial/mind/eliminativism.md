@@ -1,55 +1,48 @@
 ---
 title: "Eliminative Materialism"
+kind: topic
+section: mind
+slug: eliminativism
 excerpt: "Eliminative materialism holds that folk-psychological mental states, such as beliefs and desires, do not exist."
 permalink: /trial/mind/eliminativism/
-toc: true
-toc_sticky: true
-toc_label: "On this page"
-sidebar:
-  nav: "trial"
-header:
-  overlay_color: "#1b1f3b"
-  actions:
-    - label: "Open the Revision Lab app"
-      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Eliminativism.docx">Eliminativism (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Eliminativism.docx">Eliminativism (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Eliminativism%20-%20Knowledge%20Organiser.pdf">Eliminativism knowledge organiser</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Eliminativism.docx" download>Eliminativism (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Eliminativism.docx" download>Eliminativism (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Eliminativism%20-%20Knowledge%20Organiser.pdf" download>Eliminativism knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Eliminativism.pptx">Eliminativism lesson deck</a></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Eliminativism.pptx" download>Eliminativism lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Eliminativism%20-%20Scaffold%20%28Advanced%29.docx">Eliminativism essay scaffold (advanced)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Eliminativism%20-%20Scaffold%20%28Basic%29.docx">Eliminativism essay scaffold (basic)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Eliminativism%20-%20Key%20Terms.docx">Eliminativism key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Eliminativism%20-%20Exam%20Practice.docx">Eliminativism exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Eliminativism%20-%20Argument%20Reconstruction.docx">Eliminativism argument reconstruction worksheet (with answer key)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Eliminativism%20-%20Scaffold%20%28Advanced%29.docx" download>Eliminativism essay scaffold (advanced)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Eliminativism%20-%20Scaffold%20%28Basic%29.docx" download>Eliminativism essay scaffold (basic)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Eliminativism%20-%20Key%20Terms.docx" download>Eliminativism key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Eliminativism%20-%20Exam%20Practice.docx" download>Eliminativism exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Eliminativism%20-%20Argument%20Reconstruction.docx" download>Eliminativism argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Eliminativism%20-%20Model%20Essay%20Plan.docx">Eliminativism model essay plan (25 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Eliminativism%20-%20Model%20Essay%20Plan.docx" download>Eliminativism model essay plan (25 marks)</a></li>
 </ul>
 
 ## Handouts
 
 <ul class="rl-list">
-<li><span class="rl-badge">HTML</span><a href="../../../mind/Eliminativism%20-%20Flashcards.html">Eliminativism flashcards (opens in a browser)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Eliminativism%20-%20Mind%20Map.pdf">Eliminativism mind map</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Eliminativism%20-%20Set%20Texts.docx">Eliminativism set texts (citations)</a></li>
+<li><span class="rl-badge">HTML</span><a href="../../../mind/Eliminativism%20-%20Flashcards.html" download>Eliminativism flashcards (opens in a browser)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Eliminativism%20-%20Mind%20Map.pdf" download>Eliminativism mind map</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Eliminativism%20-%20Set%20Texts.docx" download>Eliminativism set texts (citations)</a></li>
 </ul>
 
 ## Videos and audio

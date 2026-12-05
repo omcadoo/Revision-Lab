@@ -1,55 +1,48 @@
 ---
 title: "Cosmological Arguments"
+kind: topic
+section: god
+slug: cosmological-arguments
 excerpt: "Cosmological arguments reason from the existence of a caused or contingent universe to a first cause or necessary being."
 permalink: /trial/god/cosmological-arguments/
-toc: true
-toc_sticky: true
-toc_label: "On this page"
-sidebar:
-  nav: "trial"
-header:
-  overlay_color: "#1b1f3b"
-  actions:
-    - label: "Open the Revision Lab app"
-      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Cosmological%20Arguments.docx">Cosmological Arguments (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Cosmological%20Arguments.docx">Cosmological Arguments (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Cosmological%20Arguments%20-%20Knowledge%20Organiser.pdf">Cosmological Arguments knowledge organiser</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Cosmological%20Arguments.docx" download>Cosmological Arguments (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Cosmological%20Arguments.docx" download>Cosmological Arguments (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Cosmological%20Arguments%20-%20Knowledge%20Organiser.pdf" download>Cosmological Arguments knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Cosmological%20Arguments.pptx">Cosmological Arguments lesson deck</a></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Cosmological%20Arguments.pptx" download>Cosmological Arguments lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Cosmological%20Arguments%20-%20Scaffold%20%28Advanced%29.docx">Cosmological Arguments essay scaffold (advanced)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Cosmological%20Arguments%20-%20Scaffold%20%28Basic%29.docx">Cosmological Arguments essay scaffold (basic)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Cosmological%20Arguments%20-%20Key%20Terms.docx">Cosmological Arguments key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Cosmological%20Arguments%20-%20Exam%20Practice.docx">Cosmological Arguments exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Cosmological%20Arguments%20-%20Argument%20Reconstruction.docx">Cosmological Arguments argument reconstruction worksheet (with answer key)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Cosmological%20Arguments%20-%20Scaffold%20%28Advanced%29.docx" download>Cosmological Arguments essay scaffold (advanced)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Cosmological%20Arguments%20-%20Scaffold%20%28Basic%29.docx" download>Cosmological Arguments essay scaffold (basic)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Cosmological%20Arguments%20-%20Key%20Terms.docx" download>Cosmological Arguments key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Cosmological%20Arguments%20-%20Exam%20Practice.docx" download>Cosmological Arguments exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Cosmological%20Arguments%20-%20Argument%20Reconstruction.docx" download>Cosmological Arguments argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Cosmological%20Arguments%20-%20Model%20Essay%20Plan.docx">Cosmological Arguments model essay plan (25 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Cosmological%20Arguments%20-%20Model%20Essay%20Plan.docx" download>Cosmological Arguments model essay plan (25 marks)</a></li>
 </ul>
 
 ## Handouts
 
 <ul class="rl-list">
-<li><span class="rl-badge">HTML</span><a href="../../../god/Cosmological%20Arguments%20-%20Flashcards.html">Cosmological Arguments flashcards (opens in a browser)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Cosmological%20Arguments%20-%20Mind%20Map.pdf">Cosmological Arguments mind map</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Cosmological%20Arguments%20-%20Set%20Texts.docx">Cosmological Arguments set texts (citations)</a></li>
+<li><span class="rl-badge">HTML</span><a href="../../../god/Cosmological%20Arguments%20-%20Flashcards.html" download>Cosmological Arguments flashcards (opens in a browser)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Cosmological%20Arguments%20-%20Mind%20Map.pdf" download>Cosmological Arguments mind map</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Cosmological%20Arguments%20-%20Set%20Texts.docx" download>Cosmological Arguments set texts (citations)</a></li>
 </ul>
 
 ## Videos and audio

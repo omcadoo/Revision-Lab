@@ -1,46 +1,39 @@
 ---
 title: "Moral Anti-realism"
+kind: topic
+section: moral
+slug: moral-anti-realism
 excerpt: "Moral anti-realists deny that there are mind-independent moral facts, treating moral claims as false (Mackie), emotional (Ayer) or prescriptive (Hare)."
 permalink: /trial/moral/moral-anti-realism/
-toc: true
-toc_sticky: true
-toc_label: "On this page"
-sidebar:
-  nav: "trial"
-header:
-  overlay_color: "#1b1f3b"
-  actions:
-    - label: "Open the Revision Lab app"
-      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Moral%20Anti-realism.docx">Moral Anti-realism (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Moral%20Anti-realism.docx">Moral Anti-realism (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../moral/Moral%20Anti-realism%20-%20Knowledge%20Organiser.pdf">Moral Anti-realism knowledge organiser</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Moral%20Anti-realism.docx" download>Moral Anti-realism (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Moral%20Anti-realism.docx" download>Moral Anti-realism (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../moral/Moral%20Anti-realism%20-%20Knowledge%20Organiser.pdf" download>Moral Anti-realism knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Moral%20Anti-realism.pptx">Moral Anti-realism lesson deck</a></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Moral%20Anti-realism.pptx" download>Moral Anti-realism lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Antirealism%2025%20Mark%20Scaffold.docx">Moral anti-realism 25-mark essay scaffold</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Anti-realism%20-%20Key%20Terms.docx">Moral Anti-realism key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Anti-realism%20-%20Exam%20Practice.docx">Moral Anti-realism exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Anti-realism%20-%20Argument%20Reconstruction.docx">Moral Anti-realism argument reconstruction worksheet (with answer key)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Antirealism%2025%20Mark%20Scaffold.docx" download>Moral anti-realism 25-mark essay scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Anti-realism%20-%20Key%20Terms.docx" download>Moral Anti-realism key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Anti-realism%20-%20Exam%20Practice.docx" download>Moral Anti-realism exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Anti-realism%20-%20Argument%20Reconstruction.docx" download>Moral Anti-realism argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Antirealism%20Model%20Essay.docx">Moral anti-realism model essay (25 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Moral%20Antirealism%20Model%20Essay.docx" download>Moral anti-realism model essay (25 marks)</a></li>
 </ul>
 
 ## Videos and audio

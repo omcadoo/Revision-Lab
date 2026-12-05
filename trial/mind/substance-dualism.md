@@ -1,55 +1,48 @@
 ---
 title: "Substance Dualism"
+kind: topic
+section: mind
+slug: substance-dualism
 excerpt: "Substance dualism holds that the mind is a non-physical substance distinct from, but interacting with, the body."
 permalink: /trial/mind/substance-dualism/
-toc: true
-toc_sticky: true
-toc_label: "On this page"
-sidebar:
-  nav: "trial"
-header:
-  overlay_color: "#1b1f3b"
-  actions:
-    - label: "Open the Revision Lab app"
-      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Substance%20Dualism.docx">Substance Dualism (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Substance%20Dualism.docx">Substance Dualism (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Substance%20Dualism%20-%20Knowledge%20Organiser.pdf">Substance Dualism knowledge organiser</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Substance%20Dualism.docx" download>Substance Dualism (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Substance%20Dualism.docx" download>Substance Dualism (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Substance%20Dualism%20-%20Knowledge%20Organiser.pdf" download>Substance Dualism knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Substance%20Dualism.pptx">Substance Dualism lesson deck</a></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Substance%20Dualism.pptx" download>Substance Dualism lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Substance%20Dualism%20-%20Scaffold%20%28Advanced%29.docx">Substance Dualism essay scaffold (advanced)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Substance%20Dualism%20-%20Scaffold%20%28Basic%29.docx">Substance Dualism essay scaffold (basic)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Substance%20Dualism%20-%20Key%20Terms.docx">Substance Dualism key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Substance%20Dualism%20-%20Exam%20Practice.docx">Substance Dualism exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Substance%20Dualism%20-%20Argument%20Reconstruction.docx">Substance Dualism argument reconstruction worksheet (with answer key)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Substance%20Dualism%20-%20Scaffold%20%28Advanced%29.docx" download>Substance Dualism essay scaffold (advanced)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Substance%20Dualism%20-%20Scaffold%20%28Basic%29.docx" download>Substance Dualism essay scaffold (basic)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Substance%20Dualism%20-%20Key%20Terms.docx" download>Substance Dualism key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Substance%20Dualism%20-%20Exam%20Practice.docx" download>Substance Dualism exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Substance%20Dualism%20-%20Argument%20Reconstruction.docx" download>Substance Dualism argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Substance%20Dualism%20-%20Model%20Essay%20Plan.docx">Substance Dualism model essay plan (25 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Substance%20Dualism%20-%20Model%20Essay%20Plan.docx" download>Substance Dualism model essay plan (25 marks)</a></li>
 </ul>
 
 ## Handouts
 
 <ul class="rl-list">
-<li><span class="rl-badge">HTML</span><a href="../../../mind/Substance%20Dualism%20-%20Flashcards.html">Substance Dualism flashcards (opens in a browser)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Substance%20Dualism%20-%20Mind%20Map.pdf">Substance Dualism mind map</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../mind/Substance%20Dualism%20-%20Set%20Texts.docx">Substance Dualism set texts (citations)</a></li>
+<li><span class="rl-badge">HTML</span><a href="../../../mind/Substance%20Dualism%20-%20Flashcards.html" download>Substance Dualism flashcards (opens in a browser)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Substance%20Dualism%20-%20Mind%20Map.pdf" download>Substance Dualism mind map</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../mind/Substance%20Dualism%20-%20Set%20Texts.docx" download>Substance Dualism set texts (citations)</a></li>
 </ul>
 
 ## Videos and audio

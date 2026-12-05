@@ -1,46 +1,39 @@
 ---
 title: "Berkeley's Idealism"
+kind: topic
+section: epistemology
+slug: idealism
 excerpt: "Berkeley's idealism holds that physical objects are collections of ideas: to be is to be perceived, with God sustaining them."
 permalink: /trial/epistemology/idealism/
-toc: true
-toc_sticky: true
-toc_label: "On this page"
-sidebar:
-  nav: "trial"
-header:
-  overlay_color: "#1b1f3b"
-  actions:
-    - label: "Open the Revision Lab app"
-      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Idealism.docx">Idealism (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Idealism.docx">Idealism (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Idealism%20-%20Knowledge%20Organiser.pdf">Idealism knowledge organiser</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Idealism.docx" download>Idealism (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Idealism.docx" download>Idealism (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Idealism%20-%20Knowledge%20Organiser.pdf" download>Idealism knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Idealism.pptx">Idealism lesson deck</a></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Idealism.pptx" download>Idealism lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Idealism%2025%20Mark%20Scaffold.docx">Idealism 25-mark essay scaffold</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Idealism%20-%20Key%20Terms.docx">Idealism key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Idealism%20-%20Exam%20Practice.docx">Idealism exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Idealism%20-%20Argument%20Reconstruction.docx">Idealism argument reconstruction worksheet (with answer key)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Idealism%2025%20Mark%20Scaffold.docx" download>Idealism 25-mark essay scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Idealism%20-%20Key%20Terms.docx" download>Idealism key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Idealism%20-%20Exam%20Practice.docx" download>Idealism exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Idealism%20-%20Argument%20Reconstruction.docx" download>Idealism argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Idealism%20Model%20Essay.docx">Idealism model essay (25 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Idealism%20Model%20Essay.docx" download>Idealism model essay (25 marks)</a></li>
 </ul>
 
 ## Videos and audio

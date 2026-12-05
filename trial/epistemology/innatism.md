@@ -1,46 +1,39 @@
 ---
 title: "Innatism"
+kind: topic
+section: epistemology
+slug: innatism
 excerpt: "Innatism claims some knowledge is present from birth; empiricists reply that the mind is a blank slate filled by experience."
 permalink: /trial/epistemology/innatism/
-toc: true
-toc_sticky: true
-toc_label: "On this page"
-sidebar:
-  nav: "trial"
-header:
-  overlay_color: "#1b1f3b"
-  actions:
-    - label: "Open the Revision Lab app"
-      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Innatism.docx">Innatism (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Innatism.docx">Innatism (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Innatism%20-%20Knowledge%20Organiser.pdf">Innatism knowledge organiser</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Innatism.docx" download>Innatism (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Innatism.docx" download>Innatism (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Innatism%20-%20Knowledge%20Organiser.pdf" download>Innatism knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Innatism.pptx">Innatism lesson deck</a></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Innatism.pptx" download>Innatism lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Innatism%2025%20Mark%20Scaffold.docx">Innatism 25-mark essay scaffold</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Innatism%20-%20Key%20Terms.docx">Innatism key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Innatism%20-%20Exam%20Practice.docx">Innatism exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Innatism%20-%20Argument%20Reconstruction.docx">Innatism argument reconstruction worksheet (with answer key)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Innatism%2025%20Mark%20Scaffold.docx" download>Innatism 25-mark essay scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Innatism%20-%20Key%20Terms.docx" download>Innatism key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Innatism%20-%20Exam%20Practice.docx" download>Innatism exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Innatism%20-%20Argument%20Reconstruction.docx" download>Innatism argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Innatism%20Model%20Essay.docx">Innatism model essay (25 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Innatism%20Model%20Essay.docx" download>Innatism model essay (25 marks)</a></li>
 </ul>
 
 ## Videos and audio

@@ -1,55 +1,48 @@
 ---
 title: "The Problem of Evil"
+kind: topic
+section: god
+slug: problem-of-evil
 excerpt: "The problem of evil asks whether an all-powerful, all-knowing, all-good God is compatible with, or made unlikely by, the evil in the world."
 permalink: /trial/god/problem-of-evil/
-toc: true
-toc_sticky: true
-toc_label: "On this page"
-sidebar:
-  nav: "trial"
-header:
-  overlay_color: "#1b1f3b"
-  actions:
-    - label: "Open the Revision Lab app"
-      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Problem%20of%20Evil.docx">Problem of Evil (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Problem%20of%20Evil.docx">Problem of Evil (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Problem%20of%20Evil%20-%20Knowledge%20Organiser.pdf">Problem of Evil knowledge organiser</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Problem%20of%20Evil.docx" download>Problem of Evil (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Problem%20of%20Evil.docx" download>Problem of Evil (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Problem%20of%20Evil%20-%20Knowledge%20Organiser.pdf" download>Problem of Evil knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Problem%20of%20Evil.pptx">Problem of Evil lesson deck</a></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Problem%20of%20Evil.pptx" download>Problem of Evil lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Problem%20of%20Evil%20-%20Scaffold%20%28Advanced%29.docx">Problem of Evil essay scaffold (advanced)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Problem%20of%20Evil%20-%20Scaffold%20%28Basic%29.docx">Problem of Evil essay scaffold (basic)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Problem%20of%20Evil%20-%20Key%20Terms.docx">Problem of Evil key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Problem%20of%20Evil%20-%20Exam%20Practice.docx">Problem of Evil exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Problem%20of%20Evil%20-%20Argument%20Reconstruction.docx">Problem of Evil argument reconstruction worksheet (with answer key)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Problem%20of%20Evil%20-%20Scaffold%20%28Advanced%29.docx" download>Problem of Evil essay scaffold (advanced)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Problem%20of%20Evil%20-%20Scaffold%20%28Basic%29.docx" download>Problem of Evil essay scaffold (basic)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Problem%20of%20Evil%20-%20Key%20Terms.docx" download>Problem of Evil key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Problem%20of%20Evil%20-%20Exam%20Practice.docx" download>Problem of Evil exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Problem%20of%20Evil%20-%20Argument%20Reconstruction.docx" download>Problem of Evil argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Problem%20of%20Evil%20-%20Model%20Essay%20Plan.docx">Problem of Evil model essay plan (25 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Problem%20of%20Evil%20-%20Model%20Essay%20Plan.docx" download>Problem of Evil model essay plan (25 marks)</a></li>
 </ul>
 
 ## Handouts
 
 <ul class="rl-list">
-<li><span class="rl-badge">HTML</span><a href="../../../god/Problem%20of%20Evil%20-%20Flashcards.html">Problem of Evil flashcards (opens in a browser)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Problem%20of%20Evil%20-%20Mind%20Map.pdf">Problem of Evil mind map</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../god/Problem%20of%20Evil%20-%20Set%20Texts.docx">Problem of Evil set texts (citations)</a></li>
+<li><span class="rl-badge">HTML</span><a href="../../../god/Problem%20of%20Evil%20-%20Flashcards.html" download>Problem of Evil flashcards (opens in a browser)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Problem%20of%20Evil%20-%20Mind%20Map.pdf" download>Problem of Evil mind map</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../god/Problem%20of%20Evil%20-%20Set%20Texts.docx" download>Problem of Evil set texts (citations)</a></li>
 </ul>
 
 ## Videos and audio

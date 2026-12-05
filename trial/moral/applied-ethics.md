@@ -1,59 +1,52 @@
 ---
 title: "Applied Ethics"
+kind: topic
+section: moral
+slug: applied-ethics
 excerpt: "Applied ethics tests the normative theories on lying, stealing, eating animals and simulated killing."
 permalink: /trial/moral/applied-ethics/
-toc: true
-toc_sticky: true
-toc_label: "On this page"
-sidebar:
-  nav: "trial"
-header:
-  overlay_color: "#1b1f3b"
-  actions:
-    - label: "Open the Revision Lab app"
-      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Applied%20Ethics.docx">Applied Ethics (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Applied%20Ethics.docx">Applied Ethics (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../moral/Applied%20Ethics%20-%20Knowledge%20Organiser.pdf">Applied Ethics knowledge organiser</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Applied%20Ethics.docx" download>Applied Ethics (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Applied%20Ethics.docx" download>Applied Ethics (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../moral/Applied%20Ethics%20-%20Knowledge%20Organiser.pdf" download>Applied Ethics knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Applied%20Ethics.pptx">Applied Ethics lesson deck</a></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Applied%20Ethics.pptx" download>Applied Ethics lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%2012%20Mark%20Explanatory%20Scaffold.docx">Applied ethics 12-mark scaffold (general)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20Utilitarianism%2012%20Mark%20Scaffold.docx">Applied ethics: utilitarianism 12-mark scaffold</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20Deontology%2012%20Mark%20Scaffold.docx">Applied ethics: Kantian deontology 12-mark scaffold</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20Virtue%20Ethics%2012%20Mark%20Scaffold.docx">Applied ethics: virtue ethics 12-mark scaffold</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20Meta%20Ethics%2012%20Mark%20Scaffold.docx">Applied ethics: meta-ethics 12-mark scaffold</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20-%20Key%20Terms.docx">Applied Ethics key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20-%20Exam%20Practice.docx">Applied Ethics exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20-%20Argument%20Reconstruction.docx">Applied Ethics argument reconstruction worksheet (with answer key)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%2012%20Mark%20Explanatory%20Scaffold.docx" download>Applied ethics 12-mark scaffold (general)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20Utilitarianism%2012%20Mark%20Scaffold.docx" download>Applied ethics: utilitarianism 12-mark scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20Deontology%2012%20Mark%20Scaffold.docx" download>Applied ethics: Kantian deontology 12-mark scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20Virtue%20Ethics%2012%20Mark%20Scaffold.docx" download>Applied ethics: virtue ethics 12-mark scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20Meta%20Ethics%2012%20Mark%20Scaffold.docx" download>Applied ethics: meta-ethics 12-mark scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20-%20Key%20Terms.docx" download>Applied Ethics key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20-%20Exam%20Practice.docx" download>Applied Ethics exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20-%20Argument%20Reconstruction.docx" download>Applied Ethics argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20Utilitarianism%20Model%20Essay.docx">Applied ethics: utilitarianism model answer (euthanasia, 12 marks)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20Deontology%20Model%20Essay.docx">Applied ethics: Kantian deontology model answer (lying, 12 marks)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20Virtue%20Ethics%20Model%20Essay.docx">Applied ethics: virtue ethics model answer (eating animals, 12 marks)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20Meta%20Ethics%20Model%20Essay.docx">Applied ethics: meta-ethics model answer (euthanasia, 12 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20Utilitarianism%20Model%20Essay.docx" download>Applied ethics: utilitarianism model answer (euthanasia, 12 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20Deontology%20Model%20Essay.docx" download>Applied ethics: Kantian deontology model answer (lying, 12 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20Virtue%20Ethics%20Model%20Essay.docx" download>Applied ethics: virtue ethics model answer (eating animals, 12 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20Meta%20Ethics%20Model%20Essay.docx" download>Applied ethics: meta-ethics model answer (euthanasia, 12 marks)</a></li>
 </ul>
 
 ## Handouts
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20Advice.docx">Advice on applied ethics questions</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20Advice.docx" download>Advice on applied ethics questions</a></li>
 </ul>
 
 ## Videos and audio

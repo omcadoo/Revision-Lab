@@ -1,46 +1,39 @@
 ---
 title: "Indirect Realism"
+kind: topic
+section: epistemology
+slug: indirect-realism
 excerpt: "Indirect realism holds that we perceive mind-independent objects via mind-dependent sense-data that they cause."
 permalink: /trial/epistemology/indirect-realism/
-toc: true
-toc_sticky: true
-toc_label: "On this page"
-sidebar:
-  nav: "trial"
-header:
-  overlay_color: "#1b1f3b"
-  actions:
-    - label: "Open the Revision Lab app"
-      url: "/"
 ---
 
 ## Booklets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Indirect%20Realism.docx">Indirect Realism (annotated)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Indirect%20Realism.docx">Indirect Realism (blank)</a></li>
-<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Indirect%20Realism%20-%20Knowledge%20Organiser.pdf">Indirect Realism knowledge organiser</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Indirect%20Realism.docx" download>Indirect Realism (annotated)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Indirect%20Realism.docx" download>Indirect Realism (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Indirect%20Realism%20-%20Knowledge%20Organiser.pdf" download>Indirect Realism knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
 
 <ul class="rl-list">
-<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Indirect%20Realism.pptx">Indirect Realism lesson deck</a></li>
+<li><span class="rl-badge rl-badge--pptx">PPTX</span><a href="../../../decks/Philosophy%20Deck%20-%20Indirect%20Realism.pptx" download>Indirect Realism lesson deck</a></li>
 </ul>
 
 ## Worksheets
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Indirect%20Realism%2025%20Mark%20Scaffold.docx">Indirect realism 25-mark essay scaffold</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Indirect%20Realism%20-%20Key%20Terms.docx">Indirect Realism key terms worksheet (with answer sheet)</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Indirect%20Realism%20-%20Exam%20Practice.docx">Indirect Realism exam practice worksheet</a></li>
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Indirect%20Realism%20-%20Argument%20Reconstruction.docx">Indirect Realism argument reconstruction worksheet (with answer key)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Indirect%20Realism%2025%20Mark%20Scaffold.docx" download>Indirect realism 25-mark essay scaffold</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Indirect%20Realism%20-%20Key%20Terms.docx" download>Indirect Realism key terms worksheet (with answer sheet)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Indirect%20Realism%20-%20Exam%20Practice.docx" download>Indirect Realism exam practice worksheet</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Indirect%20Realism%20-%20Argument%20Reconstruction.docx" download>Indirect Realism argument reconstruction worksheet (with answer key)</a></li>
 </ul>
 
 ## Model answers and plans
 
 <ul class="rl-list">
-<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Indirect%20Realism%20Model%20Essay.docx">Indirect realism model essay (25 marks)</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Indirect%20Realism%20Model%20Essay.docx" download>Indirect realism model essay (25 marks)</a></li>
 </ul>
 
 ## Videos and audio
