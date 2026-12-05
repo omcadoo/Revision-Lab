@@ -19,6 +19,7 @@ header:
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Applied%20Ethics.docx">Applied Ethics (annotated)</a></li>
 <li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Applied%20Ethics.docx">Applied Ethics (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../moral/Applied%20Ethics%20-%20Knowledge%20Organiser.pdf">Applied Ethics knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck

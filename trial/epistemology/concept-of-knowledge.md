@@ -19,6 +19,7 @@ header:
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Concept%20of%20Knowledge.docx">Concept of Knowledge (annotated)</a></li>
 <li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Concept%20of%20Knowledge.docx">Concept of Knowledge (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Knowledge%20Organiser.pdf">Concept of Knowledge knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck

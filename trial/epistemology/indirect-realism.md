@@ -19,6 +19,7 @@ header:
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Indirect%20Realism.docx">Indirect Realism (annotated)</a></li>
 <li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Indirect%20Realism.docx">Indirect Realism (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Indirect%20Realism%20-%20Knowledge%20Organiser.pdf">Indirect Realism knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck

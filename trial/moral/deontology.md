@@ -19,6 +19,7 @@ header:
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Deontology.docx">Deontology (annotated)</a></li>
 <li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Deontology.docx">Deontology (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../moral/Deontology%20-%20Knowledge%20Organiser.pdf">Deontology knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck

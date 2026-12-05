@@ -19,6 +19,7 @@ header:
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Moral%20Anti-realism.docx">Moral Anti-realism (annotated)</a></li>
 <li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Moral%20Anti-realism.docx">Moral Anti-realism (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../moral/Moral%20Anti-realism%20-%20Knowledge%20Organiser.pdf">Moral Anti-realism knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck

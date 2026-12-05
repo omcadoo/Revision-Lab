@@ -19,6 +19,7 @@ header:
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Intuition%20and%20Deduction.docx">Intuition and Deduction (annotated)</a></li>
 <li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Intuition%20and%20Deduction.docx">Intuition and Deduction (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Knowledge%20Organiser.pdf">Intuition and Deduction knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck

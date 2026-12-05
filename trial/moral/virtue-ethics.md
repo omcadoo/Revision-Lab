@@ -19,6 +19,7 @@ header:
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Virtue%20Ethics.docx">Virtue Ethics (annotated)</a></li>
 <li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Virtue%20Ethics.docx">Virtue Ethics (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../moral/Virtue%20Ethics%20-%20Knowledge%20Organiser.pdf">Virtue Ethics knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck

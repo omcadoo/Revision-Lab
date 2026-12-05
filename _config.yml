@@ -15,7 +15,7 @@ plugins:
 
 search: true
 search_full_content: true
-breadcrumbs: true
+breadcrumbs: false
 atom_feed:
   hide: true
 footer:

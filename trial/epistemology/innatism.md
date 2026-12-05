@@ -19,6 +19,7 @@ header:
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../booklets/Annotated%20Booklet%20-%20Innatism.docx">Innatism (annotated)</a></li>
 <li><span class="rl-badge">DOCX</span><a href="../../../booklets/Booklet%20-%20Innatism.docx">Innatism (blank)</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Innatism%20-%20Knowledge%20Organiser.pdf">Innatism knowledge organiser</a></li>
 </ul>
 
 ## Lesson deck
