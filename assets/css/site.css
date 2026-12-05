@@ -10,6 +10,13 @@ body { margin: 0; font: 17px/1.65 var(--sans); color: var(--ink); background: #f
 a { color: inherit; }
 .im { background: var(--navy) center / cover no-repeat; }
 
+/* app strip */
+.appbar { background: #00172f; border-bottom: 1px solid rgba(201,162,39,.5); display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 2px 20px; padding: 7px 40px; font-size: 13px; }
+.appbar a { color: #dfe4ee; text-decoration: none; }
+.appbar a:hover { color: var(--gold); }
+.appbar-l { margin-right: auto; color: var(--gold); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; }
+@media (max-width: 680px) { .appbar { justify-content: flex-start; padding: 8px 20px; gap: 2px 14px; } .appbar-l { width: 100%; } }
+
 /* hero */
 .hero { position: relative; display: flex; flex-direction: column; color: #fff; background: var(--navy) center 25% / cover no-repeat; padding: 22px 40px 64px; min-height: 520px; }
 .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,33,71,.94) 0%, rgba(0,33,71,.72) 48%, rgba(0,33,71,.15) 100%); }

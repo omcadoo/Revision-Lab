@@ -24,6 +24,11 @@
 </head>
 <body class="k-{{ page.kind }}">
 
+<nav class="appbar" aria-label="Revision Lab app">
+  <span class="appbar-l">Revision Lab app</span>
+  {%- assign appv = 'home:Lab bench,setup:Set up,diagnose:Diagnose,timetable:Timetable,make:Make,library:Library,study:Study,track:Track' | split: ',' -%}
+  {%- for v in appv %}{% assign p = v | split: ':' %}<a href="{{ '/' | relative_url }}#{{ p[0] }}">{{ p[1] }}</a>{% endfor %}
+</nav>
 <header class="hero hero--{{ page.kind }}" style="background-image:url('{{ commons }}{{ img }}?width=1800')">
   <div class="bar">
     <a class="crest" href="{{ '/trial/' | relative_url }}">REVISION<br>LAB</a>
