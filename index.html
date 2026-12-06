@@ -947,7 +947,7 @@ async function studyGaps(){const w=ui.study.gaps;const t=topicById(w.topic);if(!
  if(w.key)delete ui.gap[w.key];w.key='st-gap-'+rid();w.items=items;w.tid=t.id;render()}
 
 function header(){
- const n=state.student.name;$('#who').textContent=n?n+'’s lab · learn · retrieve · log':'Learn · retrieve · log';
+ const n=state.student.name;$('#who').textContent='Learn · retrieve · log';
  const due=priority().filter(p=>isDue(p.x)).length;const c=[];
  if(state.dates.bm7)c.push('<div class="chip"><b>'+Math.max(0,daysTo(state.dates.bm7))+'</b><span>days to BM 7</span></div>');
  if(state.dates.finals)c.push('<div class="chip"><b>'+Math.max(0,daysTo(state.dates.finals))+'</b><span>days to finals</span></div>');
