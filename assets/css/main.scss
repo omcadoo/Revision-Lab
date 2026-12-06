@@ -42,9 +42,9 @@ a:hover { text-decoration-color: $forest; }
 .site-title { font: 800 16px $serif; letter-spacing: -.04em; color: $ink; display: flex; align-items: center; gap: 11px; }
 .site-title::before { content: "RL"; display: inline-grid; place-items: center; width: 35px; height: 35px; border-radius: 11px; background: $forest; color: $acid; font: 500 12px/1 $monospace; letter-spacing: -.04em; box-shadow: inset 0 0 0 1px rgba(255,255,255,.13); }
 .site-subtitle { display: none; }
-.site-title { display: inline-grid; grid-template-columns: 35px auto; column-gap: 11px; align-items: center; line-height: 1.1; }
+.greedy-nav .site-title { display: inline-grid !important; grid-template-columns: 35px auto; column-gap: 11px; align-items: center; line-height: 1.15; font-weight: 800 !important; padding-right: 1.5em; }
 .site-title::before { grid-row: 1 / 3; }
-.site-title::after { content: "Learn \00B7 retrieve \00B7 log"; grid-column: 2; margin-top: 2px; font: 500 7.5px $monospace; letter-spacing: .22em; text-transform: uppercase; color: #829087; }
+.site-title::after { content: "Learn \00B7  retrieve \00B7  log"; font-weight: 500; grid-column: 2; margin-top: 2px; font: 500 7.5px $monospace; letter-spacing: .22em; text-transform: uppercase; color: #829087; }
 .greedy-nav a { font: 400 13px $sans-serif; color: #68766d; }
 .greedy-nav a:hover { color: $ink; }
 .greedy-nav .visible-links a::before { background: $forest; height: 2px; }
