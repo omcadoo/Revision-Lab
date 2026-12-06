@@ -751,6 +751,49 @@ html[data-theme] button.sx.mine:hover{background:#1d4a3c}
 .fold>.foldin{padding:0 18px 18px}
 .fold .lt-map{padding-top:0;margin-top:0}
 .fold .lt-map .section-top{display:block;text-align:left;margin-bottom:14px}.fold .lt-map .section-top p{max-width:none;margin:0;text-align:left}
+
+/* ---- student library ---- */
+.lb-tabs{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:10px;background:var(--panelc,#fffefa);margin:4px 0 18px}
+html[data-theme] .lb-tabs button{border:0;background:none;border-radius:7px;padding:8px 14px;font:600 13px var(--sans);color:var(--mute);cursor:pointer}
+html[data-theme] .lb-tabs button span{font:500 11px var(--monof);margin-left:4px;opacity:.7}
+html[data-theme] .lb-tabs button[aria-selected=true]{background:#163c31;color:#fff}
+.lb-bar{display:flex;flex-direction:column;gap:12px;margin-bottom:8px}
+.lb-bar input[type=search]{width:100%;max-width:520px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--panelc,#fffefa);font:400 15px var(--sans)}
+.lb-chips{display:flex;flex-wrap:wrap;gap:8px}
+.lb-sec{margin-top:26px}
+.lb-sec h3{display:flex;align-items:baseline;gap:10px;font:700 17px var(--sans);letter-spacing:-.02em;color:var(--ink);margin:0 0 12px;text-transform:none}
+.lb-sec h3 .mono{font:500 10px var(--monof);letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.lb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+a.lb-card{display:grid;grid-template-columns:44px 1fr;grid-template-rows:auto auto;column-gap:12px;row-gap:8px;align-items:center;padding:14px;border:1px solid rgba(43,67,52,.13);border-radius:12px;background:var(--panelc,#fffefa);color:var(--ink);text-decoration:none;box-shadow:0 4px 14px rgba(28,50,39,.035);transition:transform .15s,box-shadow .15s,border-color .15s}
+a.lb-card:hover,a.lb-card:focus-visible{transform:translateY(-2px);box-shadow:0 12px 24px rgba(28,50,39,.09);border-color:var(--fam)}
+.lb-sym{grid-row:1/3;display:grid;place-items:center;width:44px;height:44px;border-radius:10px;background:var(--fam);color:#fff;font:600 17px var(--sans);letter-spacing:-.03em}
+.lb-sym.big{width:64px;height:64px;font-size:26px;border-radius:14px}
+.lb-name{font:600 14.5px/1.3 var(--sans);letter-spacing:-.01em}
+.lb-meta{display:flex;flex-wrap:wrap;gap:4px 14px;font:500 11px var(--monof);color:var(--mute);margin:0}
+.lb-course{margin-top:34px;padding-top:18px;border-top:1px solid var(--line)}
+.lb-course h3{font:500 10.5px var(--monof);letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:0 0 10px}
+.lb-course>div{display:flex;flex-wrap:wrap;gap:6px 26px}
+.lb-back{display:inline-block;margin:0 0 14px;font:500 13px var(--sans);color:var(--mute);text-decoration:none}
+.lb-back:hover{color:var(--ink)}
+.lb-head{display:grid;grid-template-columns:64px 1fr auto;gap:18px;align-items:center;padding:20px;border:1px solid rgba(43,67,52,.13);border-radius:14px;background:var(--panelc,#fffefa);margin-bottom:18px}
+.lb-head h2{margin:2px 0 6px;font-size:clamp(22px,3vw,30px);line-height:1.1}
+.lb-kick{margin:0;font:500 10.5px var(--monof);letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+.lb-acts{display:flex;gap:8px;flex-wrap:wrap}
+.lb-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+.lb-blk{padding:18px;border:1px solid rgba(43,67,52,.13);border-radius:14px;background:var(--panelc,#fffefa)}
+.lb-blk h3{margin:0;font:700 18px var(--sans);letter-spacing:-.02em;color:var(--ink);text-transform:none}
+.lb-blk>.note{margin:4px 0 10px}
+.lb-n{margin:0 0 4px;font:500 10.5px var(--monof);letter-spacing:.14em;color:#8da26e}
+.lb-sub{margin:16px 0 2px;font:500 10px var(--monof);letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+html[data-theme][data-skin=lab] .lb-blk .lki{display:flex;padding:9px 0;border-top:1px solid var(--line)}
+html[data-theme][data-skin=lab] .lb-blk .lk{display:flex;gap:10px;align-items:baseline;width:100%}
+html[data-theme][data-skin=lab] .lb-blk .lk>b{width:38px;flex:0 0 38px;font:500 9.5px var(--monof);letter-spacing:.06em!important;color:#8da26e}
+html[data-theme][data-skin=lab] .lb-blk .lk:hover .lkt{color:#163c31;text-decoration:underline}
+.lb-rev{display:flex;flex-wrap:wrap;gap:6px;padding:4px 0 12px}
+.lb-rev>span{width:100%;font:500 10px var(--monof);letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.lb-rev .revl{border-radius:999px;padding:5px 11px;font-size:12.5px;border-color:var(--line);background:#f4f3ec}
+.lb-rev .revl:hover{border-color:#163c31;text-decoration:none}
+@media (max-width:900px){.lb-cols{grid-template-columns:1fr}.lb-head{grid-template-columns:52px 1fr}.lb-head .lb-sym.big{width:52px;height:52px;font-size:21px}.lb-acts{grid-column:1/3}}
 </style>
 </head>
 <body>
@@ -1262,7 +1305,7 @@ function tlLink(it){const u=tlSafe(it.url);const f=tlFmt(it).toUpperCase();const
 function tlCell(scope,type,variant){const its=tlItems(scope,type,variant==null?null:variant);const add=ui.lib.edit?'<button class="la" data-act="libAdd" data-id="'+esc(scope+'|'+type+'|'+(variant||''))+'" aria-label="Add '+esc(LT[type].l)+'">+</button>':'';return its.length||ui.lib.edit?its.map(tlLink).join('')+add:'<span class="le">—</span>'}
 function tlFilterOk(type){return !ui.lib.type||ui.lib.type===type}
 function tlChips(id){const its=TLIB.items.filter(it=>it.scope===id);if(!its.length)return '';return '<div class="tlchips"><span>Materials</span>'+its.map(tlLink).join('')+'</div>'}
-function vLibrary(){
+function vLibGrid(){
  const L=ui.lib;const all=allTopics();const on=Object.keys(SPEC).filter(k=>isOn(k));
  if(!on.length)return '<div class="panel"><h2>Library</h2><p>Choose a subject in <a href="#setup">Set up</a> first.</p></div>';
  const q=(L.q||'').toLowerCase();const match=t=>!q||t.name.toLowerCase().includes(q)||TLIB.items.some(it=>it.scope===t.id&&String(it.title||'').toLowerCase().includes(q));
@@ -1455,10 +1498,58 @@ document.addEventListener('toggle',e=>{const d=e.target;if(d&&d.dataset&&d.datas
 const anyOn=()=>Object.keys(SPEC).some(k=>isOn(k));
 function vToday(){const m=vTable();const hero=m.slice(0,m.indexOf('<section class="lt-map"'));if(!anyOn())return hero;return (state.introSeen?'':hero)+vHome()+fold('study','Other ways to study',vStudy())}
 function vProgress(){if(!anyOn())return vTimetable();if(ui.quick)ui.fold.rate=true;const tt=vTimetable(),i=tt.indexOf('</p>')+4;return tt.slice(0,i)+fold('rate','Rate your topics and take a quick check',vDiagnose())+fold('week','Weekly plan, check-in and tutor share',vTrack())+tt.slice(i)}
-function vLibAll(){const L=vLibrary();if(!anyOn())return L;return L+fold('make','Make my own resources',vMake())+(S?fold('check','Fact-check a resource',vCheck()):'')}
-function vSetupAll(){if(!anyOn()&&ui.fold.map==null)ui.fold.map=true;const m=vTable();const map=m.slice(m.indexOf('<section class="lt-map"'));const s=vSetup();const i=s.indexOf('</p>')+4;return s.slice(0,i)+fold('map','Add a subject from the map',map)+s.slice(i)}
+function vLibAll(){return ui.lib.edit?vLibGrid():vLibrary()}
+function vSetupAll(){if(!anyOn()&&ui.fold.map==null)ui.fold.map=true;const m=vTable();const map=m.slice(m.indexOf('<section class="lt-map"'));const s=vSetup();const i=s.indexOf('</p>')+4;return s.slice(0,i)+fold('map','Add a subject from the map',map)+s.slice(i)+fold('teach','Teacher tools','<p>Edit the course library: add or change links to files, see coverage, and export library.json to publish.</p><button data-act="libTeach">Edit the course library</button>')}
 A.introDone=()=>{state.introSeen=true;save();render()};
-function route(){const h=decodeURIComponent(location.hash.slice(1));if(h.startsWith('r/')){const p=h.slice(2).split('/');ui.view='res';ui.rr={tid:p[0],type:p[1]||''};render();window.scrollTo({top:0});return}const al=ALIAS[h];if(al){if(FOLD[h])ui.fold[FOLD[h]]=true;history.replaceState(null,'','#'+al)}const v=al||h;ui.view=VIEWS.some(x=>x[0]===v)?v:'today';render();const fd=al&&FOLD[h]&&document.querySelector('[data-fold="'+FOLD[h]+'"]');if(fd)fd.scrollIntoView({block:'start'});else window.scrollTo({top:0})}
+/* ---- Student library: topics first, one page per topic ---- */
+const LB_BLK=[['learn','Learn it','Read, watch and get the big picture'],['practise','Practise it','Test yourself and check against the mark scheme'],['essay','Nail the essay','Scaffolds, plans and model essays']];
+const reEsc=s=>String(s).replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+function lbStem(tid){const d=tlItems(tid,'deck')[0];if(!d)return '';const m=decodeURIComponent(String(d.url||'')).match(/Philosophy Deck - (.*)\.pptx$/i);return m?m[1]:''}
+function lbSecStem(it){const u=decodeURIComponent(String(it.url||'')).split('/').pop();const m=u.match(/^(?:Annotated )?Booklet - (.*)\.\w+$/i)||u.match(/^(.*) - Knowledge Organiser\.\w+$/i);return m?m[1]:''}
+function lbItems(t){const stem=lbStem(t.id);const sec=t.id.split('.').slice(0,2).join('.');const own=tlItems(t.id);
+ const fromSec=stem?tlItems(sec).filter(it=>{const s=lbSecStem(it);return s&&(stem===s||stem.endsWith(' '+s))}):[];return {stem,items:fromSec.concat(own)}}
+function lbCat(it){const ti=String(it.title||'');if(it.type==='model'||(it.type==='worksheet'&&/scaffold/i.test(ti)))return 'essay';if(it.type==='examq'||it.type==='worksheet'||it.type==='test'||(it.type==='handout'&&/flashcard/i.test(ti)))return 'practise';return 'learn'}
+const LB_ORD={booklet:0,deck:2,organiser:3,handout:4,more:6,video:7,examq:0,worksheet:2,test:3,model:5};
+function lbClean(it,stem){let ti=String(it.title||'');
+ if(it.type==='booklet')return it.variant==='annotated'?'Annotated booklet':'Blank booklet (fill it in as you go)';
+ if(it.type==='organiser')return 'Knowledge organiser';if(it.type==='deck')return 'Lesson slides';if(it.type==='examq')return 'Exam questions and mark scheme';
+ if(it.type==='video'||it.type==='more')return ti;
+ const bases=[stem].concat(stem?[stem.replace(/^(Kantian|Aristotelian)\s+/,'')]:[]).filter(Boolean);
+ bases.forEach(b=>{ti=ti.replace(new RegExp('^'+reEsc(b)+'\\s*(-\\s*)?','i'),'')});
+ ti=ti.replace(/^Arguments\s+/,'').replace(/\s*\(opens in a browser\)/i,'').replace(/^.*?\?\s+(?=\S)/,'').trim();return ti?ti[0].toUpperCase()+ti.slice(1):LT[it.type].l}
+function lbSym(t){const a=TART[t.id];if(a)return a[1];const w=t.name.replace(/^.*?:\s*/,'').split(/\s+/).filter(x=>x&&!/^(and|of|the|a)$/i.test(x));return (w[0]?w[0][0].toUpperCase():'')+(w[1]?w[1][0].toLowerCase():(w[0]||'x')[1]||'')}
+const LB_ST={r:'Weak',a:'Getting there',g:'Secure',none:'Not rated'};
+function vLibrary(){
+ const L=ui.lib;const on=Object.keys(SPEC).filter(k=>isOn(k));
+ if(!on.length)return '<h2>Library</h2><div class="panel"><p>Choose a subject in <a href="#setup">Set up</a> first.</p></div>';
+ const tab=L.tab||'course';const mine=state.library.length;
+ const tabs='<div class="lb-tabs" role="tablist"><button role="tab" data-act="lbTab" data-id="course" aria-selected="'+(tab==='course')+'">Course resources</button><button role="tab" data-act="lbTab" data-id="mine" aria-selected="'+(tab==='mine')+'">My resources'+(mine?' <span>'+mine+'</span>':'')+'</button></div>';
+ if(tab==='mine')return '<h2>Library</h2>'+tabs+'<div class="lb-mine">'+String(vMake()).replace(/^<h2>[\s\S]*?<\/h2>(<p class="note">[\s\S]*?<\/p>)?/,'')+'</div>'+(S?fold('check','Fact-check a resource',vCheck()):'');
+ const t=L.topic&&topicById(L.topic);if(t)return lbTopic(t);
+ const all=allTopics().filter(x=>!x.id.includes('.o'));const q=(L.q||'').toLowerCase().trim();
+ const groups=[];on.forEach(k=>SPEC[k].sections.forEach((s,si)=>groups.push({k,si,id:k+'.'+si,name:s[1],paper:s[0],ts:all.filter(x=>x.subj===k&&x.section===s[1])})));
+ const chips=on.length>1?on.map(k=>[k,SPEC[k].name]):groups.map(g=>[g.id,g.name]);const f=L.f&&chips.some(c=>c[0]===L.f)?L.f:'';
+ let h='<h2>Library</h2>'+tabs+'<div class="lb-bar"><label class="sr" for="lib-q">Search</label><input id="lib-q" type="search" placeholder="Search topics and files" value="'+esc(L.q||'')+'" data-libq="1"><div class="lb-chips">'+[['','All']].concat(chips).map(c=>'<button class="filter-chip'+(c[0]===f?' active':'')+'" data-act="lbFilt" data-id="'+esc(c[0])+'" aria-pressed="'+(c[0]===f)+'">'+esc(c[1])+'</button>').join('')+'</div></div>';
+ let shown=0;
+ groups.forEach(g=>{if(f&&f!==g.k&&f!==g.id)return;const ts=g.ts.filter(x=>!q||x.name.toLowerCase().includes(q)||lbItems(x).items.some(it=>String(it.title||'').toLowerCase().includes(q)));if(!ts.length)return;shown+=ts.length;
+  h+='<section class="lb-sec"><h3><span class="mono">'+esc(g.paper)+'</span>'+esc(on.length>1?SPEC[g.k].name+' · '+g.name:g.name)+'</h3><div class="lb-grid">'+ts.map(x=>{const n=lbItems(x).items.length;const st=rag(tstate(x.id));return '<a class="lb-card" href="#l/'+encodeURIComponent(x.id)+'" style="--fam:'+(TFAM[g.si]||'var(--accent)')+'"><span class="lb-sym">'+esc(lbSym(x))+'</span><span class="lb-name">'+esc(x.name)+'</span><span class="lb-meta"><span><span class="dot '+st+'"></span>'+LB_ST[st]+'</span><span>'+(n?n+' file'+(n>1?'s':''):'Make your own')+'</span></span></a>'}).join('')+'</div></section>'});
+ if(!shown)h+='<p class="note">Nothing matches that search.</p>';
+ const course=tlItems('course');if(course.length&&!q)h+='<section class="lb-course"><h3>Whole course</h3><div>'+course.map(it=>tlLink(Object.assign({},it,{title:it.title||LT[it.type].l}))).join('')+'</div></section>';
+ return h}
+function lbTopic(t){const {stem,items}=lbItems(t);const x=tstate(t.id);const st=rag(x);const si=Number(t.id.split('.')[1]);
+ const by={learn:[],practise:[],essay:[]};items.forEach(it=>by[lbCat(it)].push(it));
+ Object.values(by).forEach(a=>a.sort((p,q)=>(LB_ORD[p.type]??5)-(LB_ORD[q.type]??5)||(p.type==='booklet'?(p.variant==='annotated'?-1:1):0)));
+ const row=it=>tlLink(Object.assign({},it,{title:lbClean(it,stem),variant:''}));
+ const rev=revLinks(t.id,'').replace(/<a [^>]*\/course"[^>]*>[^<]*<\/a>/,'');
+ const blk=([k,ti,sub],i)=>{const its=by[k];const vids=k==='learn'?its.filter(it=>it.type==='video'||it.type==='more'):[];const rest=its.filter(it=>!vids.includes(it));
+  const body=(k==='practise'&&rev?'<div class="lb-rev"><span>Open straight away</span>'+rev+'</div>':'')+rest.map(row).join('')+(vids.length?'<p class="lb-sub">Watch and listen</p>'+vids.map(row).join(''):'');
+  if(!body)return '';return '<section class="lb-blk"><p class="lb-n">0'+(i+1)+'</p><h3>'+ti+'</h3><p class="note">'+sub+'</p>'+body+'</section>'};
+ return '<a class="lb-back" href="#library">&larr; All topics</a><div class="lb-head" style="--fam:'+(TFAM[si]||'var(--accent)')+'"><span class="lb-sym big">'+esc(lbSym(t))+'</span><div><p class="lb-kick">'+esc(SPEC[t.subj].name+' · '+t.section)+'</p><h2>'+esc(t.name)+'</h2><p class="lb-meta"><span><span class="dot '+st+'"></span>'+LB_ST[st]+'</span><span>'+items.length+' file'+(items.length===1?'':'s')+'</span></p></div><div class="lb-acts"><button class="p" data-act="goQuick" data-id="'+esc(t.id)+'">Quick check</button><button data-act="goMake" data-id="'+esc(t.id)+'">Make my own</button></div></div>'+
+  (items.length||rev?'<div class="lb-cols">'+LB_BLK.map(blk).join('')+'</div>':'<div class="panel"><p>No course files for this topic yet. Make your own resources, or add your notes in <a href="#setup">Set up</a>.</p></div>')}
+A.lbTab=(b,id)=>{ui.lib.tab=id;render()};
+A.lbFilt=(b,id)=>{ui.lib.f=id;render()};
+A.libTeach=()=>{ui.lib.edit=true;ui.lib.tab='course';location.hash==='#library'?render():(location.hash='library')};
+function route(){const h=decodeURIComponent(location.hash.slice(1));if(h.startsWith('l/')){ui.view='library';ui.lib.topic=h.slice(2);ui.lib.tab='course';render();window.scrollTo({top:0});return}if(h==='library')ui.lib.topic=null;if(h==='make'||h==='check')ui.lib.tab='mine';if(h.startsWith('r/')){const p=h.slice(2).split('/');ui.view='res';ui.rr={tid:p[0],type:p[1]||''};render();window.scrollTo({top:0});return}const al=ALIAS[h];if(al){if(FOLD[h])ui.fold[FOLD[h]]=true;history.replaceState(null,'','#'+al)}const v=al||h;ui.view=VIEWS.some(x=>x[0]===v)?v:'today';render();const fd=al&&FOLD[h]&&document.querySelector('[data-fold="'+FOLD[h]+'"]');if(fd)fd.scrollIntoView({block:'start'});else window.scrollTo({top:0})}
 window.addEventListener('hashchange',route);
 
 state=load()||demoState();
