@@ -55,10 +55,18 @@ a:hover { text-decoration-color: $ink; }
 .page__content p, .page__content li { font-size: 15px; }
 .page__lead, .archive__item-excerpt { color: $mute; }
 
-.page__hero--overlay { border-bottom: 1px solid $line; }
+.page__hero--overlay { background: transparent !important; border-bottom: 1px solid $line; color: $ink; }
+.page__hero--overlay .wrapper { max-width: 1240px; padding-top: 3em; padding-bottom: 2.5em; }
+.page__hero--overlay .page__title, .page__hero--overlay .page__lead { color: $ink; text-shadow: none; }
+.page__hero--overlay .page__lead { color: $mute; font-size: 18px; max-width: 34em; }
 .page__hero--overlay .page__title { font-family: $serif; }
-.page__hero--overlay .btn--light-outline { border-radius: 999px; border-color: #fff; color: #fff; }
-.page__hero--overlay .btn--light-outline:hover { background: #fff; color: $ink; }
+.page__hero--overlay .btn--light-outline { border-radius: 999px; border: 0; background: $ink; color: #fff; padding: .7em 1.3em; }
+.page__hero--overlay .btn--light-outline:hover { background: #2a2f38; color: #fff; }
+.toc { border: 1px solid $line; border-radius: 14px; overflow: hidden; box-shadow: none; background: #fff; }
+.toc .nav__title { background: #fff; color: $soft; font: 500 11px $monospace; letter-spacing: .1em; text-transform: uppercase; border-bottom: 1px solid $line; }
+.toc__menu a { color: $mute; border-bottom-color: $line; font-size: 13px; }
+.toc__menu a:hover { color: $ink; background: #f4f4f1; }
+.sidebar__right { margin-bottom: 2em; }
 .btn { border-radius: 999px; font-family: $sans-serif; }
 .btn--primary { background: $ink; }
 
@@ -73,7 +81,7 @@ a:hover { text-decoration-color: $ink; }
 .rl-list li { display: block; padding: 3px 0; margin: 0; background: none; border: 0; break-inside: avoid; }
 .rl-list li a { font-weight: 400; color: $ink; text-decoration: none; }
 .rl-list li a:hover { text-decoration: underline; }
-.rl-badge { display: inline; margin-left: 6px; padding: 0; background: none !important; color: $soft !important; font: 500 10px $monospace; letter-spacing: .04em; text-transform: uppercase; }
+.rl-badge { display: inline; margin-right: 8px; vertical-align: 1px; padding: 0; background: none !important; color: $soft !important; font: 500 10px $monospace; letter-spacing: .04em; text-transform: uppercase; }
 .rl-note { display: block; font-size: 12px; color: $soft; }
 
 .exam-list details { border: 0; border-top: 1px dashed $line; border-radius: 0; padding: .6em 0; margin: 0; background: none; }
