@@ -14,6 +14,10 @@ header:
       url: "/"
 ---
 
+## Overview
+
+Applied ethics tests the normative theories on lying, stealing, eating animals and simulated killing.
+
 ## Booklets
 
 <ul class="rl-list">
@@ -50,10 +54,19 @@ header:
 <li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20Meta%20Ethics%20Model%20Essay.docx">Applied ethics: meta-ethics model answer (euthanasia, 12 marks)</a></li>
 </ul>
 
+## Exam questions and mark scheme
+
+<ul class="rl-list">
+<li><span class="rl-badge">HTML</span><a href="../../../moral/Applied%20Ethics%20-%20Mark%20Scheme.html">Applied Ethics exam questions and mark scheme</a></li>
+</ul>
+
 ## Handouts
 
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20Advice.docx">Advice on applied ethics questions</a></li>
+<li><span class="rl-badge">HTML</span><a href="../../../moral/Applied%20Ethics%20-%20Flashcards.html">Applied Ethics flashcards</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../moral/Applied%20Ethics%20-%20Mind%20Map.pdf">Applied Ethics mind map</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Applied%20Ethics%20-%20Set%20Texts.docx">Applied Ethics set texts (citations)</a></li>
 </ul>
 
 ## Videos and audio

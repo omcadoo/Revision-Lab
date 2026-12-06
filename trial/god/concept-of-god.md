@@ -14,6 +14,10 @@ header:
       url: "/"
 ---
 
+## Overview
+
+The God of classical theism is omnipotent, omniscient and omnibenevolent; the question is whether these attributes are coherent.
+
 ## Booklets
 
 <ul class="rl-list">
@@ -44,10 +48,16 @@ header:
 <li><span class="rl-badge">DOCX</span><a href="../../../god/Concept%20of%20God%20-%20Model%20Essay%20Plan.docx">Concept of God model essay plan (25 marks)</a></li>
 </ul>
 
+## Exam questions and mark scheme
+
+<ul class="rl-list">
+<li><span class="rl-badge">HTML</span><a href="../../../god/Concept%20of%20God%20-%20Mark%20Scheme.html">Concept of God exam questions and mark scheme</a></li>
+</ul>
+
 ## Handouts
 
 <ul class="rl-list">
-<li><span class="rl-badge">HTML</span><a href="../../../god/Concept%20of%20God%20-%20Flashcards.html">Concept of God flashcards (opens in a browser)</a></li>
+<li><span class="rl-badge">HTML</span><a href="../../../god/Concept%20of%20God%20-%20Flashcards.html">Concept of God flashcards</a></li>
 <li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Concept%20of%20God%20-%20Mind%20Map.pdf">Concept of God mind map</a></li>
 <li><span class="rl-badge">DOCX</span><a href="../../../god/Concept%20of%20God%20-%20Set%20Texts.docx">Concept of God set texts (citations)</a></li>
 </ul>

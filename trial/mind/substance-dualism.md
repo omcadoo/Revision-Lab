@@ -14,6 +14,10 @@ header:
       url: "/"
 ---
 
+## Overview
+
+Substance dualism holds that the mind is a non-physical substance distinct from, but interacting with, the body.
+
 ## Booklets
 
 <ul class="rl-list">
@@ -44,10 +48,16 @@ header:
 <li><span class="rl-badge">DOCX</span><a href="../../../mind/Substance%20Dualism%20-%20Model%20Essay%20Plan.docx">Substance Dualism model essay plan (25 marks)</a></li>
 </ul>
 
+## Exam questions and mark scheme
+
+<ul class="rl-list">
+<li><span class="rl-badge">HTML</span><a href="../../../mind/Substance%20Dualism%20-%20Mark%20Scheme.html">Substance Dualism exam questions and mark scheme</a></li>
+</ul>
+
 ## Handouts
 
 <ul class="rl-list">
-<li><span class="rl-badge">HTML</span><a href="../../../mind/Substance%20Dualism%20-%20Flashcards.html">Substance Dualism flashcards (opens in a browser)</a></li>
+<li><span class="rl-badge">HTML</span><a href="../../../mind/Substance%20Dualism%20-%20Flashcards.html">Substance Dualism flashcards</a></li>
 <li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Substance%20Dualism%20-%20Mind%20Map.pdf">Substance Dualism mind map</a></li>
 <li><span class="rl-badge">DOCX</span><a href="../../../mind/Substance%20Dualism%20-%20Set%20Texts.docx">Substance Dualism set texts (citations)</a></li>
 </ul>

@@ -14,6 +14,10 @@ header:
       url: "/"
 ---
 
+## Overview
+
+Utilitarianism judges actions solely by whether they maximise happiness (or preference satisfaction) for the greatest number.
+
 ## Booklets
 
 <ul class="rl-list">
@@ -41,6 +45,20 @@ header:
 
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../moral/Utilitarianism%20Model%20Essay.docx">Utilitarianism model essay (25 marks)</a></li>
+</ul>
+
+## Exam questions and mark scheme
+
+<ul class="rl-list">
+<li><span class="rl-badge">HTML</span><a href="../../../moral/Utilitarianism%20-%20Mark%20Scheme.html">Utilitarianism exam questions and mark scheme</a></li>
+</ul>
+
+## Handouts
+
+<ul class="rl-list">
+<li><span class="rl-badge">HTML</span><a href="../../../moral/Utilitarianism%20-%20Flashcards.html">Utilitarianism flashcards</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../moral/Utilitarianism%20-%20Mind%20Map.pdf">Utilitarianism mind map</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Utilitarianism%20-%20Set%20Texts.docx">Utilitarianism set texts (citations)</a></li>
 </ul>
 
 ## Videos and audio

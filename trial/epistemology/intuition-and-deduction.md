@@ -14,6 +14,10 @@ header:
       url: "/"
 ---
 
+## Overview
+
+The intuition and deduction thesis holds that reason can give us substantive knowledge of the world, as Descartes claims; Hume's fork denies it.
+
 ## Booklets
 
 <ul class="rl-list">
@@ -41,6 +45,20 @@ header:
 
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../epistemology/The%20Intuition%20and%20Deduction%20Thesis%20Model%20Essay.docx">Intuition and deduction model essay (25 marks)</a></li>
+</ul>
+
+## Exam questions and mark scheme
+
+<ul class="rl-list">
+<li><span class="rl-badge">HTML</span><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Mark%20Scheme.html">Intuition and Deduction exam questions and mark scheme</a></li>
+</ul>
+
+## Handouts
+
+<ul class="rl-list">
+<li><span class="rl-badge">HTML</span><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Flashcards.html">Intuition and Deduction flashcards</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Mind%20Map.pdf">Intuition and Deduction mind map</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Intuition%20and%20Deduction%20-%20Set%20Texts.docx">Intuition and Deduction set texts (citations)</a></li>
 </ul>
 
 ## Videos and audio

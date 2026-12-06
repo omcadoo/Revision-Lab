@@ -14,6 +14,10 @@ header:
       url: "/"
 ---
 
+## Overview
+
+The problem of evil asks whether an all-powerful, all-knowing, all-good God is compatible with, or made unlikely by, the evil in the world.
+
 ## Booklets
 
 <ul class="rl-list">
@@ -44,10 +48,16 @@ header:
 <li><span class="rl-badge">DOCX</span><a href="../../../god/Problem%20of%20Evil%20-%20Model%20Essay%20Plan.docx">Problem of Evil model essay plan (25 marks)</a></li>
 </ul>
 
+## Exam questions and mark scheme
+
+<ul class="rl-list">
+<li><span class="rl-badge">HTML</span><a href="../../../god/Problem%20of%20Evil%20-%20Mark%20Scheme.html">Problem of Evil exam questions and mark scheme</a></li>
+</ul>
+
 ## Handouts
 
 <ul class="rl-list">
-<li><span class="rl-badge">HTML</span><a href="../../../god/Problem%20of%20Evil%20-%20Flashcards.html">Problem of Evil flashcards (opens in a browser)</a></li>
+<li><span class="rl-badge">HTML</span><a href="../../../god/Problem%20of%20Evil%20-%20Flashcards.html">Problem of Evil flashcards</a></li>
 <li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../god/Problem%20of%20Evil%20-%20Mind%20Map.pdf">Problem of Evil mind map</a></li>
 <li><span class="rl-badge">DOCX</span><a href="../../../god/Problem%20of%20Evil%20-%20Set%20Texts.docx">Problem of Evil set texts (citations)</a></li>
 </ul>

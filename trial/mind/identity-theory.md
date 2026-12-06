@@ -14,6 +14,10 @@ header:
       url: "/"
 ---
 
+## Overview
+
+Type identity theory holds that each kind of mental state is a kind of brain state, an identity discovered by science.
+
 ## Booklets
 
 <ul class="rl-list">
@@ -44,10 +48,16 @@ header:
 <li><span class="rl-badge">DOCX</span><a href="../../../mind/Identity%20Theory%20-%20Model%20Essay%20Plan.docx">Identity Theory model essay plan (25 marks)</a></li>
 </ul>
 
+## Exam questions and mark scheme
+
+<ul class="rl-list">
+<li><span class="rl-badge">HTML</span><a href="../../../mind/Identity%20Theory%20-%20Mark%20Scheme.html">Identity Theory exam questions and mark scheme</a></li>
+</ul>
+
 ## Handouts
 
 <ul class="rl-list">
-<li><span class="rl-badge">HTML</span><a href="../../../mind/Identity%20Theory%20-%20Flashcards.html">Identity Theory flashcards (opens in a browser)</a></li>
+<li><span class="rl-badge">HTML</span><a href="../../../mind/Identity%20Theory%20-%20Flashcards.html">Identity Theory flashcards</a></li>
 <li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../mind/Identity%20Theory%20-%20Mind%20Map.pdf">Identity Theory mind map</a></li>
 <li><span class="rl-badge">DOCX</span><a href="../../../mind/Identity%20Theory%20-%20Set%20Texts.docx">Identity Theory set texts (citations)</a></li>
 </ul>

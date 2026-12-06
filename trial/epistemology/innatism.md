@@ -14,6 +14,10 @@ header:
       url: "/"
 ---
 
+## Overview
+
+Innatism claims some knowledge is present from birth; empiricists reply that the mind is a blank slate filled by experience.
+
 ## Booklets
 
 <ul class="rl-list">
@@ -41,6 +45,20 @@ header:
 
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Innatism%20Model%20Essay.docx">Innatism model essay (25 marks)</a></li>
+</ul>
+
+## Exam questions and mark scheme
+
+<ul class="rl-list">
+<li><span class="rl-badge">HTML</span><a href="../../../epistemology/Innatism%20-%20Mark%20Scheme.html">Innatism exam questions and mark scheme</a></li>
+</ul>
+
+## Handouts
+
+<ul class="rl-list">
+<li><span class="rl-badge">HTML</span><a href="../../../epistemology/Innatism%20-%20Flashcards.html">Innatism flashcards</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Innatism%20-%20Mind%20Map.pdf">Innatism mind map</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Innatism%20-%20Set%20Texts.docx">Innatism set texts (citations)</a></li>
 </ul>
 
 ## Videos and audio

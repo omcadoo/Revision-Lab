@@ -14,6 +14,10 @@ header:
       url: "/"
 ---
 
+## Overview
+
+Aristotle's ethics says we flourish by developing virtues of character, means between extremes, through habit and practical wisdom.
+
 ## Booklets
 
 <ul class="rl-list">
@@ -41,6 +45,20 @@ header:
 
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../moral/Virtue%20Ethics%20Model%20Essay.docx">Virtue ethics model essay (25 marks)</a></li>
+</ul>
+
+## Exam questions and mark scheme
+
+<ul class="rl-list">
+<li><span class="rl-badge">HTML</span><a href="../../../moral/Virtue%20Ethics%20-%20Mark%20Scheme.html">Virtue Ethics exam questions and mark scheme</a></li>
+</ul>
+
+## Handouts
+
+<ul class="rl-list">
+<li><span class="rl-badge">HTML</span><a href="../../../moral/Virtue%20Ethics%20-%20Flashcards.html">Virtue Ethics flashcards</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../moral/Virtue%20Ethics%20-%20Mind%20Map.pdf">Virtue Ethics mind map</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../moral/Virtue%20Ethics%20-%20Set%20Texts.docx">Virtue Ethics set texts (citations)</a></li>
 </ul>
 
 ## Videos and audio
@@ -86,7 +104,7 @@ header:
 <details><summary>Explain Aristotelian virtue ethics and the issue of whether a trait must contribute to Eudaimonia in order to be a virtue</summary><ul><li>Part 1 (5 marks): Explain Aristotelian virtue ethics.</li><li>Part 2 (5 marks): Explain the issue of whether a trait must contribute to Eudaimonia in order to be a virtue.</li><li>Link: one sentence naming the claim or premise of Aristotelian virtue ethics that this targets.</li><li>No evaluation: don&#39;t add responses, counter-arguments or a judgement that the question doesn&#39;t ask for.</li></ul></details>
 <details><summary>Explain Aristotelian virtue ethics and the issue of whether the good for the individual and moral good are the same thing</summary><ul><li>Part 1 (5 marks): Explain Aristotelian virtue ethics.</li><li>Part 2 (5 marks): Explain the issue of whether the good for the individual and moral good are the same thing.</li><li>Link: one sentence naming the claim or premise of Aristotelian virtue ethics that this targets.</li><li>No evaluation: don&#39;t add responses, counter-arguments or a judgement that the question doesn&#39;t ask for.</li></ul></details>
 <details><summary>Explain the differences between Aristotelian virtue ethics and hedonistic utilitarianism</summary><ul><li>Part 1 (5 marks): Explain Aristotelian virtue ethics: eudaimonia, the function argument and the doctrine of the mean.</li><li>Part 2 (5 marks): Explain hedonistic utilitarianism and the differences: character vs actions, and flourishing vs pleasure.</li><li>Link: one sentence stating the central difference: assessing the agent vs assessing the action by its consequences.</li><li>No evaluation: don&#39;t add responses, counter-arguments or a judgement that the question doesn&#39;t ask for.</li></ul></details>
-<details><summary>Explain the differences between Aristotelian virtue ethics and Kantian deontology</summary><ul><li>Part 1 (5 marks): Explain Aristotelian virtue ethics: eudaimonia, the function argument and the doctrine of the mean.</li><li>Part 2 (5 marks): Explain Kantian deontology and the differences: character vs duty, and practical wisdom vs universal rules.</li><li>Link: one sentence stating the central difference: being a virtuous person vs acting from duty.</li><li>No evaluation: don&#39;t add responses, counter-arguments or a judgement that the question doesn&#39;t ask for.</li></ul></details>
+<details><summary>Explain the differences between Aristotelian virtue ethics and Kantian deontology</summary><ul><li>Part 1 (5 marks): Explain Aristotelian virtue ethics: eudaimonia, the function argument and the doctrine of the mean.</li><li>Part 2 (5 marks): Explain Kantian deontology (duty and both formulations of the categorical imperative: universal law; humanity as an end, never merely as a means) and the differences: character vs duty, and practical wisdom vs universal rules.</li><li>Link: one sentence stating the central difference: being a virtuous person vs acting from duty.</li><li>No evaluation: don&#39;t add responses, counter-arguments or a judgement that the question doesn&#39;t ask for.</li></ul></details>
 <details><summary>Explain how Aristotelian virtue ethics could be applied to the issue of stealing</summary><ul><li>Part 1 (5 marks): Explain the key principles of Aristotelian virtue ethics that bear on stealing.</li><li>Part 2 (5 marks): Apply them to stealing: what the theory would say and why, using one consistent example.</li><li>Link: one sentence giving the theory&#39;s verdict on stealing and the principle it rests on.</li><li>No evaluation: don&#39;t add responses, counter-arguments or a judgement that the question doesn&#39;t ask for.</li></ul></details>
 <details><summary>Explain how Aristotelian virtue ethics could be applied to the issue of simulated killing (within computer games, plays, films etc)</summary><ul><li>Part 1 (5 marks): Explain the key principles of Aristotelian virtue ethics that bear on simulated killing (within computer games, plays, films etc).</li><li>Part 2 (5 marks): Apply them to simulated killing (within computer games, plays, films etc): what the theory would say and why, using one consistent example.</li><li>Link: one sentence giving the theory&#39;s verdict on simulated killing (within computer games, plays, films etc) and the principle it rests on.</li><li>No evaluation: don&#39;t add responses, counter-arguments or a judgement that the question doesn&#39;t ask for.</li></ul></details>
 <details><summary>Explain how Aristotelian virtue ethics could be applied to the issue of eating animals</summary><ul><li>Part 1 (5 marks): Explain the key principles of Aristotelian virtue ethics that bear on eating animals.</li><li>Part 2 (5 marks): Apply them to eating animals: what the theory would say and why, using one consistent example.</li><li>Link: one sentence giving the theory&#39;s verdict on eating animals and the principle it rests on.</li><li>No evaluation: don&#39;t add responses, counter-arguments or a judgement that the question doesn&#39;t ask for.</li></ul></details>

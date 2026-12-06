@@ -14,6 +14,10 @@ header:
       url: "/"
 ---
 
+## Overview
+
+Propositional knowledge was traditionally defined as justified true belief, but Gettier cases show this is not sufficient, prompting several revisions.
+
 ## Booklets
 
 <ul class="rl-list">
@@ -41,6 +45,20 @@ header:
 
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../epistemology/What%20is%20Knowledge%20Model%20Essay.docx">What is knowledge? model essay (25 marks)</a></li>
+</ul>
+
+## Exam questions and mark scheme
+
+<ul class="rl-list">
+<li><span class="rl-badge">HTML</span><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Mark%20Scheme.html">Concept of Knowledge exam questions and mark scheme</a></li>
+</ul>
+
+## Handouts
+
+<ul class="rl-list">
+<li><span class="rl-badge">HTML</span><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Flashcards.html">Concept of Knowledge flashcards</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Mind%20Map.pdf">Concept of Knowledge mind map</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Concept%20of%20Knowledge%20-%20Set%20Texts.docx">Concept of Knowledge set texts (citations)</a></li>
 </ul>
 
 ## Videos and audio

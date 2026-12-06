@@ -14,6 +14,10 @@ header:
       url: "/"
 ---
 
+## Overview
+
+Berkeley's idealism holds that physical objects are collections of ideas: to be is to be perceived, with God sustaining them.
+
 ## Booklets
 
 <ul class="rl-list">
@@ -41,6 +45,20 @@ header:
 
 <ul class="rl-list">
 <li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Idealism%20Model%20Essay.docx">Idealism model essay (25 marks)</a></li>
+</ul>
+
+## Exam questions and mark scheme
+
+<ul class="rl-list">
+<li><span class="rl-badge">HTML</span><a href="../../../epistemology/Idealism%20-%20Mark%20Scheme.html">Idealism exam questions and mark scheme</a></li>
+</ul>
+
+## Handouts
+
+<ul class="rl-list">
+<li><span class="rl-badge">HTML</span><a href="../../../epistemology/Idealism%20-%20Flashcards.html">Idealism flashcards</a></li>
+<li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Idealism%20-%20Mind%20Map.pdf">Idealism mind map</a></li>
+<li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Idealism%20-%20Set%20Texts.docx">Idealism set texts (citations)</a></li>
 </ul>
 
 ## Videos and audio

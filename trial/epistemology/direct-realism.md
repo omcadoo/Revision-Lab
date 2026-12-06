@@ -14,6 +14,10 @@ header:
       url: "/"
 ---
 
+## Overview
+
+Direct realism holds that we perceive mind-independent objects directly, but faces arguments from time-lag, illusion, hallucination and perceptual variation.
+
 ## Booklets
 
 <ul class="rl-list">
@@ -46,11 +50,18 @@ header:
 <li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%20Model%20Essay.docx">Direct realism model essay (25 marks)</a></li>
 </ul>
 
+## Exam questions and mark scheme
+
+<ul class="rl-list">
+<li><span class="rl-badge">HTML</span><a href="../../../epistemology/Direct%20Realism%20-%20Mark%20Scheme.html">Direct Realism exam questions and mark scheme</a></li>
+</ul>
+
 ## Handouts
 
 <ul class="rl-list">
 <li><span class="rl-badge rl-badge--pdf">PDF</span><a href="../../../epistemology/Direct%20Realism%20-%20Mind%20Map.pdf">Direct Realism mind map</a></li>
 <li><span class="rl-badge">DOCX</span><a href="../../../epistemology/Direct%20Realism%20-%20Set%20Texts.docx">Direct Realism set texts (citations)</a></li>
+<li><span class="rl-badge">HTML</span><a href="../../../epistemology/Direct%20Realism%20-%20Flashcards.html">Direct Realism flashcards</a></li>
 </ul>
 
 ## Videos and audio
