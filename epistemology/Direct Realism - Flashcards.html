@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Direct Realism — Flashcards</title>
+<style>
+  :root{
+    --navy:#1B1F3B; --navy-deep:#12142C; --gold:#C9A227; --gold-lt:#E8D48A;
+    --wine:#7A2E3B; --teal:#2F6F6B; --forest:#3E6B4F; --charcoal:#2A2A2E;
+    --ivory:#FBF9F4; --paper:#F7F6F1; --line:#E4E1D8; --grey:#6B6B70;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--navy);
+    background-image:
+      radial-gradient(circle at 8% 10%, rgba(201,162,39,0.10), transparent 40%),
+      radial-gradient(circle at 92% 90%, rgba(122,46,59,0.18), transparent 45%);
+    min-height:100vh;
+    font-family: 'Calibri', 'Segoe UI', Arial, sans-serif;
+    color: var(--ivory);
+    display:flex; flex-direction:column; align-items:center;
+    padding: 28px 16px 40px;
+  }
+  .eyebrow{
+    font-size:12px; letter-spacing:3px; text-transform:uppercase;
+    color:var(--gold-lt); font-weight:700; margin-bottom:6px; text-align:center;
+  }
+  h1{
+    font-family: 'Cambria', 'Georgia', serif; font-size:30px; margin:0 0 4px;
+    text-align:center; font-weight:700; color:#FFFFFF;
+  }
+  .subtitle{
+    color:#A9AFCB; font-size:13.5px; text-align:center; margin-bottom:20px; font-style:italic;
+  }
+
+  .filters{
+    display:flex; flex-wrap:wrap; gap:8px; justify-content:center;
+    max-width:760px; margin-bottom:22px;
+  }
+  .chip{
+    border:1px solid rgba(255,255,255,0.18); background:rgba(255,255,255,0.04);
+    color:#D9DCEE; padding:7px 14px; border-radius:999px; font-size:12.5px;
+    cursor:pointer; transition:all .15s ease; font-weight:600;
+    display:flex; align-items:center; gap:6px;
+  }
+  .chip .dot{width:8px;height:8px;border-radius:50%;background:currentColor;}
+  .chip:hover{background:rgba(255,255,255,0.09);}
+  .chip.active{background:var(--gold); color:var(--navy-deep); border-color:var(--gold);}
+
+  .stage{ width:100%; max-width:600px; }
+
+  .progress-row{
+    display:flex; justify-content:space-between; align-items:center;
+    margin-bottom:12px; font-size:12px; color:#A9AFCB; letter-spacing:0.5px;
+  }
+  .progress-track{
+    flex:1; height:4px; background:rgba(255,255,255,0.12); border-radius:2px; margin:0 12px;
+    overflow:hidden;
+  }
+  .progress-fill{ height:100%; background:var(--gold); border-radius:2px; transition:width .25s ease; }
+
+  .card-wrap{ perspective: 1600px; margin-bottom:22px; }
+  .card{
+    position:relative; width:100%; height:340px;
+    transform-style:preserve-3d; transition:transform .55s cubic-bezier(.2,.8,.2,1);
+    cursor:pointer;
+  }
+  .card.flipped{ transform:rotateY(180deg); }
+  .face{
+    position:absolute; inset:0; backface-visibility:hidden;
+    border-radius:14px; padding:34px 30px;
+    display:flex; flex-direction:column;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  }
+  .face-front{
+    background: var(--paper);
+    border:1px solid var(--line);
+  }
+  .face-back{
+    background: var(--navy-deep);
+    transform:rotateY(180deg);
+    border:1px solid rgba(255,255,255,0.08);
+  }
+  .badge-row{ display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:18px;}
+  .topic-tag{
+    font-size:10.5px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase;
+    padding:5px 11px; border-radius:999px; color:#FFFFFF;
+  }
+  .seal{
+    width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+    font-family:'Cambria',serif; font-weight:700; font-size:13px; color:#FFFFFF; opacity:0.85;
+  }
+  .qmark{ font-family:'Cambria',serif; font-size:12px; color:var(--grey); letter-spacing:2px; text-transform:uppercase; margin-bottom:8px;}
+  .amark{ font-family:'Cambria',serif; font-size:12px; color:var(--gold-lt); letter-spacing:2px; text-transform:uppercase; margin-bottom:8px;}
+  .qtext{
+    font-family:'Cambria', Georgia, serif; font-size:22px; line-height:1.35; color:var(--navy);
+    flex:1; display:flex; align-items:center; font-weight:700;
+  }
+  .atext{
+    font-family:'Calibri', sans-serif; font-size:15.5px; line-height:1.5; color:#EDEBFA;
+    flex:1; display:flex; align-items:center;
+  }
+  .hint{
+    text-align:center; font-size:11.5px; color:var(--grey); margin-top:auto; letter-spacing:0.5px;
+  }
+  .hint-back{ text-align:center; font-size:11.5px; color:#8890B5; margin-top:auto; letter-spacing:0.5px; }
+
+  .controls{
+    display:flex; align-items:center; justify-content:center; gap:14px; margin-bottom:10px;
+  }
+  .btn{
+    background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.18);
+    color:#EDEBFA; padding:11px 20px; border-radius:10px; font-size:14px; cursor:pointer;
+    font-family:'Calibri',sans-serif; font-weight:600; transition:background .15s ease;
+    display:flex; align-items:center; gap:8px;
+  }
+  .btn:hover{ background:rgba(255,255,255,0.13); }
+  .btn.primary{ background:var(--gold); color:var(--navy-deep); border-color:var(--gold); }
+  .btn.primary:hover{ background:var(--gold-lt); }
+  .btn:disabled{ opacity:0.35; cursor:not-allowed; }
+  .btn-icon{ width:16px; height:16px; }
+
+  .secondary-row{ display:flex; justify-content:center; gap:10px; margin-top:4px; }
+  .link-btn{
+    background:none; border:none; color:#A9AFCB; font-size:12.5px; cursor:pointer;
+    text-decoration:underline; font-family:'Calibri',sans-serif;
+  }
+  .link-btn:hover{ color:#FFFFFF; }
+
+  footer{ margin-top:26px; font-size:11px; color:#7079A0; text-align:center; }
+
+  @media (max-width:480px){
+    .card{ height:390px; }
+    .qtext{ font-size:19px; }
+    h1{ font-size:24px; }
+  }
+
+  .sr-toggle-row{ display:flex; align-items:center; justify-content:center; gap:10px; margin-bottom:16px; }
+  .sr-toggle{ display:flex; align-items:center; gap:9px; padding:7px 13px; border-radius:20px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.14); cursor:pointer; transition:all .15s ease; }
+  .sr-toggle:hover{ background:rgba(255,255,255,0.1); }
+  .sr-toggle.on{ background:var(--gold); border-color:var(--gold); }
+  .sr-toggle-label{ font-size:12px; font-weight:700; color:#D9DCEE; }
+  .sr-toggle.on .sr-toggle-label{ color:var(--navy-deep); }
+  .sr-switch{ width:30px; height:17px; border-radius:10px; background:rgba(255,255,255,0.2); position:relative; transition:all .15s ease; }
+  .sr-toggle.on .sr-switch{ background:var(--navy-deep); }
+  .sr-knob{ width:13px; height:13px; border-radius:50%; background:#FFFFFF; position:absolute; top:2px; left:2px; transition:all .15s ease; }
+  .sr-toggle.on .sr-knob{ left:15px; }
+  .sr-status{ font-size:11.5px; color:#A9AFCB; letter-spacing:0.3px; }
+
+  .grade-row{ display:none; justify-content:center; gap:12px; margin-bottom:10px; }
+  .grade-row.show{ display:flex; }
+  .grade-btn{
+    padding:11px 22px; border-radius:10px; font-size:13.5px; font-weight:700; cursor:pointer;
+    font-family:'Calibri',sans-serif; border:1px solid transparent; transition:all .15s ease;
+  }
+  .grade-btn.learning{ background:rgba(122,46,59,0.25); color:#F0C6CC; border-color:rgba(122,46,59,0.5); }
+  .grade-btn.learning:hover{ background:rgba(122,46,59,0.4); }
+  .grade-btn.gotit{ background:rgba(47,111,107,0.3); color:#BFE8E2; border-color:rgba(47,111,107,0.55); }
+  .grade-btn.gotit:hover{ background:rgba(47,111,107,0.45); }
+
+  .sr-empty{ text-align:center; padding:50px 20px; color:#D9DCEE; }
+  .sr-empty h3{ font-family:'Cambria',serif; font-size:20px; margin-bottom:8px; color:#FFFFFF; }
+  .sr-empty p{ font-size:13.5px; color:#A9AFCB; line-height:1.5; }
+</style>
+</head>
+<body>
+
+  <div class="eyebrow">AQA A Level Philosophy &middot; Epistemology</div>
+  <h1>Direct Realism — Flashcards</h1>
+  <div class="subtitle">Click or tap a card to flip it. Use the filters to focus on one section.</div>
+
+  <div class="sr-toggle-row" id="srToggleRow">
+    <div class="sr-toggle" id="srToggle">
+      <span class="sr-toggle-label">Spaced Repetition</span>
+      <div class="sr-switch" id="srSwitch"><div class="sr-knob"></div></div>
+    </div>
+    <span class="sr-status" id="srStatus"></span>
+  </div>
+
+  <div class="filters" id="filters"></div>
+
+  <div class="stage">
+    <div class="progress-row">
+      <span id="progressLabel">1 / 42</span>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <span id="topicLabel">All topics</span>
+    </div>
+
+    <div class="card-wrap">
+      <div class="card" id="card">
+        <div class="face face-front">
+          <div class="badge-row">
+            <span class="topic-tag" id="tagFront">Key Terms</span>
+            <div class="seal" id="sealFront">?</div>
+          </div>
+          <div class="qmark">Question</div>
+          <div class="qtext" id="qtext">Loading…</div>
+          <div class="hint">Tap to reveal the answer</div>
+        </div>
+        <div class="face face-back">
+          <div class="badge-row">
+            <span class="topic-tag" id="tagBack">Key Terms</span>
+            <div class="seal" id="sealBack">✓</div>
+          </div>
+          <div class="amark">Answer</div>
+          <div class="atext" id="atext">Loading…</div>
+          <div class="hint-back">Tap to flip back</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls" id="mainControls">
+      <button class="btn" id="prevBtn" aria-label="Previous card">&larr; Prev</button>
+      <button class="btn primary" id="flipBtn">Flip card</button>
+      <button class="btn" id="nextBtn" aria-label="Next card">Next &rarr;</button>
+    </div>
+    <div class="grade-row" id="gradeRow">
+      <button class="grade-btn learning" id="learningBtn">Still Learning</button>
+      <button class="grade-btn gotit" id="gotItBtn">Got It</button>
+    </div>
+    <div class="secondary-row">
+      <button class="link-btn" id="shuffleBtn">Shuffle deck</button>
+      <button class="link-btn" id="resetBtn">Reset order</button>
+    </div>
+  </div>
+
+  <div class="sr-empty" id="srEmpty" style="display:none;">
+    <h3>All caught up</h3>
+    <p>No cards are due for review right now.<br>Come back later, or turn off Spaced Repetition to browse the full deck.</p>
+  </div>
+
+  <footer>Direct Realism &middot; Epistemology &middot; Godalming College</footer>
+
+<script>
+const TOPICS = {
+  terms: { label: "Key Terms", color: "#1B1F3B" },
+  core:  { label: "Core Knowledge", color: "#C9A227" },
+};
+
+const CARDS = [
+  { t:"terms", q:"What is meant by 'Mind-independent'?", a:"Existing whether or not anyone perceives it." },
+  { t:"terms", q:"What is meant by 'Immediate object of perception'?", a:"What we are directly aware of when we perceive." },
+  { t:"terms", q:"What is meant by 'Sense-data'?", a:"Mind-dependent objects of immediate perception that represent the world." },
+  { t:"terms", q:"What is meant by 'Disjunctivism'?", a:"The view that perception and hallucination are different kinds of mental state." },
+  { t:"core", q:"What is direct realism?", a:"The view that the immediate objects of perception are mind-independent objects and their properties." },
+  { t:"core", q:"Give the argument from illusion in three steps.", a:"The stick appears bent; the stick is not bent; so what we immediately perceive is not the stick but something mental." },
+  { t:"core", q:"What is Russell's table example?", a:"The table looks different colours from different angles and in different light, so its colour seems to depend on the perceiver." },
+  { t:"core", q:"What does the argument from perceptual variation conclude?", a:"That the properties we perceive aren't properties of the object itself, so we don't perceive it directly." },
+  { t:"core", q:"What is the argument from hallucination?", a:"A hallucination can be indistinguishable from veridical perception, so in both cases we may be aware of the same mental object." },
+  { t:"core", q:"What is the time-lag argument?", a:"Light from distant objects takes time to reach us, so we perceive them as they were, not as they are now." },
+  { t:"core", q:"How can a direct realist reply to the bent stick?", a:"We see the real, straight stick, which looks bent in water; looking bent doesn't create a separate mental object." },
+  { t:"core", q:"How can perceptual variation be answered?", a:"Colour can be relational, how an object looks under conditions, without being mind-dependent." },
+  { t:"core", q:"What is disjunctivism?", a:"The view that veridical perception and hallucination are different kinds of mental state, even if indistinguishable." },
+  { t:"core", q:"Why does the time-lag argument not defeat direct realism, according to direct realists?", a:"We still perceive the object directly, just as it was in the past." },
+  { t:"core", q:"What is the difference between direct realism and Berkeley’s Idealism?", a:"Direct realism says there is a mind-independent physical world, and we perceive its objects directly. Berkeley's idealism denies there are mind-independent objects at all: physical objects are collections of ideas, and to exist is to be perceived (esse est percipi)." },
+  { t:"core", q:"Explain the distinction between indirect realism and direct realism", a:"Both are forms of realism: there is a mind-independent physical world that we perceive. Direct realism says we perceive this world directly: the immediate objects of perception are mind-independent objects and their properties. Indirect realism says we perceive it indirectly: what we are immediately aware of are mind-dependent sense-data (ideas), which are caused by and represent mind-independent objects. So for indirect realists there is a 'veil of perception' between us and the world." },
+  { t:"core", q:"Explain one way in which a direct realist could respond to the argument from hallucination", a:"The direct realist can use disjunctivism: veridical perception and hallucination are different kinds of mental state, even if they feel the same. In veridical perception we are directly related to the object; in hallucination we are not perceiving at all. So the fact that hallucinations involve no mind-independent object does not show that veridical perception involves a mental object. Alternatively, the optimal-conditions response says hallucinations have physical causes (drugs, lack of sleep) and do not cohere with ordinary experience, so we can dismiss them as false experiences." },
+  { t:"core", q:"Explain one way in which a direct realist could respond to the argument from illusion", a:"The direct realist can say that in an illusion we still perceive the real object directly, but it looks different from how it is: the straw in water looks bent because of the way light is refracted. 'Looking bent' is a relational property of the straight straw, not a separate mental object. So we can distinguish how the object appears from how it is, without a contradiction. Alternatively, under optimal conditions (the straw out of water) we see the object as it really is." },
+  { t:"core", q:"Explain one way in which a direct realist could respond to the argument from perceptual variation", a:"Direct realists can say that properties such as colour and shape-as-seen are relational: a table looks brown in one light and black in another, or a building looks small from afar, because of the object's relation to the perceiver and conditions. We still perceive the real table directly; its appearance varies with circumstances. The issue is that it is unclear which conditions are optimal and which properties are relational, if even size and shape vary." },
+  { t:"core", q:"Explain one way in which a direct realist could respond to the argument from time lag", a:"Direct realists can reply that 'direct' does not mean 'temporally immediate': it means 'without mediation'. Light takes time to reach us, so we see the sun as it was eight minutes ago, but we still see the sun itself, directly, not a mental representation of it. The time-lag is a physical fact about how light travels; it does not show that we perceive a mental object." },
+  { t:"core", q:"Outline the ‘argument from hallucination’ against direct realism", a:"P1: In a hallucination, I seem to perceive an object with certain properties, which is what I am immediately aware of. P2: The object does not exist. C1: So what I am immediately aware of is not a mind-independent object, but something mental (e.g. sense-data). P3: A hallucination can be subjectively indistinguishable from a veridical perception. C2: So in veridical perception too, what I am immediately aware of is something mental. C3: So direct realism is false." },
+  { t:"core", q:"Outline the ‘argument from illusion’ against direct realism", a:"P1: In an illusion, I perceive an object as having a property it does not have, e.g. a straight straw looks bent in water. P2: What I immediately perceive is bent. P3: The straw itself is not bent. C1: So what I immediately perceive is not the straw itself (two things with different properties are different), but something mind-dependent (sense-data). C2: So we do not directly perceive mind-independent objects, and direct realism is false." },
+  { t:"core", q:"Outline the ‘argument from perceptual variation’ against direct realism", a:"P1: The properties an object appears to have vary with the perceiver and conditions, e.g. Russell's table looks different colours from different viewpoints and in different light. P2: The table itself does not change. C1: So the properties we immediately perceive (the varying colours) are not properties of the table. C2: So what we immediately perceive is not the mind-independent object but something mind-dependent, and direct realism is false." },
+  { t:"core", q:"Outline the ‘time lag argument’ against direct realism", a:"P1: Light takes time to travel from objects to our eyes. P2: In that time the object may have changed or ceased to exist; e.g. we see the sun as it was eight minutes ago, and distant stars as they were thousands of years ago. C1: So what we immediately perceive is not the object as it is now. C2: So we do not perceive mind-independent objects directly, and direct realism is false." },
+];
+
+let order = CARDS.map((_, i) => i);
+let current = 0;
+let activeTopic = "all";
+let flipped = false;
+
+// --- Storage wrapper: window.storage only exists inside Claude's interface.
+// Falls back to localStorage when opened as a standalone file. ---
+const DECK_ID = "direct_realism";
+const AppStorage = {
+  async set(key, value) {
+    if (window.storage && typeof window.storage.set === 'function') {
+      try { return await window.storage.set(key, value, false); } catch (e) { /* fall through */ }
+    }
+    localStorage.setItem('4ps_flash_' + key, value);
+    return true;
+  },
+  async get(key) {
+    if (window.storage && typeof window.storage.get === 'function') {
+      try { const r = await window.storage.get(key, false); if (r) return r; } catch (e) { /* fall through */ }
+    }
+    const v = localStorage.getItem('4ps_flash_' + key);
+    return v !== null ? { value: v } : null;
+  },
+};
+
+// --- Spaced repetition: simple Leitner-style boxes with increasing intervals ---
+const SR_INTERVALS_DAYS = [0, 1, 3, 7, 14, 30]; // box 0 = due immediately, box 5 = mastered
+let srEnabled = false;
+let srState = {}; // { [cardIndex]: { box: 0-5, due: <timestamp> } }
+
+function srKey(idx) { return `${DECK_ID}_card_${idx}`; }
+
+async function loadSrState() {
+  for (let i = 0; i < CARDS.length; i++) {
+    try {
+      const r = await AppStorage.get(srKey(i));
+      if (r && r.value) srState[i] = JSON.parse(r.value);
+    } catch (e) { /* not yet reviewed */ }
+  }
+}
+
+function saveSrCard(idx) {
+  AppStorage.set(srKey(idx), JSON.stringify(srState[idx]));
+}
+
+function isDue(idx) {
+  const s = srState[idx];
+  if (!s) return true; // never reviewed = due now
+  return Date.now() >= s.due;
+}
+
+function dueIndices() {
+  return order.filter(i => (activeTopic === "all" || CARDS[i].t === activeTopic) && isDue(i));
+}
+
+function gradeCard(idx, gotIt) {
+  const s = srState[idx] || { box: 0, due: Date.now() };
+  s.box = gotIt ? Math.min(s.box + 1, SR_INTERVALS_DAYS.length - 1) : 0;
+  s.due = Date.now() + SR_INTERVALS_DAYS[s.box] * 86400000;
+  srState[idx] = s;
+  saveSrCard(idx);
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  current = 0;
+  render();
+}
+
+const cardEl = document.getElementById('card');
+const qtext = document.getElementById('qtext');
+const atext = document.getElementById('atext');
+const tagFront = document.getElementById('tagFront');
+const tagBack = document.getElementById('tagBack');
+const sealFront = document.getElementById('sealFront');
+const sealBack = document.getElementById('sealBack');
+const progressLabel = document.getElementById('progressLabel');
+const progressFill = document.getElementById('progressFill');
+const topicLabel = document.getElementById('topicLabel');
+const filtersEl = document.getElementById('filters');
+
+function visibleIndices() {
+  if (srEnabled) return dueIndices();
+  return order.filter(i => activeTopic === "all" || CARDS[i].t === activeTopic);
+}
+
+function buildFilters() {
+  const allChip = document.createElement('button');
+  allChip.className = 'chip active';
+  allChip.innerHTML = '<span class="dot" style="background:#C9A227"></span> All topics';
+  allChip.onclick = () => setTopic('all', allChip);
+  filtersEl.appendChild(allChip);
+
+  Object.entries(TOPICS).forEach(([key, val]) => {
+    const chip = document.createElement('button');
+    chip.className = 'chip';
+    chip.style.color = val.color === "#2A2A2E" ? "#D9DCEE" : val.color;
+    chip.innerHTML = `<span class="dot" style="background:${val.color}"></span> ${val.label}`;
+    chip.onclick = () => setTopic(key, chip);
+    filtersEl.appendChild(chip);
+  });
+}
+
+function setTopic(key, chipEl) {
+  activeTopic = key;
+  document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+  chipEl.classList.add('active');
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+
+function render() {
+  const vis = visibleIndices();
+  const stage = document.querySelector('.stage');
+  const srEmpty = document.getElementById('srEmpty');
+
+  if (srEnabled && vis.length === 0) {
+    stage.style.display = 'none';
+    srEmpty.style.display = 'block';
+    return;
+  }
+  stage.style.display = '';
+  srEmpty.style.display = 'none';
+  if (vis.length === 0) return;
+
+  const idx = vis[current];
+  const card = CARDS[idx];
+  const topic = TOPICS[card.t];
+
+  qtext.textContent = card.q;
+  atext.textContent = card.a;
+  tagFront.textContent = topic.label;
+  tagBack.textContent = topic.label;
+  tagFront.style.background = topic.color;
+  tagBack.style.background = topic.color;
+  sealFront.style.background = topic.color;
+  sealBack.style.background = topic.color;
+
+  if (srEnabled) {
+    progressLabel.textContent = `${vis.length} due`;
+    progressFill.style.width = `${flipped ? 100 : 0}%`;
+  } else {
+    progressLabel.textContent = `${current + 1} / ${vis.length}`;
+    progressFill.style.width = `${((current + 1) / vis.length) * 100}%`;
+  }
+  topicLabel.textContent = activeTopic === "all" ? "All topics" : topic.label;
+
+  document.getElementById('prevBtn').disabled = current === 0;
+  document.getElementById('nextBtn').disabled = current === vis.length - 1;
+
+  const gradeRow = document.getElementById('gradeRow');
+  const mainControls = document.getElementById('mainControls');
+  if (srEnabled) {
+    gradeRow.classList.toggle('show', flipped);
+    mainControls.style.display = flipped ? 'none' : 'flex';
+  } else {
+    gradeRow.classList.remove('show');
+    mainControls.style.display = 'flex';
+  }
+}
+
+function flip() {
+  flipped = !flipped;
+  cardEl.classList.toggle('flipped', flipped);
+  if (srEnabled) render();
+}
+
+function next() {
+  const vis = visibleIndices();
+  if (current < vis.length - 1) {
+    current++;
+    flipped = false;
+    cardEl.classList.remove('flipped');
+    render();
+  }
+}
+function prev() {
+  if (current > 0) {
+    current--;
+    flipped = false;
+    cardEl.classList.remove('flipped');
+    render();
+  }
+}
+function shuffle() {
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+function resetOrder() {
+  order = CARDS.map((_, i) => i);
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+
+cardEl.addEventListener('click', flip);
+document.getElementById('flipBtn').addEventListener('click', flip);
+document.getElementById('nextBtn').addEventListener('click', next);
+document.getElementById('prevBtn').addEventListener('click', prev);
+document.getElementById('shuffleBtn').addEventListener('click', shuffle);
+document.getElementById('resetBtn').addEventListener('click', resetOrder);
+
+document.addEventListener('keydown', (e) => {
+  if (e.code === 'Space') { e.preventDefault(); flip(); }
+  if (e.code === 'ArrowRight') next();
+  if (e.code === 'ArrowLeft') prev();
+});
+
+document.getElementById('srToggle').addEventListener('click', () => {
+  srEnabled = !srEnabled;
+  document.getElementById('srToggle').classList.toggle('on', srEnabled);
+  document.getElementById('srStatus').textContent = srEnabled ? 'Reviewing due cards only' : '';
+  document.getElementById('filters').style.display = srEnabled ? 'none' : 'flex';
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+});
+
+document.getElementById('learningBtn').addEventListener('click', () => {
+  const vis = visibleIndices();
+  gradeCard(vis[current], false);
+});
+document.getElementById('gotItBtn').addEventListener('click', () => {
+  const vis = visibleIndices();
+  gradeCard(vis[current], true);
+});
+
+buildFilters();
+loadSrState().then(render);
+</script>
+</body>
+</html>

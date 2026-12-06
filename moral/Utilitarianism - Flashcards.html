@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Utilitarianism — Flashcards</title>
+<style>
+  :root{
+    --navy:#1B1F3B; --navy-deep:#12142C; --gold:#C9A227; --gold-lt:#E8D48A;
+    --wine:#7A2E3B; --teal:#2F6F6B; --forest:#3E6B4F; --charcoal:#2A2A2E;
+    --ivory:#FBF9F4; --paper:#F7F6F1; --line:#E4E1D8; --grey:#6B6B70;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--navy);
+    background-image:
+      radial-gradient(circle at 8% 10%, rgba(201,162,39,0.10), transparent 40%),
+      radial-gradient(circle at 92% 90%, rgba(122,46,59,0.18), transparent 45%);
+    min-height:100vh;
+    font-family: 'Calibri', 'Segoe UI', Arial, sans-serif;
+    color: var(--ivory);
+    display:flex; flex-direction:column; align-items:center;
+    padding: 28px 16px 40px;
+  }
+  .eyebrow{
+    font-size:12px; letter-spacing:3px; text-transform:uppercase;
+    color:var(--gold-lt); font-weight:700; margin-bottom:6px; text-align:center;
+  }
+  h1{
+    font-family: 'Cambria', 'Georgia', serif; font-size:30px; margin:0 0 4px;
+    text-align:center; font-weight:700; color:#FFFFFF;
+  }
+  .subtitle{
+    color:#A9AFCB; font-size:13.5px; text-align:center; margin-bottom:20px; font-style:italic;
+  }
+
+  .filters{
+    display:flex; flex-wrap:wrap; gap:8px; justify-content:center;
+    max-width:760px; margin-bottom:22px;
+  }
+  .chip{
+    border:1px solid rgba(255,255,255,0.18); background:rgba(255,255,255,0.04);
+    color:#D9DCEE; padding:7px 14px; border-radius:999px; font-size:12.5px;
+    cursor:pointer; transition:all .15s ease; font-weight:600;
+    display:flex; align-items:center; gap:6px;
+  }
+  .chip .dot{width:8px;height:8px;border-radius:50%;background:currentColor;}
+  .chip:hover{background:rgba(255,255,255,0.09);}
+  .chip.active{background:var(--gold); color:var(--navy-deep); border-color:var(--gold);}
+
+  .stage{ width:100%; max-width:600px; }
+
+  .progress-row{
+    display:flex; justify-content:space-between; align-items:center;
+    margin-bottom:12px; font-size:12px; color:#A9AFCB; letter-spacing:0.5px;
+  }
+  .progress-track{
+    flex:1; height:4px; background:rgba(255,255,255,0.12); border-radius:2px; margin:0 12px;
+    overflow:hidden;
+  }
+  .progress-fill{ height:100%; background:var(--gold); border-radius:2px; transition:width .25s ease; }
+
+  .card-wrap{ perspective: 1600px; margin-bottom:22px; }
+  .card{
+    position:relative; width:100%; height:340px;
+    transform-style:preserve-3d; transition:transform .55s cubic-bezier(.2,.8,.2,1);
+    cursor:pointer;
+  }
+  .card.flipped{ transform:rotateY(180deg); }
+  .face{
+    position:absolute; inset:0; backface-visibility:hidden;
+    border-radius:14px; padding:34px 30px;
+    display:flex; flex-direction:column;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  }
+  .face-front{
+    background: var(--paper);
+    border:1px solid var(--line);
+  }
+  .face-back{
+    background: var(--navy-deep);
+    transform:rotateY(180deg);
+    border:1px solid rgba(255,255,255,0.08);
+  }
+  .badge-row{ display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:18px;}
+  .topic-tag{
+    font-size:10.5px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase;
+    padding:5px 11px; border-radius:999px; color:#FFFFFF;
+  }
+  .seal{
+    width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+    font-family:'Cambria',serif; font-weight:700; font-size:13px; color:#FFFFFF; opacity:0.85;
+  }
+  .qmark{ font-family:'Cambria',serif; font-size:12px; color:var(--grey); letter-spacing:2px; text-transform:uppercase; margin-bottom:8px;}
+  .amark{ font-family:'Cambria',serif; font-size:12px; color:var(--gold-lt); letter-spacing:2px; text-transform:uppercase; margin-bottom:8px;}
+  .qtext{
+    font-family:'Cambria', Georgia, serif; font-size:22px; line-height:1.35; color:var(--navy);
+    flex:1; display:flex; align-items:center; font-weight:700;
+  }
+  .atext{
+    font-family:'Calibri', sans-serif; font-size:15.5px; line-height:1.5; color:#EDEBFA;
+    flex:1; display:flex; align-items:center;
+  }
+  .hint{
+    text-align:center; font-size:11.5px; color:var(--grey); margin-top:auto; letter-spacing:0.5px;
+  }
+  .hint-back{ text-align:center; font-size:11.5px; color:#8890B5; margin-top:auto; letter-spacing:0.5px; }
+
+  .controls{
+    display:flex; align-items:center; justify-content:center; gap:14px; margin-bottom:10px;
+  }
+  .btn{
+    background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.18);
+    color:#EDEBFA; padding:11px 20px; border-radius:10px; font-size:14px; cursor:pointer;
+    font-family:'Calibri',sans-serif; font-weight:600; transition:background .15s ease;
+    display:flex; align-items:center; gap:8px;
+  }
+  .btn:hover{ background:rgba(255,255,255,0.13); }
+  .btn.primary{ background:var(--gold); color:var(--navy-deep); border-color:var(--gold); }
+  .btn.primary:hover{ background:var(--gold-lt); }
+  .btn:disabled{ opacity:0.35; cursor:not-allowed; }
+  .btn-icon{ width:16px; height:16px; }
+
+  .secondary-row{ display:flex; justify-content:center; gap:10px; margin-top:4px; }
+  .link-btn{
+    background:none; border:none; color:#A9AFCB; font-size:12.5px; cursor:pointer;
+    text-decoration:underline; font-family:'Calibri',sans-serif;
+  }
+  .link-btn:hover{ color:#FFFFFF; }
+
+  footer{ margin-top:26px; font-size:11px; color:#7079A0; text-align:center; }
+
+  @media (max-width:480px){
+    .card{ height:390px; }
+    .qtext{ font-size:19px; }
+    h1{ font-size:24px; }
+  }
+
+  .sr-toggle-row{ display:flex; align-items:center; justify-content:center; gap:10px; margin-bottom:16px; }
+  .sr-toggle{ display:flex; align-items:center; gap:9px; padding:7px 13px; border-radius:20px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.14); cursor:pointer; transition:all .15s ease; }
+  .sr-toggle:hover{ background:rgba(255,255,255,0.1); }
+  .sr-toggle.on{ background:var(--gold); border-color:var(--gold); }
+  .sr-toggle-label{ font-size:12px; font-weight:700; color:#D9DCEE; }
+  .sr-toggle.on .sr-toggle-label{ color:var(--navy-deep); }
+  .sr-switch{ width:30px; height:17px; border-radius:10px; background:rgba(255,255,255,0.2); position:relative; transition:all .15s ease; }
+  .sr-toggle.on .sr-switch{ background:var(--navy-deep); }
+  .sr-knob{ width:13px; height:13px; border-radius:50%; background:#FFFFFF; position:absolute; top:2px; left:2px; transition:all .15s ease; }
+  .sr-toggle.on .sr-knob{ left:15px; }
+  .sr-status{ font-size:11.5px; color:#A9AFCB; letter-spacing:0.3px; }
+
+  .grade-row{ display:none; justify-content:center; gap:12px; margin-bottom:10px; }
+  .grade-row.show{ display:flex; }
+  .grade-btn{
+    padding:11px 22px; border-radius:10px; font-size:13.5px; font-weight:700; cursor:pointer;
+    font-family:'Calibri',sans-serif; border:1px solid transparent; transition:all .15s ease;
+  }
+  .grade-btn.learning{ background:rgba(122,46,59,0.25); color:#F0C6CC; border-color:rgba(122,46,59,0.5); }
+  .grade-btn.learning:hover{ background:rgba(122,46,59,0.4); }
+  .grade-btn.gotit{ background:rgba(47,111,107,0.3); color:#BFE8E2; border-color:rgba(47,111,107,0.55); }
+  .grade-btn.gotit:hover{ background:rgba(47,111,107,0.45); }
+
+  .sr-empty{ text-align:center; padding:50px 20px; color:#D9DCEE; }
+  .sr-empty h3{ font-family:'Cambria',serif; font-size:20px; margin-bottom:8px; color:#FFFFFF; }
+  .sr-empty p{ font-size:13.5px; color:#A9AFCB; line-height:1.5; }
+</style>
+</head>
+<body>
+
+  <div class="eyebrow">AQA A Level Philosophy &middot; Moral Philosophy</div>
+  <h1>Utilitarianism — Flashcards</h1>
+  <div class="subtitle">Click or tap a card to flip it. Use the filters to focus on one section.</div>
+
+  <div class="sr-toggle-row" id="srToggleRow">
+    <div class="sr-toggle" id="srToggle">
+      <span class="sr-toggle-label">Spaced Repetition</span>
+      <div class="sr-switch" id="srSwitch"><div class="sr-knob"></div></div>
+    </div>
+    <span class="sr-status" id="srStatus"></span>
+  </div>
+
+  <div class="filters" id="filters"></div>
+
+  <div class="stage">
+    <div class="progress-row">
+      <span id="progressLabel">1 / 42</span>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <span id="topicLabel">All topics</span>
+    </div>
+
+    <div class="card-wrap">
+      <div class="card" id="card">
+        <div class="face face-front">
+          <div class="badge-row">
+            <span class="topic-tag" id="tagFront">Key Terms</span>
+            <div class="seal" id="sealFront">?</div>
+          </div>
+          <div class="qmark">Question</div>
+          <div class="qtext" id="qtext">Loading…</div>
+          <div class="hint">Tap to reveal the answer</div>
+        </div>
+        <div class="face face-back">
+          <div class="badge-row">
+            <span class="topic-tag" id="tagBack">Key Terms</span>
+            <div class="seal" id="sealBack">✓</div>
+          </div>
+          <div class="amark">Answer</div>
+          <div class="atext" id="atext">Loading…</div>
+          <div class="hint-back">Tap to flip back</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls" id="mainControls">
+      <button class="btn" id="prevBtn" aria-label="Previous card">&larr; Prev</button>
+      <button class="btn primary" id="flipBtn">Flip card</button>
+      <button class="btn" id="nextBtn" aria-label="Next card">Next &rarr;</button>
+    </div>
+    <div class="grade-row" id="gradeRow">
+      <button class="grade-btn learning" id="learningBtn">Still Learning</button>
+      <button class="grade-btn gotit" id="gotItBtn">Got It</button>
+    </div>
+    <div class="secondary-row">
+      <button class="link-btn" id="shuffleBtn">Shuffle deck</button>
+      <button class="link-btn" id="resetBtn">Reset order</button>
+    </div>
+  </div>
+
+  <div class="sr-empty" id="srEmpty" style="display:none;">
+    <h3>All caught up</h3>
+    <p>No cards are due for review right now.<br>Come back later, or turn off Spaced Repetition to browse the full deck.</p>
+  </div>
+
+  <footer>Utilitarianism &middot; Moral Philosophy &middot; Godalming College</footer>
+
+<script>
+const TOPICS = {
+  terms: { label: "Key Terms", color: "#1B1F3B" },
+  core:  { label: "Core Knowledge", color: "#C9A227" },
+};
+
+const CARDS = [
+  { t:"terms", q:"What is meant by 'Utility principle'?", a:"The right action is the one that maximises happiness for the greatest number of morally significant beings." },
+  { t:"terms", q:"What is meant by 'Hedonism'?", a:"The view that pleasure is the only thing good in itself." },
+  { t:"terms", q:"What is meant by 'Act utilitarianism'?", a:"The right act is the one that maximises happiness in the particular situation." },
+  { t:"terms", q:"What is meant by 'Rule utilitarianism'?", a:"The right act conforms to rules which, if generally followed, maximise happiness." },
+  { t:"terms", q:"What is meant by 'Higher pleasures'?", a:"Intellectual pleasures that Mill holds are more valuable in quality than bodily ones." },
+  { t:"terms", q:"What is meant by 'Preference utilitarianism'?", a:"Non-hedonistic view: maximise the satisfaction of preferences." },
+  { t:"terms", q:"What is meant by 'Tyranny of the majority'?", a:"Risk that the majority's happiness justifies treating a minority unjustly." },
+  { t:"terms", q:"What is meant by 'Moral integrity'?", a:"A person's commitment to their own moral values." },
+  { t:"core", q:"Briefly outline Bentham’s utilitarianism", a:"Bentham is a quantitative hedonistic utilitarian.  He argues that actions are morally right to the extent their consequences maximise pleasure and minimise pain for the greatest number. For Bentham all pleasures are equal and should be judged only on the amount of pleasure produced." },
+  { t:"core", q:"Briefly outline Mill’s utilitarianism", a:"Mill is a qualitative hedonistic utilitarianism. He argues that the right action is one which follows a rule which if generally followed will maximise pleasure and minimise pain. For Mill not all pleaseures are equal, some pleasures are \"higher\", and these should be prioritised even if in the moment they are less pleasurable than another option." },
+  { t:"core", q:"What does it mean for a utilitarian theory to be non-hedonistic?", a:"In general utiliarians base ethical decisions on maximising utlity (or benefit). A non-hedonistic utilitiarian would claim that it is not pleasure that should be maximised, but instead something other than pleasure, such as maximising the satisfaction of preferences of all morally interested parties." },
+  { t:"core", q:"What is act utilitarianism?", a:"Act utilitarianism is the view that the morally right action is one which, as a consequence, maximises pleasure and minimises pain for the greates number." },
+  { t:"core", q:"What is hedonism?", a:"Hedonism is the view that the only or ultimate good for humans is pleasure. The sole motivation for human action is the pursuit of pleasure and the avoidance of pain." },
+  { t:"core", q:"What is meant by ‘utility’?", a:"The utility of something is the extent to which it provides benefit (eg happiness, satisfying a preference etc). Bentham's principle of utility states that the morally right act is one which maximises pleasure and minimises pain for the greatest number," },
+  { t:"core", q:"What is preference utilitarianism?", a:"Preference utilitarianism argues that the morally right/good action is the action which as a consequence fulfils the greatest amount of interests of the greatest amount of people/morally relevant beings." },
+  { t:"core", q:"What is rule utilitarianism?", a:"Rule utilitarians claim that an act is morally right if it is in accordance with a rule which, in general, if accepted by everyone, maximise utility." },
+  { t:"core", q:"What is the principle of utility?", a:"The “principle of utility” is the principle that actions are to be judged by their usefulness in this sense: their tendency to produce benefit, advantage, pleasure, good, or happiness." },
+  { t:"core", q:"Explain Bentham's utilitarianism", a:"Bentham is a quantitative hedonistic act utilitarian. Hedonism: pleasure is the only good and pain the only bad. The utility principle: the right act maximises happiness (pleasure over pain) for the greatest number of morally significant (sentient) beings. All pleasures are of equal value and everyone's happiness counts equally. The rightness of an act depends only on its consequences, worked out with the utility calculus (intensity, duration, certainty, remoteness, richness, purity, extent)." },
+  { t:"core", q:"Explain how a rule utilitarian would make a moral decision.", a:"A rule utilitarian asks which rule, if everyone followed it, would maximise general happiness, and then acts in accordance with that rule. The right act is the one that conforms to that rule. Strong rules may never be broken; weak rules may be broken only when breaking them clearly produces more happiness than following them. In everyday cases Mill thinks we rely on accepted 'secondary principles' rather than calculating afresh." },
+  { t:"core", q:"Explain how an act utilitarian would make a moral decision.", a:"An act utilitarian looks at the particular situation and the actions available. For each option they estimate the pleasure and pain it would cause to every morally significant being affected (Bentham's utility calculus: intensity, duration, certainty, remoteness, richness, purity, extent). They then choose the act that produces the greatest balance of pleasure over pain for the greatest number. Nothing is right or wrong in itself; only consequences matter." },
+  { t:"core", q:"Explain how Bentham would use his utility calculus to make a moral decision", a:"For each possible action, Bentham would estimate the pleasure and pain it produces for everyone affected, measured along seven factors: intensity (how strong), duration (how long), certainty (how likely), remoteness (how soon), richness/fecundity (whether it leads to more pleasure), purity (how free from pain) and extent (how many people). He would total the pleasures and pains for each option, count each person equally, and choose the action with the greatest net pleasure. Bentham said we need not apply it strictly every time; keeping it in mind guides decisions." },
+  { t:"core", q:"Explain how Nozick’s experience machine challenges the idea that pleasure is the only good", a:"Nozick asks us to imagine a machine that gives us the experience of a very happy, successful life; once plugged in we would not know it was not real, and we must plug in for life. Hedonistic utilitarianism implies we should plug in, as this maximises pleasure. But most people would refuse: we want to actually do things and be in contact with reality, not just have experiences. So pleasure is not the only thing desired for its own sake. This undermines Mill's proof and hedonistic utilitarianism." },
+  { t:"core", q:"Explain how utilitarianism faces a problem with calculation.", a:"The utility calculus is impractical: there is often no time to calculate before acting. The 'units' of pleasure (hedons) do not correspond to anything measurable, and different people would weigh things differently, so the apparent objectivity is illusory. We can never be certain of consequences. Including all sentient beings makes it harder still: there are far more beings to consider and we cannot easily tell how animals are affected, especially as all pleasures count equally. Bentham replies that the calculus need only be kept in mind, not followed strictly." },
+  { t:"core", q:"Explain Mill’s distinction between higher and lower pleasures", a:"Mill distinguishes higher pleasures, which are intellectual (e.g. reading, art, philosophy) and often involve some difficulty or dissatisfaction but bring deeper, longer-lasting pleasure, from lower pleasures, which are bodily (e.g. food, drink, sex), easy and short-lived. Higher pleasures are more valuable in quality, not just quantity: 'better to be Socrates dissatisfied than a pig satisfied'. The test is the verdict of competent judges: those who have experienced both kinds will always prefer the higher. Critics say the distinction is elitist." },
+  { t:"core", q:"Explain the criticism of hedonistic utilitarianism that pleasure is not the only good", a:"Hedonistic utilitarianism claims pleasure (happiness) is the only thing good in itself; Mill's proof argues it is the only thing desirable for its own sake. Nozick's experience machine challenges this: the machine would give us a life of maximal pleasure and apparent achievement, so hedonism says we ought to plug in. Yet most people would refuse because they value real achievement, real relationships and contact with reality. If we value things other than pleasure for their own sake, pleasure is not the only good and hedonistic utilitarianism is false." },
+  { t:"core", q:"Explain the criticism that utilitarianism could lead to the ‘tyranny of the majority’.", a:"For utilitarianism no action has intrinsic value; the right act is whatever maximises happiness for the greatest number. So if the majority would gain more happiness from treating a minority unfairly or removing their rights than the minority would lose, the theory says this is right. It could therefore justify discrimination, oppression or even persecution of a minority, simply because the majority benefits. A moral theory should not reach such conclusions, which suggests utilitarianism ignores fairness, individual liberty and rights." },
+  { t:"core", q:"Explain the difference between how an act and a rule utilitarian would make a moral decision", a:"An act utilitarian decides case by case: they consider the consequences of each available action in this situation and choose the one that maximises happiness (e.g. using Bentham's calculus). A rule utilitarian does not judge each act directly; they ask which general rule would maximise happiness if everyone followed it, and act according to that rule even if, on this occasion, breaking it would produce slightly more happiness (strong rules) or unless breaking it clearly produces more happiness (weak rules)." },
+  { t:"core", q:"Explain the issue that utilitarianism has with fairness and individual liberty/rights", a:"Utilitarianism judges acts only by consequences, so individuals have no rights or liberties that cannot be overridden. If violating one person's rights or treating them unfairly produces more total happiness, utilitarianism requires it, e.g. punishing an innocent person to calm a riot. This leads to the 'tyranny of the majority'. Mill responds that such cases usually involve lower pleasures, and with his Harm Principle: the state may only restrict an individual's liberty to prevent harm to others." },
+  { t:"core", q:"Explain the issue that utilitarianism ignores the intentions of the individual", a:"Utilitarianism gives no intrinsic value to intentions, the reasons why we act; only consequences matter. So an assassin who tries to kill someone but misses, with no one harmed or even aware of it, has done nothing wrong according to utilitarianism: the act is morally neutral. Equally, a well-meant act that happens to turn out badly is wrong. This conflicts with our strong intuition that intentions matter to whether someone acted rightly." },
+  { t:"core", q:"Explain the issue that utilitarianism ignores the moral integrity of the individual", a:"Moral integrity is a person's commitment to their own moral values. Utilitarianism gives no intrinsic value to any act or belief, so if going against your values maximises happiness you are obliged to do so. Williams's example: George, a chemist with a family to support, is offered a job making chemical and biological weapons, which he opposes; if he refuses, someone enthusiastic will take it. Utilitarianism says George must take the job. This ignores the moral significance of George's integrity and treats him as a mere channel for producing good outcomes." },
+  { t:"core", q:"Explain why utilitarianism has an issue with partiality.", a:"Utilitarianism requires impartiality: everyone's happiness counts equally, so we may not favour friends or family over strangers. Singer argues this means we should give our surplus income to those in severe need rather than, say, buying a friend a birthday present. But most people think we are morally justified, even obliged, to show special concern for those close to us; relationships seem to generate special duties. So utilitarianism conflicts with our intuitions about partiality (a point Virtue Ethics presses)." },
+  { t:"core", q:"Outline Mill’s ‘proof’ of the greatest happiness principle", a:"P1: Utilitarianism is true if and only if happiness is the only thing desirable for its own sake. P2: The only proof that something is desirable is that people actually desire it. P3: Each person desires their own happiness for its own sake. C1: So happiness is desired by humanity as a whole (the general happiness is good for all). C2: So happiness is desirable for its own sake. P4: Other things we desire (money, virtue, health) are desired as parts of happiness. C3: So happiness is the only thing desirable for its own sake, and utilitarianism is true. Critics allege equivocation (desired/desirable), composition and the naturalistic fallacy." },
+];
+
+let order = CARDS.map((_, i) => i);
+let current = 0;
+let activeTopic = "all";
+let flipped = false;
+
+// --- Storage wrapper: window.storage only exists inside Claude's interface.
+// Falls back to localStorage when opened as a standalone file. ---
+const DECK_ID = "utilitarianism";
+const AppStorage = {
+  async set(key, value) {
+    if (window.storage && typeof window.storage.set === 'function') {
+      try { return await window.storage.set(key, value, false); } catch (e) { /* fall through */ }
+    }
+    localStorage.setItem('4ps_flash_' + key, value);
+    return true;
+  },
+  async get(key) {
+    if (window.storage && typeof window.storage.get === 'function') {
+      try { const r = await window.storage.get(key, false); if (r) return r; } catch (e) { /* fall through */ }
+    }
+    const v = localStorage.getItem('4ps_flash_' + key);
+    return v !== null ? { value: v } : null;
+  },
+};
+
+// --- Spaced repetition: simple Leitner-style boxes with increasing intervals ---
+const SR_INTERVALS_DAYS = [0, 1, 3, 7, 14, 30]; // box 0 = due immediately, box 5 = mastered
+let srEnabled = false;
+let srState = {}; // { [cardIndex]: { box: 0-5, due: <timestamp> } }
+
+function srKey(idx) { return `${DECK_ID}_card_${idx}`; }
+
+async function loadSrState() {
+  for (let i = 0; i < CARDS.length; i++) {
+    try {
+      const r = await AppStorage.get(srKey(i));
+      if (r && r.value) srState[i] = JSON.parse(r.value);
+    } catch (e) { /* not yet reviewed */ }
+  }
+}
+
+function saveSrCard(idx) {
+  AppStorage.set(srKey(idx), JSON.stringify(srState[idx]));
+}
+
+function isDue(idx) {
+  const s = srState[idx];
+  if (!s) return true; // never reviewed = due now
+  return Date.now() >= s.due;
+}
+
+function dueIndices() {
+  return order.filter(i => (activeTopic === "all" || CARDS[i].t === activeTopic) && isDue(i));
+}
+
+function gradeCard(idx, gotIt) {
+  const s = srState[idx] || { box: 0, due: Date.now() };
+  s.box = gotIt ? Math.min(s.box + 1, SR_INTERVALS_DAYS.length - 1) : 0;
+  s.due = Date.now() + SR_INTERVALS_DAYS[s.box] * 86400000;
+  srState[idx] = s;
+  saveSrCard(idx);
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  current = 0;
+  render();
+}
+
+const cardEl = document.getElementById('card');
+const qtext = document.getElementById('qtext');
+const atext = document.getElementById('atext');
+const tagFront = document.getElementById('tagFront');
+const tagBack = document.getElementById('tagBack');
+const sealFront = document.getElementById('sealFront');
+const sealBack = document.getElementById('sealBack');
+const progressLabel = document.getElementById('progressLabel');
+const progressFill = document.getElementById('progressFill');
+const topicLabel = document.getElementById('topicLabel');
+const filtersEl = document.getElementById('filters');
+
+function visibleIndices() {
+  if (srEnabled) return dueIndices();
+  return order.filter(i => activeTopic === "all" || CARDS[i].t === activeTopic);
+}
+
+function buildFilters() {
+  const allChip = document.createElement('button');
+  allChip.className = 'chip active';
+  allChip.innerHTML = '<span class="dot" style="background:#C9A227"></span> All topics';
+  allChip.onclick = () => setTopic('all', allChip);
+  filtersEl.appendChild(allChip);
+
+  Object.entries(TOPICS).forEach(([key, val]) => {
+    const chip = document.createElement('button');
+    chip.className = 'chip';
+    chip.style.color = val.color === "#2A2A2E" ? "#D9DCEE" : val.color;
+    chip.innerHTML = `<span class="dot" style="background:${val.color}"></span> ${val.label}`;
+    chip.onclick = () => setTopic(key, chip);
+    filtersEl.appendChild(chip);
+  });
+}
+
+function setTopic(key, chipEl) {
+  activeTopic = key;
+  document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+  chipEl.classList.add('active');
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+
+function render() {
+  const vis = visibleIndices();
+  const stage = document.querySelector('.stage');
+  const srEmpty = document.getElementById('srEmpty');
+
+  if (srEnabled && vis.length === 0) {
+    stage.style.display = 'none';
+    srEmpty.style.display = 'block';
+    return;
+  }
+  stage.style.display = '';
+  srEmpty.style.display = 'none';
+  if (vis.length === 0) return;
+
+  const idx = vis[current];
+  const card = CARDS[idx];
+  const topic = TOPICS[card.t];
+
+  qtext.textContent = card.q;
+  atext.textContent = card.a;
+  tagFront.textContent = topic.label;
+  tagBack.textContent = topic.label;
+  tagFront.style.background = topic.color;
+  tagBack.style.background = topic.color;
+  sealFront.style.background = topic.color;
+  sealBack.style.background = topic.color;
+
+  if (srEnabled) {
+    progressLabel.textContent = `${vis.length} due`;
+    progressFill.style.width = `${flipped ? 100 : 0}%`;
+  } else {
+    progressLabel.textContent = `${current + 1} / ${vis.length}`;
+    progressFill.style.width = `${((current + 1) / vis.length) * 100}%`;
+  }
+  topicLabel.textContent = activeTopic === "all" ? "All topics" : topic.label;
+
+  document.getElementById('prevBtn').disabled = current === 0;
+  document.getElementById('nextBtn').disabled = current === vis.length - 1;
+
+  const gradeRow = document.getElementById('gradeRow');
+  const mainControls = document.getElementById('mainControls');
+  if (srEnabled) {
+    gradeRow.classList.toggle('show', flipped);
+    mainControls.style.display = flipped ? 'none' : 'flex';
+  } else {
+    gradeRow.classList.remove('show');
+    mainControls.style.display = 'flex';
+  }
+}
+
+function flip() {
+  flipped = !flipped;
+  cardEl.classList.toggle('flipped', flipped);
+  if (srEnabled) render();
+}
+
+function next() {
+  const vis = visibleIndices();
+  if (current < vis.length - 1) {
+    current++;
+    flipped = false;
+    cardEl.classList.remove('flipped');
+    render();
+  }
+}
+function prev() {
+  if (current > 0) {
+    current--;
+    flipped = false;
+    cardEl.classList.remove('flipped');
+    render();
+  }
+}
+function shuffle() {
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+function resetOrder() {
+  order = CARDS.map((_, i) => i);
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+
+cardEl.addEventListener('click', flip);
+document.getElementById('flipBtn').addEventListener('click', flip);
+document.getElementById('nextBtn').addEventListener('click', next);
+document.getElementById('prevBtn').addEventListener('click', prev);
+document.getElementById('shuffleBtn').addEventListener('click', shuffle);
+document.getElementById('resetBtn').addEventListener('click', resetOrder);
+
+document.addEventListener('keydown', (e) => {
+  if (e.code === 'Space') { e.preventDefault(); flip(); }
+  if (e.code === 'ArrowRight') next();
+  if (e.code === 'ArrowLeft') prev();
+});
+
+document.getElementById('srToggle').addEventListener('click', () => {
+  srEnabled = !srEnabled;
+  document.getElementById('srToggle').classList.toggle('on', srEnabled);
+  document.getElementById('srStatus').textContent = srEnabled ? 'Reviewing due cards only' : '';
+  document.getElementById('filters').style.display = srEnabled ? 'none' : 'flex';
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+});
+
+document.getElementById('learningBtn').addEventListener('click', () => {
+  const vis = visibleIndices();
+  gradeCard(vis[current], false);
+});
+document.getElementById('gotItBtn').addEventListener('click', () => {
+  const vis = visibleIndices();
+  gradeCard(vis[current], true);
+});
+
+buildFilters();
+loadSrState().then(render);
+</script>
+</body>
+</html>

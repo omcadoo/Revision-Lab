@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aristotelian Virtue Ethics — Flashcards</title>
+<style>
+  :root{
+    --navy:#1B1F3B; --navy-deep:#12142C; --gold:#C9A227; --gold-lt:#E8D48A;
+    --wine:#7A2E3B; --teal:#2F6F6B; --forest:#3E6B4F; --charcoal:#2A2A2E;
+    --ivory:#FBF9F4; --paper:#F7F6F1; --line:#E4E1D8; --grey:#6B6B70;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--navy);
+    background-image:
+      radial-gradient(circle at 8% 10%, rgba(201,162,39,0.10), transparent 40%),
+      radial-gradient(circle at 92% 90%, rgba(122,46,59,0.18), transparent 45%);
+    min-height:100vh;
+    font-family: 'Calibri', 'Segoe UI', Arial, sans-serif;
+    color: var(--ivory);
+    display:flex; flex-direction:column; align-items:center;
+    padding: 28px 16px 40px;
+  }
+  .eyebrow{
+    font-size:12px; letter-spacing:3px; text-transform:uppercase;
+    color:var(--gold-lt); font-weight:700; margin-bottom:6px; text-align:center;
+  }
+  h1{
+    font-family: 'Cambria', 'Georgia', serif; font-size:30px; margin:0 0 4px;
+    text-align:center; font-weight:700; color:#FFFFFF;
+  }
+  .subtitle{
+    color:#A9AFCB; font-size:13.5px; text-align:center; margin-bottom:20px; font-style:italic;
+  }
+
+  .filters{
+    display:flex; flex-wrap:wrap; gap:8px; justify-content:center;
+    max-width:760px; margin-bottom:22px;
+  }
+  .chip{
+    border:1px solid rgba(255,255,255,0.18); background:rgba(255,255,255,0.04);
+    color:#D9DCEE; padding:7px 14px; border-radius:999px; font-size:12.5px;
+    cursor:pointer; transition:all .15s ease; font-weight:600;
+    display:flex; align-items:center; gap:6px;
+  }
+  .chip .dot{width:8px;height:8px;border-radius:50%;background:currentColor;}
+  .chip:hover{background:rgba(255,255,255,0.09);}
+  .chip.active{background:var(--gold); color:var(--navy-deep); border-color:var(--gold);}
+
+  .stage{ width:100%; max-width:600px; }
+
+  .progress-row{
+    display:flex; justify-content:space-between; align-items:center;
+    margin-bottom:12px; font-size:12px; color:#A9AFCB; letter-spacing:0.5px;
+  }
+  .progress-track{
+    flex:1; height:4px; background:rgba(255,255,255,0.12); border-radius:2px; margin:0 12px;
+    overflow:hidden;
+  }
+  .progress-fill{ height:100%; background:var(--gold); border-radius:2px; transition:width .25s ease; }
+
+  .card-wrap{ perspective: 1600px; margin-bottom:22px; }
+  .card{
+    position:relative; width:100%; height:340px;
+    transform-style:preserve-3d; transition:transform .55s cubic-bezier(.2,.8,.2,1);
+    cursor:pointer;
+  }
+  .card.flipped{ transform:rotateY(180deg); }
+  .face{
+    position:absolute; inset:0; backface-visibility:hidden;
+    border-radius:14px; padding:34px 30px;
+    display:flex; flex-direction:column;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  }
+  .face-front{
+    background: var(--paper);
+    border:1px solid var(--line);
+  }
+  .face-back{
+    background: var(--navy-deep);
+    transform:rotateY(180deg);
+    border:1px solid rgba(255,255,255,0.08);
+  }
+  .badge-row{ display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:18px;}
+  .topic-tag{
+    font-size:10.5px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase;
+    padding:5px 11px; border-radius:999px; color:#FFFFFF;
+  }
+  .seal{
+    width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+    font-family:'Cambria',serif; font-weight:700; font-size:13px; color:#FFFFFF; opacity:0.85;
+  }
+  .qmark{ font-family:'Cambria',serif; font-size:12px; color:var(--grey); letter-spacing:2px; text-transform:uppercase; margin-bottom:8px;}
+  .amark{ font-family:'Cambria',serif; font-size:12px; color:var(--gold-lt); letter-spacing:2px; text-transform:uppercase; margin-bottom:8px;}
+  .qtext{
+    font-family:'Cambria', Georgia, serif; font-size:22px; line-height:1.35; color:var(--navy);
+    flex:1; display:flex; align-items:center; font-weight:700;
+  }
+  .atext{
+    font-family:'Calibri', sans-serif; font-size:15.5px; line-height:1.5; color:#EDEBFA;
+    flex:1; display:flex; align-items:center;
+  }
+  .hint{
+    text-align:center; font-size:11.5px; color:var(--grey); margin-top:auto; letter-spacing:0.5px;
+  }
+  .hint-back{ text-align:center; font-size:11.5px; color:#8890B5; margin-top:auto; letter-spacing:0.5px; }
+
+  .controls{
+    display:flex; align-items:center; justify-content:center; gap:14px; margin-bottom:10px;
+  }
+  .btn{
+    background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.18);
+    color:#EDEBFA; padding:11px 20px; border-radius:10px; font-size:14px; cursor:pointer;
+    font-family:'Calibri',sans-serif; font-weight:600; transition:background .15s ease;
+    display:flex; align-items:center; gap:8px;
+  }
+  .btn:hover{ background:rgba(255,255,255,0.13); }
+  .btn.primary{ background:var(--gold); color:var(--navy-deep); border-color:var(--gold); }
+  .btn.primary:hover{ background:var(--gold-lt); }
+  .btn:disabled{ opacity:0.35; cursor:not-allowed; }
+  .btn-icon{ width:16px; height:16px; }
+
+  .secondary-row{ display:flex; justify-content:center; gap:10px; margin-top:4px; }
+  .link-btn{
+    background:none; border:none; color:#A9AFCB; font-size:12.5px; cursor:pointer;
+    text-decoration:underline; font-family:'Calibri',sans-serif;
+  }
+  .link-btn:hover{ color:#FFFFFF; }
+
+  footer{ margin-top:26px; font-size:11px; color:#7079A0; text-align:center; }
+
+  @media (max-width:480px){
+    .card{ height:390px; }
+    .qtext{ font-size:19px; }
+    h1{ font-size:24px; }
+  }
+
+  .sr-toggle-row{ display:flex; align-items:center; justify-content:center; gap:10px; margin-bottom:16px; }
+  .sr-toggle{ display:flex; align-items:center; gap:9px; padding:7px 13px; border-radius:20px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.14); cursor:pointer; transition:all .15s ease; }
+  .sr-toggle:hover{ background:rgba(255,255,255,0.1); }
+  .sr-toggle.on{ background:var(--gold); border-color:var(--gold); }
+  .sr-toggle-label{ font-size:12px; font-weight:700; color:#D9DCEE; }
+  .sr-toggle.on .sr-toggle-label{ color:var(--navy-deep); }
+  .sr-switch{ width:30px; height:17px; border-radius:10px; background:rgba(255,255,255,0.2); position:relative; transition:all .15s ease; }
+  .sr-toggle.on .sr-switch{ background:var(--navy-deep); }
+  .sr-knob{ width:13px; height:13px; border-radius:50%; background:#FFFFFF; position:absolute; top:2px; left:2px; transition:all .15s ease; }
+  .sr-toggle.on .sr-knob{ left:15px; }
+  .sr-status{ font-size:11.5px; color:#A9AFCB; letter-spacing:0.3px; }
+
+  .grade-row{ display:none; justify-content:center; gap:12px; margin-bottom:10px; }
+  .grade-row.show{ display:flex; }
+  .grade-btn{
+    padding:11px 22px; border-radius:10px; font-size:13.5px; font-weight:700; cursor:pointer;
+    font-family:'Calibri',sans-serif; border:1px solid transparent; transition:all .15s ease;
+  }
+  .grade-btn.learning{ background:rgba(122,46,59,0.25); color:#F0C6CC; border-color:rgba(122,46,59,0.5); }
+  .grade-btn.learning:hover{ background:rgba(122,46,59,0.4); }
+  .grade-btn.gotit{ background:rgba(47,111,107,0.3); color:#BFE8E2; border-color:rgba(47,111,107,0.55); }
+  .grade-btn.gotit:hover{ background:rgba(47,111,107,0.45); }
+
+  .sr-empty{ text-align:center; padding:50px 20px; color:#D9DCEE; }
+  .sr-empty h3{ font-family:'Cambria',serif; font-size:20px; margin-bottom:8px; color:#FFFFFF; }
+  .sr-empty p{ font-size:13.5px; color:#A9AFCB; line-height:1.5; }
+</style>
+</head>
+<body>
+
+  <div class="eyebrow">AQA A Level Philosophy &middot; Moral Philosophy</div>
+  <h1>Aristotelian Virtue Ethics — Flashcards</h1>
+  <div class="subtitle">Click or tap a card to flip it. Use the filters to focus on one section.</div>
+
+  <div class="sr-toggle-row" id="srToggleRow">
+    <div class="sr-toggle" id="srToggle">
+      <span class="sr-toggle-label">Spaced Repetition</span>
+      <div class="sr-switch" id="srSwitch"><div class="sr-knob"></div></div>
+    </div>
+    <span class="sr-status" id="srStatus"></span>
+  </div>
+
+  <div class="filters" id="filters"></div>
+
+  <div class="stage">
+    <div class="progress-row">
+      <span id="progressLabel">1 / 42</span>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <span id="topicLabel">All topics</span>
+    </div>
+
+    <div class="card-wrap">
+      <div class="card" id="card">
+        <div class="face face-front">
+          <div class="badge-row">
+            <span class="topic-tag" id="tagFront">Key Terms</span>
+            <div class="seal" id="sealFront">?</div>
+          </div>
+          <div class="qmark">Question</div>
+          <div class="qtext" id="qtext">Loading…</div>
+          <div class="hint">Tap to reveal the answer</div>
+        </div>
+        <div class="face face-back">
+          <div class="badge-row">
+            <span class="topic-tag" id="tagBack">Key Terms</span>
+            <div class="seal" id="sealBack">✓</div>
+          </div>
+          <div class="amark">Answer</div>
+          <div class="atext" id="atext">Loading…</div>
+          <div class="hint-back">Tap to flip back</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls" id="mainControls">
+      <button class="btn" id="prevBtn" aria-label="Previous card">&larr; Prev</button>
+      <button class="btn primary" id="flipBtn">Flip card</button>
+      <button class="btn" id="nextBtn" aria-label="Next card">Next &rarr;</button>
+    </div>
+    <div class="grade-row" id="gradeRow">
+      <button class="grade-btn learning" id="learningBtn">Still Learning</button>
+      <button class="grade-btn gotit" id="gotItBtn">Got It</button>
+    </div>
+    <div class="secondary-row">
+      <button class="link-btn" id="shuffleBtn">Shuffle deck</button>
+      <button class="link-btn" id="resetBtn">Reset order</button>
+    </div>
+  </div>
+
+  <div class="sr-empty" id="srEmpty" style="display:none;">
+    <h3>All caught up</h3>
+    <p>No cards are due for review right now.<br>Come back later, or turn off Spaced Repetition to browse the full deck.</p>
+  </div>
+
+  <footer>Aristotelian Virtue Ethics &middot; Moral Philosophy &middot; Godalming College</footer>
+
+<script>
+const TOPICS = {
+  terms: { label: "Key Terms", color: "#1B1F3B" },
+  core:  { label: "Core Knowledge", color: "#C9A227" },
+};
+
+const CARDS = [
+  { t:"terms", q:"What is meant by 'Eudaimonia'?", a:"Flourishing; living well and doing well; the human final end." },
+  { t:"terms", q:"What is meant by 'Telos'?", a:"Final end or purpose." },
+  { t:"terms", q:"What is meant by 'Ergon'?", a:"Function: a thing's characteristic activity." },
+  { t:"terms", q:"What is meant by 'Arete'?", a:"Virtue: a quality enabling a thing to perform its function well." },
+  { t:"terms", q:"What is meant by 'Doctrine of the mean'?", a:"Each moral virtue lies between a vice of excess and a vice of deficiency." },
+  { t:"terms", q:"What is meant by 'Phronesis'?", a:"Practical wisdom: the ability to deliberate well about how to act." },
+  { t:"terms", q:"What is meant by 'Habituation'?", a:"Developing virtue by repeated practice until it becomes a disposition." },
+  { t:"core", q:"What does Aristotle mean by a ‘non-voluntary’ action?", a:"A non voluntary action is one which arises from ignorance: The agent lacks knowledge of what it is she is doing or what its effects will be. (The ‘epistemic’ condition.) But once they are aware of the facts they have no regret and do not ask for forgiveness. A person is morally blameworthy for a non-voluntary action" },
+  { t:"core", q:"What does Aristotle mean by a ‘voluntary’ action?", a:"A voluntary action must: 1) Be knowingly/willingly caused by the person. (ie not from compulsion or ignorance) 2) Be done by a person who is aware of the relevant facts." },
+  { t:"core", q:"What does Aristotle mean by an ‘involuntary’ action?", a:"According to Aristotle, a person is not blameworthy of an involuntary action, it has either of the following features:  Externally forced: It does not originate in the agent ie it is not under the agent’s control whether to perform that action. (The ‘control’ condition.) OR Ignorance: The agent lacks knowledge of what it is she is doing or what its effects will be. (The ‘epistemic’ condition.)" },
+  { t:"core", q:"What is ‘The good’ for humans according to Aristotle?", a:"The good' for human beings, according to Aristotle is eudaimonia, which translates to 'flourishing' or 'living well and doing well'. It is the ‘final end’ for human beings." },
+  { t:"core", q:"What is a virtue?", a:"The virtues of something are those characteristics that enable it to perform its function well and so, in us, they are those intellectual/moral qualities that enable us to achieve eudaimonia: a life of reason (in accordance with virtue). Virtue is a mean between two extremes, excess and deficiency:" },
+  { t:"core", q:"What is eudaimonia?", a:"The good' for human beings, according to Aristotle is eudaimonia, which translates to 'flourishing' or 'living well and doing well'. It is the ‘final end’ for human beings." },
+  { t:"core", q:"What is the ‘final end’ of human action, according to Aristotle?", a:"The good' for human beings, according to Aristotle is eudaimonia, which translates to 'flourishing' or 'living well and doing well'. It is the ‘final end’ for human beings." },
+  { t:"core", q:"What is the distinction between a virtue and a vice?", a:"Virtue is a mean between two extremes, excess and deficiency: when we choose (or feel) appropriately/virtuously then we are avoiding vices of excess and deficiency. Moral virtues involve both “passion and action” and hence it is matter of both feeling and acting appropriately about certain situations/events." },
+  { t:"core", q:"What is the distinction between an ‘involuntary’ and a ‘non-voluntary’ action?", a:"Both involuntary and non voluntary actions can involve the agent lacking knowledge of what it is she is doing or what its effects will be. (The ‘epistemic’ condition.) The difference is in an involuntary action the person is sorry and asks for forgiveness, in a non-voluntary action the person is not sorry. A person is morally blameworthy for a non-voluntary action, but not blameworthy for an involuntary action." },
+  { t:"core", q:"What is the distinction between Eudaimonia and pleasure?", a:"Eudaimonia,  translates to 'flourishing' or 'living well and doing well'. It is the ultimate good for human beings, according to Aristotle. Pleasure on the other hand is not the ultimate good as it can be improved upon by adding another good, for example wisdom." },
+  { t:"core", q:"Explain Aristotle’s account of ‘the good’ for human beings", a:"For Aristotle, the good for humans is eudaimonia: flourishing, or living well and doing well. It is the final end (telos): the thing desired for its own sake, at which all other ends (wealth, pleasure, honour) aim. It is complete and cannot be improved by adding anything to it, unlike pleasure. It is objective, because it belongs to us as human beings, not something we choose. Given the function argument, it is an activity of the soul in accordance with reason and virtue, over a complete life, with adequate external goods." },
+  { t:"core", q:"Explain Aristotle’s account of moral responsibility", a:"We are morally responsible (praised or blamed) only for voluntary actions. An action is voluntary if it originates in the agent (the control condition) and the agent knows what they are doing (the knowledge condition). An involuntary action is either forced by something external or done from ignorance that the agent later regrets; it is not blameworthy. A non-voluntary action is done from ignorance but the agent does not regret it afterwards, which reveals their character. Actions done under duress are mixed but count as voluntary." },
+  { t:"core", q:"Explain Aristotle’s account of the role of education/habituation in the development of a moral character.", a:"We are not born virtuous; we have a natural capacity for virtue that is developed by habituation. We become just by doing just acts and brave by doing brave acts, practising until acting virtuously becomes a settled disposition. This requires good upbringing, teachers and role models to imitate, and reflection on our actions. Over time we also develop practical wisdom, so that we come to act virtuously knowingly, by choice, for its own sake, and from a stable character." },
+  { t:"core", q:"Explain Aristotle’s account of virtue.", a:"A virtue (arete) is a quality that enables a thing to perform its function well: a sharp knife cuts well. Human virtues are character traits (dispositions) to feel and act in the right way, which help us reason well and so flourish. Moral virtues are means between two vices, one of excess and one of deficiency, e.g. courage between rashness and cowardice. They are acquired by habituation and exercised with practical wisdom. Intellectual virtues (e.g. practical and theoretical wisdom) are developed through teaching." },
+  { t:"core", q:"Explain Aristotle’s doctrine of the mean", a:"The doctrine of the mean holds that each moral virtue is a disposition to feel and act in a way that lies between two vices: a vice of excess and a vice of deficiency. Courage lies between rashness and cowardice; generosity between extravagance and stinginess; good humour between absurdity and humourlessness. The mean is relative to us and the situation, not an arithmetic midpoint: the right feeling, at the right time, towards the right people, for the right reason and in the right way. Practical wisdom identifies it." },
+  { t:"core", q:"Explain how Aristotle views the relationship between function and pleasure", a:"Aristotle denies that pleasure is the human good. Our function is our characteristic activity, and pleasure, like growth and sensation, is shared with animals, so it cannot be our distinctive function, which is reasoning. Pleasure can also be improved by adding other goods (being wise and pleased is better than being pleased), so it is not the final end, and some pleasures come from immoral acts. However, pleasure is not bad: it accompanies and completes activities performed well, so the virtuous person takes pleasure in acting virtuously." },
+  { t:"core", q:"Explain how Aristotle views the relationship between virtues and function", a:"The function (ergon) of a thing is its characteristic activity, and a thing is good when it performs its function well; virtues are the qualities that enable it to do so (a knife's sharpness). The human function is to be guided by reason. Human virtues are therefore the character traits that enable us to reason and act well, guided by practical wisdom. By performing our function excellently we fulfil our final end, eudaimonia. So virtue is defined by reference to function." },
+  { t:"core", q:"Explain the analogy drawn between virtues and skills within Aristotelian ethics", a:"Aristotle compares acquiring virtue to acquiring a skill. We become builders by building and lyre-players by playing the lyre; likewise we become just by doing just acts. Both require practice, guidance from experts and gradual improvement until the activity comes naturally. Both involve sensitivity to particular situations rather than rigid rules. But virtue differs: a skilled person can deliberately make a mistake and remain skilled, whereas virtue requires acting from a settled character, knowingly, and choosing the act for its own sake." },
+  { t:"core", q:"Explain the importance of feelings in Aristotle’s virtue ethics", a:"Moral virtues concern both actions and feelings (passions). Because we have a sensitive part of the soul, emotions such as fear, anger and pity are part of being human. Virtue involves feeling these to the right degree, at the right time, towards the right people, for the right reasons: e.g. feeling appropriate anger at injustice but not flying into rage. The virtuous person not only acts rightly but feels rightly, and takes pleasure in acting well; the merely continent person acts rightly while their feelings pull the other way." },
+  { t:"core", q:"Explain the issue of circularity involved in Aristotle’s definition of ‘virtuous acts’.", a:"Aristotle defines a virtuous act as the act that a virtuous person would do in the circumstances. But how do we identify a virtuous person? As someone who performs virtuous acts. This seems circular: each term is defined by the other, so neither definition gives us independent guidance about what to do. A reply is that the virtuous person is also defined by having traits that enable flourishing and by practical wisdom, so the circle is broken by the independent notion of eudaimonia." },
+  { t:"core", q:"Explain the issue of circularity involved in Aristotle’s definition of ‘virtuous persons.", a:"A virtuous person is someone who reliably does virtuous acts from a settled disposition. But a virtuous act is defined as what a virtuous person would do. Defining the person in terms of the acts and the acts in terms of the person is circular, giving no independent way of identifying either. Defenders argue the circularity is not vicious, because virtues are defined independently through the function argument and eudaimonia: traits that enable a human to flourish." },
+  { t:"core", q:"Explain the issue of whether Aristotelian virtue ethics can give sufficiently clear guidance about how to act", a:"Virtue ethics tells us to do what a virtuous person would do, and to hit the mean, but it gives no rules. In a hard case (e.g. whether to lie to protect someone, or end a life) it is unclear what the virtuous person would do, or where the mean lies, especially for someone who is not yet practically wise. So it may fail to guide action. Defenders reply that ethics is not an exact science; practical wisdom responds to particulars better than rules, and we can follow role models' examples." },
+  { t:"core", q:"Explain the issue that Aristotelian virtue ethics is too focused on the good for the individual", a:"Virtue ethics is agent-centred: it starts from what is good for me, my flourishing. Virtues are justified as traits that help the individual flourish. But morality seems to be about how we treat others; acting for someone else's sake should not be justified by its benefit to me. So virtue ethics may seem egoistic, or may fail to explain why the moral good and the individual's good coincide. Aristotle replies that humans are social animals: flourishing includes friendship and justice, so the individual's good includes others' good." },
+  { t:"core", q:"Explain the issue that not all virtues contribute to Eudaimonia", a:"Aristotle defines a virtue as a trait that contributes to eudaimonia. But some traits we regard as virtues may not help their possessor flourish, e.g. great honesty or courage may lead to suffering, persecution or death (a whistle-blower). Conversely, some traits that help a person flourish, such as ruthlessness, are not virtues. So there may be no necessary link between virtue and flourishing, undermining the definition of virtue through eudaimonia." },
+  { t:"core", q:"Explain why Aristotelian virtue ethics has an issue with clashing/competing virtues", a:"Virtues can seem to conflict in a particular situation: honesty may require telling a friend a hurtful truth while kindness or loyalty suggests not doing so; justice may conflict with mercy. Virtue ethics gives no ranking of virtues or rules to settle such clashes, so it seems unable to tell us what to do. Aristotle could reply that practical wisdom weighs the virtues in context, and that properly understood (the unity of the virtues) the truly virtuous act does not involve vice." },
+  { t:"core", q:"Outline Aristotle’s function argument.", a:"P1: The function of a thing is its characteristic activity, and a good thing is one that performs its function well. P2: Living, growth, reproduction, perception and pleasure are shared with plants and animals, so they are not the human function. P3: Being guided by reason is distinctive of human beings. C1: So the human function is to live a life guided by reason. P4: A good human performs this function well, i.e. in accordance with virtue. C2: So the good for humans (eudaimonia) is rational activity in accordance with virtue, over a complete life." },
+];
+
+let order = CARDS.map((_, i) => i);
+let current = 0;
+let activeTopic = "all";
+let flipped = false;
+
+// --- Storage wrapper: window.storage only exists inside Claude's interface.
+// Falls back to localStorage when opened as a standalone file. ---
+const DECK_ID = "virtue_ethics";
+const AppStorage = {
+  async set(key, value) {
+    if (window.storage && typeof window.storage.set === 'function') {
+      try { return await window.storage.set(key, value, false); } catch (e) { /* fall through */ }
+    }
+    localStorage.setItem('4ps_flash_' + key, value);
+    return true;
+  },
+  async get(key) {
+    if (window.storage && typeof window.storage.get === 'function') {
+      try { const r = await window.storage.get(key, false); if (r) return r; } catch (e) { /* fall through */ }
+    }
+    const v = localStorage.getItem('4ps_flash_' + key);
+    return v !== null ? { value: v } : null;
+  },
+};
+
+// --- Spaced repetition: simple Leitner-style boxes with increasing intervals ---
+const SR_INTERVALS_DAYS = [0, 1, 3, 7, 14, 30]; // box 0 = due immediately, box 5 = mastered
+let srEnabled = false;
+let srState = {}; // { [cardIndex]: { box: 0-5, due: <timestamp> } }
+
+function srKey(idx) { return `${DECK_ID}_card_${idx}`; }
+
+async function loadSrState() {
+  for (let i = 0; i < CARDS.length; i++) {
+    try {
+      const r = await AppStorage.get(srKey(i));
+      if (r && r.value) srState[i] = JSON.parse(r.value);
+    } catch (e) { /* not yet reviewed */ }
+  }
+}
+
+function saveSrCard(idx) {
+  AppStorage.set(srKey(idx), JSON.stringify(srState[idx]));
+}
+
+function isDue(idx) {
+  const s = srState[idx];
+  if (!s) return true; // never reviewed = due now
+  return Date.now() >= s.due;
+}
+
+function dueIndices() {
+  return order.filter(i => (activeTopic === "all" || CARDS[i].t === activeTopic) && isDue(i));
+}
+
+function gradeCard(idx, gotIt) {
+  const s = srState[idx] || { box: 0, due: Date.now() };
+  s.box = gotIt ? Math.min(s.box + 1, SR_INTERVALS_DAYS.length - 1) : 0;
+  s.due = Date.now() + SR_INTERVALS_DAYS[s.box] * 86400000;
+  srState[idx] = s;
+  saveSrCard(idx);
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  current = 0;
+  render();
+}
+
+const cardEl = document.getElementById('card');
+const qtext = document.getElementById('qtext');
+const atext = document.getElementById('atext');
+const tagFront = document.getElementById('tagFront');
+const tagBack = document.getElementById('tagBack');
+const sealFront = document.getElementById('sealFront');
+const sealBack = document.getElementById('sealBack');
+const progressLabel = document.getElementById('progressLabel');
+const progressFill = document.getElementById('progressFill');
+const topicLabel = document.getElementById('topicLabel');
+const filtersEl = document.getElementById('filters');
+
+function visibleIndices() {
+  if (srEnabled) return dueIndices();
+  return order.filter(i => activeTopic === "all" || CARDS[i].t === activeTopic);
+}
+
+function buildFilters() {
+  const allChip = document.createElement('button');
+  allChip.className = 'chip active';
+  allChip.innerHTML = '<span class="dot" style="background:#C9A227"></span> All topics';
+  allChip.onclick = () => setTopic('all', allChip);
+  filtersEl.appendChild(allChip);
+
+  Object.entries(TOPICS).forEach(([key, val]) => {
+    const chip = document.createElement('button');
+    chip.className = 'chip';
+    chip.style.color = val.color === "#2A2A2E" ? "#D9DCEE" : val.color;
+    chip.innerHTML = `<span class="dot" style="background:${val.color}"></span> ${val.label}`;
+    chip.onclick = () => setTopic(key, chip);
+    filtersEl.appendChild(chip);
+  });
+}
+
+function setTopic(key, chipEl) {
+  activeTopic = key;
+  document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+  chipEl.classList.add('active');
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+
+function render() {
+  const vis = visibleIndices();
+  const stage = document.querySelector('.stage');
+  const srEmpty = document.getElementById('srEmpty');
+
+  if (srEnabled && vis.length === 0) {
+    stage.style.display = 'none';
+    srEmpty.style.display = 'block';
+    return;
+  }
+  stage.style.display = '';
+  srEmpty.style.display = 'none';
+  if (vis.length === 0) return;
+
+  const idx = vis[current];
+  const card = CARDS[idx];
+  const topic = TOPICS[card.t];
+
+  qtext.textContent = card.q;
+  atext.textContent = card.a;
+  tagFront.textContent = topic.label;
+  tagBack.textContent = topic.label;
+  tagFront.style.background = topic.color;
+  tagBack.style.background = topic.color;
+  sealFront.style.background = topic.color;
+  sealBack.style.background = topic.color;
+
+  if (srEnabled) {
+    progressLabel.textContent = `${vis.length} due`;
+    progressFill.style.width = `${flipped ? 100 : 0}%`;
+  } else {
+    progressLabel.textContent = `${current + 1} / ${vis.length}`;
+    progressFill.style.width = `${((current + 1) / vis.length) * 100}%`;
+  }
+  topicLabel.textContent = activeTopic === "all" ? "All topics" : topic.label;
+
+  document.getElementById('prevBtn').disabled = current === 0;
+  document.getElementById('nextBtn').disabled = current === vis.length - 1;
+
+  const gradeRow = document.getElementById('gradeRow');
+  const mainControls = document.getElementById('mainControls');
+  if (srEnabled) {
+    gradeRow.classList.toggle('show', flipped);
+    mainControls.style.display = flipped ? 'none' : 'flex';
+  } else {
+    gradeRow.classList.remove('show');
+    mainControls.style.display = 'flex';
+  }
+}
+
+function flip() {
+  flipped = !flipped;
+  cardEl.classList.toggle('flipped', flipped);
+  if (srEnabled) render();
+}
+
+function next() {
+  const vis = visibleIndices();
+  if (current < vis.length - 1) {
+    current++;
+    flipped = false;
+    cardEl.classList.remove('flipped');
+    render();
+  }
+}
+function prev() {
+  if (current > 0) {
+    current--;
+    flipped = false;
+    cardEl.classList.remove('flipped');
+    render();
+  }
+}
+function shuffle() {
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+function resetOrder() {
+  order = CARDS.map((_, i) => i);
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+}
+
+cardEl.addEventListener('click', flip);
+document.getElementById('flipBtn').addEventListener('click', flip);
+document.getElementById('nextBtn').addEventListener('click', next);
+document.getElementById('prevBtn').addEventListener('click', prev);
+document.getElementById('shuffleBtn').addEventListener('click', shuffle);
+document.getElementById('resetBtn').addEventListener('click', resetOrder);
+
+document.addEventListener('keydown', (e) => {
+  if (e.code === 'Space') { e.preventDefault(); flip(); }
+  if (e.code === 'ArrowRight') next();
+  if (e.code === 'ArrowLeft') prev();
+});
+
+document.getElementById('srToggle').addEventListener('click', () => {
+  srEnabled = !srEnabled;
+  document.getElementById('srToggle').classList.toggle('on', srEnabled);
+  document.getElementById('srStatus').textContent = srEnabled ? 'Reviewing due cards only' : '';
+  document.getElementById('filters').style.display = srEnabled ? 'none' : 'flex';
+  current = 0;
+  flipped = false;
+  cardEl.classList.remove('flipped');
+  render();
+});
+
+document.getElementById('learningBtn').addEventListener('click', () => {
+  const vis = visibleIndices();
+  gradeCard(vis[current], false);
+});
+document.getElementById('gotItBtn').addEventListener('click', () => {
+  const vis = visibleIndices();
+  gradeCard(vis[current], true);
+});
+
+buildFilters();
+loadSrState().then(render);
+</script>
+</body>
+</html>
