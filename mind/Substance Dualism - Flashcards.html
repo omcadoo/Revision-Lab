@@ -164,6 +164,34 @@
   .sr-empty h3{ font-family:'Cambria',serif; font-size:20px; margin-bottom:8px; color:#FFFFFF; }
   .sr-empty p{ font-size:13.5px; color:#A9AFCB; line-height:1.5; }
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap"><style id="rl-forest">
+:root{--navy:#163c31;--navy-deep:#0f2c23;--gold:#d6f568;--gold-lt:#cde78a;--wine:#a0583f;--teal:#2f6b55;--forest:#2f6b55;--ivory:#f4f3ec;--paper:#fffefa;--line:#dfe3da;--grey:#748078}
+body{background:#163c31;background-image:radial-gradient(ellipse at 78% 18%,rgba(201,234,126,.14),transparent 42%),repeating-linear-gradient(0deg,transparent 0 39px,rgba(242,255,224,.035) 40px),repeating-linear-gradient(90deg,transparent 0 39px,rgba(242,255,224,.035) 40px);font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+.eyebrow{font:500 10px "DM Mono",ui-monospace,monospace;letter-spacing:.19em;color:#b5c6b8}
+h1{font-family:"Inter",system-ui,sans-serif;letter-spacing:-.04em}
+.subtitle{color:#aec0b1;font-style:normal}
+.chip{font:500 11.5px "DM Mono",ui-monospace,monospace;color:#d7e5cd;border-color:rgba(220,239,197,.25)}
+.chip.active{color:#163c31}
+.progress-row{color:#aec0b1;font-family:"DM Mono",ui-monospace,monospace;font-size:11px}
+.face{border-radius:16px;box-shadow:0 22px 50px rgba(0,0,0,.3)}
+.face-back{background:#0f2c23;border-color:rgba(220,239,197,.12)}
+.qmark,.amark{font:500 10.5px "DM Mono",ui-monospace,monospace;letter-spacing:.14em}
+.qtext{font-family:"Inter",system-ui,sans-serif;font-weight:600;letter-spacing:-.02em;color:#172620}
+.atext{font-family:"Inter",system-ui,sans-serif;color:#e8f0d8}
+.hint{color:#89958b}.hint-back{color:#9fb3a3}
+.btn,.grade-btn,.link-btn{font-family:"Inter",system-ui,sans-serif}
+.btn{border-radius:8px;color:#e8f0d8;border-color:rgba(220,239,197,.25)}
+.btn.primary{color:#163c31}.btn.primary:hover{background:#e4fb8f}
+.link-btn,.sr-status,.sr-empty p{color:#aec0b1}
+.sr-toggle-label,.sr-empty{color:#d7e5cd}
+.sr-empty h3,.seal{font-family:"Inter",system-ui,sans-serif}
+.grade-btn{border-radius:8px}
+.grade-btn.learning{background:rgba(219,120,92,.22);color:#f6d2c6;border-color:rgba(219,120,92,.5)}
+.grade-btn.learning:hover{background:rgba(219,120,92,.36)}
+.grade-btn.gotit{background:rgba(214,245,104,.14);color:#e4f7a8;border-color:rgba(214,245,104,.45)}
+.grade-btn.gotit:hover{background:rgba(214,245,104,.24)}
+footer{color:#89a08f;font-family:"DM Mono",ui-monospace,monospace}.topic-tag,.seal{color:#0f2c23}
+</style>
 </head>
 <body>
 
@@ -235,11 +263,11 @@
 
 <script>
 const TOPICS = {
-  terms:    { label: "Key Terms",     color: "#1B1F3B" },
-  indivisibility: { label: "Indivisibility", color: "#7A2E3B" },
-  conceivability: { label: "Conceivability", color: "#2F6F6B" },
-  interaction: { label: "Interaction & Other Minds", color: "#3E6B4F" },
-  exam:     { label: "Exam Practice", color: "#2A2A2E" },
+  terms:    { label: "Key Terms",     color: "#7FA88E" },
+  indivisibility: { label: "Indivisibility", color: "#C77A5E" },
+  conceivability: { label: "Conceivability", color: "#5FA39A" },
+  interaction: { label: "Interaction & Other Minds", color: "#8DB36A" },
+  exam:     { label: "Exam Practice", color: "#9AA89D" },
 };
 
 const CARDS = [
@@ -382,14 +410,14 @@ function visibleIndices() {
 function buildFilters() {
   const allChip = document.createElement('button');
   allChip.className = 'chip active';
-  allChip.innerHTML = '<span class="dot" style="background:#C9A227"></span> All topics';
+  allChip.innerHTML = '<span class="dot" style="background:#D6F568"></span> All topics';
   allChip.onclick = () => setTopic('all', allChip);
   filtersEl.appendChild(allChip);
 
   Object.entries(TOPICS).forEach(([key, val]) => {
     const chip = document.createElement('button');
     chip.className = 'chip';
-    chip.style.color = val.color === "#2A2A2E" ? "#D9DCEE" : val.color;
+    chip.style.color = val.color;
     chip.innerHTML = `<span class="dot" style="background:${val.color}"></span> ${val.label}`;
     chip.onclick = () => setTopic(key, chip);
     filtersEl.appendChild(chip);
