@@ -8,6 +8,8 @@ main:
     url: /trial/god/
   - title: "Mind"
     url: /trial/mind/
+  - title: "All resources"
+    url: /lab/
   - title: "Open the app"
     url: https://omcadoo.github.io/Revision-Lab/
 

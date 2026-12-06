@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-<script>try{document.documentElement.dataset.theme="b"}catch(e){document.documentElement.dataset.theme="b"}</script>
+<script>try{document.documentElement.dataset.theme="b";document.documentElement.dataset.skin="lab"}catch(e){document.documentElement.dataset.theme="b"}</script>
 <meta charset="utf-8">
-<meta name="theme-color" content="#faf9f6">
+<meta name="theme-color" content="#fbfbf9">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Revision Lab</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&family=Inter+Tight:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&family=Inter+Tight:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 <style>
 /* VOICE calm, intelligent, confident: a study instrument, never a toy
    IDEA a quiet lab notebook: the course laid out precisely, colour only where it means something
@@ -531,7 +531,105 @@ html[data-theme=a] table.libt tbody th{background:var(--surface);color:#111;font
 html[data-theme=a] table.libt tbody th .mono{font-family:var(--monof)}
 .cwgrid{gap:1px!important;background:#111!important;border:3px solid #111!important;border-radius:0!important;padding:0!important}.cwgrid .b{background:#111!important;border-radius:0!important}.cwcell{border-radius:0!important;box-shadow:none!important;background:#fff}.cwcell .no{font-size:9px;line-height:1;top:2px;left:2px}.cwcell input{border-radius:0!important}
 .crumbs{font-size:13px;margin:4px 0 2px;opacity:.8}.restitle{margin:2px 0 10px}.revnav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}.revl{display:inline-block;border:1px solid currentColor;padding:4px 9px;font:500 12.5px/1.3 var(--sans);text-decoration:none;color:inherit;background:transparent}.revl:hover,.revl:focus-visible{text-decoration:underline}.revl.on{background:#1B1F3B;color:#fff;border-color:#1B1F3B}.revcell{min-width:260px}.revcell .revl{margin:2px 3px 2px 0;font-size:11.5px;padding:3px 7px}
-html[data-theme] nav.revnav a.revl{display:inline-block;width:auto;margin:0;padding:6px 12px;border:1px solid var(--line2);border-radius:999px;background:var(--panelc);color:var(--ink);font:500 13px/1.3 var(--sans);text-decoration:none}html[data-theme] nav.revnav a.revl:hover{border-color:var(--accent);color:var(--accent)}html[data-theme] nav.revnav a.revl.on{background:var(--accent);border-color:var(--accent);color:#fff}html[data-theme] nav.revnav{display:flex;flex-direction:row;flex-wrap:wrap;align-items:flex-start;width:auto;gap:8px;margin:6px 0 18px}</style>
+html[data-theme] nav.revnav a.revl{display:inline-block;width:auto;margin:0;padding:6px 12px;border:1px solid var(--line2);border-radius:999px;background:var(--panelc);color:var(--ink);font:500 13px/1.3 var(--sans);text-decoration:none}html[data-theme] nav.revnav a.revl:hover{border-color:var(--accent);color:var(--accent)}html[data-theme] nav.revnav a.revl.on{background:var(--accent);border-color:var(--accent);color:#fff}html[data-theme] nav.revnav{display:flex;flex-direction:row;flex-wrap:wrap;align-items:flex-start;width:auto;gap:8px;margin:6px 0 18px}
+/* ===================== LAB SKIN (matches /lab/) ===================== */
+html[data-theme][data-skin=lab]{--bg:#fbfbf9;--surface:#f4f4f1;--panelc:#fff;--ink:#0e1116;--mute:#5f6670;--soft:#8b919a;--line:#e6e6e1;--line2:#d6d6cf;--accent:#0e1116;--accentH:#2a2f38;--accentT:#eef0f3;--rad:999px;--radP:14px;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--disp:"Inter Tight","Inter",system-ui,sans-serif;--monof:"JetBrains Mono",ui-monospace,Consolas,monospace;--phil:#0e1116;--psych:#2f7d6d}
+html[data-theme][data-skin=lab] body{font-size:14.5px;letter-spacing:0;position:relative;font-feature-settings:"ss01","cv11"}
+html[data-theme][data-skin=lab] body::before{content:"";position:absolute;left:0;right:0;top:0;height:680px;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:32px 32px;-webkit-mask-image:linear-gradient(#000,transparent);mask-image:linear-gradient(#000,transparent);opacity:.75;pointer-events:none;z-index:0}
+html[data-theme][data-skin=lab] h1,html[data-theme][data-skin=lab] h2,html[data-theme][data-skin=lab] h3{font-family:var(--disp);letter-spacing:-.03em}
+html[data-theme][data-skin=lab] h2{font-size:30px;letter-spacing:-.04em}
+html[data-theme][data-skin=lab] a{color:var(--ink)}
+/* top bar */
+html[data-theme][data-skin=lab] .top{position:sticky;inset:auto;top:0;width:auto;min-height:64px;display:flex;flex-direction:row;align-items:center;gap:28px;padding:0 max(24px,calc((100vw - 1240px)/2 + 40px));background:rgba(251,251,249,.86);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border-right:0;border-bottom:1px solid var(--line);overflow:visible;z-index:30}
+html[data-theme][data-skin=lab] .toprow{display:contents}
+html[data-theme][data-skin=lab] .brand{order:0;padding:0;gap:12px}
+html[data-theme][data-skin=lab] .toprow h1{font:600 16px var(--disp);letter-spacing:-.02em}
+html[data-theme][data-skin=lab] .toprow p{display:none}
+html[data-theme][data-skin=lab] .logo{width:32px;height:38px;border-radius:5px;background:var(--ink);place-items:end start;padding:0 0 5px 5px;font:600 15px/1 var(--disp)}
+html[data-theme][data-skin=lab] .logo::after{display:none}
+html[data-theme][data-skin=lab] .logo small{top:4px;left:5px;font:500 7px/1 var(--monof)}
+html[data-theme][data-skin=lab] nav#nav{order:1;flex-direction:row;flex:1;gap:22px;overflow-x:auto;scrollbar-width:none;padding:0;margin:0}
+html[data-theme][data-skin=lab] nav#nav::-webkit-scrollbar{display:none}
+html[data-theme][data-skin=lab] nav#nav a{flex:0 0 auto;padding:22px 0 20px;border-radius:0;background:none;color:var(--mute);font:400 13.5px var(--sans);box-shadow:none}
+html[data-theme][data-skin=lab] nav#nav a::before{display:none}
+html[data-theme][data-skin=lab] nav#nav a:hover{color:var(--ink);background:none}
+html[data-theme][data-skin=lab] nav#nav a[aria-current=page]{color:var(--ink);font-weight:500;background:none;box-shadow:inset 0 -2px 0 var(--ink)}
+html[data-theme][data-skin=lab] .count{order:2;flex-direction:row;border:0;background:none;padding:0;gap:16px;margin:0}
+html[data-theme][data-skin=lab] .chip{border:0;padding:0;gap:5px;font:400 11px var(--monof);color:var(--soft);white-space:nowrap}
+html[data-theme][data-skin=lab] .chip b{order:0;font:500 13px var(--monof);color:var(--ink)}
+html[data-theme][data-skin=lab] .labres{order:3;font:500 13px var(--sans);background:var(--ink);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+html[data-theme][data-skin=lab] .labres:hover{background:#2a2f38}
+/* page */
+html[data-theme][data-skin=lab] main,html[data-theme][data-skin=lab] .foot{margin-left:auto;margin-right:auto;max-width:1240px;padding-left:40px;padding-right:40px;position:relative;z-index:1}
+html[data-theme][data-skin=lab] main{padding-top:48px}
+html[data-theme][data-skin=lab] .foot{font:400 12px var(--monof)}
+html[data-theme][data-skin=lab] button{border-radius:999px;font:500 13.5px var(--sans);padding:8px 16px}
+html[data-theme][data-skin=lab] :is(.mode,.conf,.cwclues,.libslots,.opts) button,html[data-theme][data-skin=lab] button:is(.tp,.opt,.cwcell){border-radius:12px;font-weight:400}
+html[data-theme][data-skin=lab] .tgrid button.tp{border-radius:0}
+html[data-theme][data-skin=lab] .mode button b,html[data-theme][data-skin=lab] .mode button strong{font-weight:600}
+html[data-theme][data-skin=lab] textarea{border-radius:12px}
+html[data-theme][data-skin=lab] button.p{background:var(--ink);border-color:var(--ink);color:#fff}
+html[data-theme][data-skin=lab] button.p:hover{background:#2a2f38;border-color:#2a2f38}
+html[data-theme][data-skin=lab] .links button{border-radius:0;padding:0;min-height:24px;color:var(--ink);font-weight:500;text-decoration:underline;text-decoration-color:var(--line2);text-underline-offset:4px}
+html[data-theme][data-skin=lab] .links button:hover{text-decoration-color:var(--ink)}
+html[data-theme][data-skin=lab] .panel,html[data-theme][data-skin=lab] .paper,html[data-theme][data-skin=lab] .res,html[data-theme][data-skin=lab] .card,html[data-theme][data-skin=lab] .nextcard{border-radius:14px;border-color:var(--line);box-shadow:none}
+html[data-theme][data-skin=lab] .tgrid{border-radius:14px}
+html[data-theme][data-skin=lab] .tp[aria-pressed=true]{background:#f1f1ec}
+html[data-theme][data-skin=lab] .tgrid .tp::after{color:var(--soft)}
+html[data-theme][data-skin=lab] .subjtitle h2{font-size:26px}
+html[data-theme][data-skin=lab] .shelfhead h3{font:600 15px var(--disp);letter-spacing:-.02em}
+html[data-theme][data-skin=lab] th{font-family:var(--monof);font-weight:500;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+html[data-theme][data-skin=lab] tbody th{font:500 13px/1.35 var(--sans);text-transform:none;letter-spacing:0;color:var(--ink)}
+html[data-theme][data-skin=lab] .kpi b{font-family:var(--disp);letter-spacing:-.03em}
+/* hero */
+html[data-theme][data-skin=lab] .hero{border-radius:18px;padding:44px 48px;gap:48px;border-color:var(--line);box-shadow:0 40px 80px -50px rgba(14,17,22,.35)}
+html[data-theme][data-skin=lab] .hero .eyebrow{font:500 11.5px var(--monof);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:14px}
+html[data-theme][data-skin=lab] .hero .eyebrow .serif{font:inherit!important;color:var(--ink)!important}
+html[data-theme][data-skin=lab] .hero h2{font:600 clamp(32px,4vw,50px)/1.02 var(--disp);letter-spacing:-.045em;margin-bottom:16px}
+/* materials as plain links */
+html[data-theme][data-skin=lab] .tlchips{display:block;margin-top:26px;padding-top:16px;border-top:1px solid var(--line);columns:2 250px;column-gap:32px}
+html[data-theme][data-skin=lab] .tlchips>span{display:block;font:500 11px var(--monof);letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin:0 0 8px;column-span:all}
+html[data-theme][data-skin=lab] .lki{display:flex;margin:0;padding:3px 0;break-inside:avoid}
+html[data-theme][data-skin=lab] .lk{display:inline;border:0;padding:0;background:none;color:var(--ink);font:400 14px/1.45 var(--sans);text-transform:none!important;letter-spacing:0!important;text-decoration:none}
+html[data-theme][data-skin=lab] .lk *{text-transform:none!important;letter-spacing:0}
+html[data-theme][data-skin=lab] .lk:hover{background:none;color:var(--ink)}
+html[data-theme][data-skin=lab] .lk:hover .lkt{text-decoration:underline;text-underline-offset:3px}
+html[data-theme][data-skin=lab] .lk>b{font:500 10px var(--monof)!important;color:var(--soft);margin-right:4px;text-transform:uppercase!important;letter-spacing:.04em!important;vertical-align:1px}
+html[data-theme][data-skin=lab] .lk .lvc{display:block;font-size:12px;color:var(--soft);opacity:1;text-decoration:none}
+/* elements and portraits */
+html[data-theme][data-skin=lab] .sel{border-radius:7px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+html[data-theme][data-skin=lab] .sel .s{font-family:var(--disp);letter-spacing:-.05em}
+html[data-theme][data-skin=lab] .sel .n,html[data-theme][data-skin=lab] .sel .pc{font-family:var(--monof)}
+html[data-theme][data-skin=lab] .sel.big{border-radius:12px;box-shadow:0 30px 60px -30px rgba(14,17,22,.45)}
+html[data-theme][data-skin=lab] .tart{position:relative;margin:0;width:210px}
+html[data-theme][data-skin=lab] .tart .ph{width:210px;aspect-ratio:4/5;border-radius:12px;background:#e9e9e4 center 18%/cover no-repeat;filter:grayscale(1) contrast(1.05);transition:filter .5s}
+html[data-theme][data-skin=lab] .hero:hover .tart .ph{filter:none}
+html[data-theme][data-skin=lab] .tart .sel{position:absolute;right:-18px;bottom:30px;width:72px;aspect-ratio:5/6;padding:6px 8px;border-radius:8px;display:flex;flex-direction:column;box-shadow:0 12px 26px -10px rgba(0,0,0,.5)}
+html[data-theme][data-skin=lab] .tart .sel .n{display:flex;justify-content:space-between;font-size:9px;opacity:.75}
+html[data-theme][data-skin=lab] .tart .sel .s{font-size:30px;line-height:1;margin-top:auto}
+html[data-theme][data-skin=lab] .tart .sel .nm{display:none}
+html[data-theme][data-skin=lab] .tart figcaption{margin-top:10px;font:400 11px var(--monof);color:var(--soft)}
+html[data-theme][data-skin=lab] .tart figcaption a{color:inherit;text-decoration:none}
+html[data-theme][data-skin=lab] .tart figcaption a:hover{color:var(--ink)}
+@media(max-width:1180px){html[data-theme][data-skin=lab] .count{display:none}}
+@media(max-width:900px){
+ html[data-theme][data-skin=lab] .top{flex-wrap:wrap;padding:10px 20px 0;gap:8px 16px}
+ html[data-theme][data-skin=lab] .brand{margin-right:auto}
+ html[data-theme][data-skin=lab] .count{display:none}
+ html[data-theme][data-skin=lab] nav#nav{order:4;flex:0 0 100%;gap:20px}
+ html[data-theme][data-skin=lab] nav#nav a{padding:10px 0 12px}
+ html[data-theme][data-skin=lab] main,html[data-theme][data-skin=lab] .foot{padding-left:20px;padding-right:20px}
+ html[data-theme][data-skin=lab] main{padding-top:28px}
+ html[data-theme][data-skin=lab] .hero{padding:26px 22px;gap:24px}
+}
+@media(max-width:760px){
+ html[data-theme][data-skin=lab] .hero .stage{display:block;order:-1}
+ html[data-theme][data-skin=lab] .tart,html[data-theme][data-skin=lab] .tart .ph{width:120px}
+ html[data-theme][data-skin=lab] .tart .sel{width:54px;right:-14px;bottom:26px}
+ html[data-theme][data-skin=lab] .tart .sel .s{font-size:22px}
+ html[data-theme][data-skin=lab] .hero .stage>.sel.big{display:none}
+}
+</style>
 </head>
 <body>
 <header class="top">
@@ -543,6 +641,7 @@ html[data-theme] nav.revnav a.revl{display:inline-block;width:auto;margin:0;padd
     <div class="count" id="count"></div>
   </div>
   <nav id="nav" aria-label="Revision Lab sections"></nav>
+  <a class="labres" href="lab/">All resources</a>
 </header>
 <main>
   <div id="view"></div>
@@ -744,7 +843,12 @@ function symFor(t){if(CODES[t.name])return CODES[t.name];let nm=t.name;if(nm.inc
 function topicHead(t){const i=t.name.indexOf(':');const pre=i>0?t.name.slice(0,i):'';let h=i>0?t.name.slice(i+1).trim():t.name;if(i<0&&t.name.includes('?'))h=t.name.slice(0,t.name.indexOf('?')+1);h=h.charAt(0).toUpperCase()+h.slice(1);return (pre?'<span class="pre">'+esc(pre)+'</span>':'')+'<span class="hd">'+esc(h)+'</span>'}
 function topicTile(t){const x=tstate(t.id);const v=pct(x);const r=rag(x);const st={r:'weak',a:'getting there',g:'secure',none:'not rated yet'}[r];const lab=t.name+', '+st+(v!=null?', '+v+'%':'')+(isDue(x)?', due now':'');return '<button class="tp '+r+'" data-act="topic" data-id="'+esc(t.id)+'" aria-pressed="'+(ui.topic===t.id)+'" aria-label="'+esc(lab)+'" title="'+esc(t.name)+'">'+(isDue(x)?'<span class="due" aria-hidden="true"></span>':'')+''+topicHead(t)+'<span class="meter"><i><b style="width:'+(v??0)+'%"></b></i>'+(v!=null?v+'%':'—')+'</span></button>'}
 function subjStats(k){const ts=allTopics().filter(t=>t.subj===k);const g=ts.filter(t=>rag(tstate(t.id))==='g').length;return {n:ts.length,g,p:ts.length?Math.round(g/ts.length*100):0}}
-function subjEl(k,big){const sp=SPEC[k];const s=subjStats(k);return '<div class="sel'+(big?' big':'')+'" style="--fam:'+(FAM[k]||'var(--phil)')+'" aria-hidden="true"><span class="n"><span>'+esc(sp.code)+'</span><span>'+esc(sp.board)+'</span></span><span class="s">'+esc(SUBJSYM[k]||sp.name.slice(0,2))+'</span><span class="nm">'+esc(sp.name)+'</span><span class="pc">'+s.g+'/'+s.n+' secure</span></div>'}
+const TART={'phil.0.0':[1,'Kn','Edmund_L_Gettier_III_ca_1960s_umass.jpg','Edmund Gettier'],'phil.0.1':[2,'Dr','ThomasReid.jpg','Thomas Reid'],'phil.0.2':[3,'Ir','Godfrey_Kneller_-_Portrait_of_John_Locke_%28Hermitage%29.jpg','John Locke'],'phil.0.3':[4,'Bi','John_Smibert_-_Bishop_George_Berkeley_-_Google_Art_Project_%28cropped%29.jpg','George Berkeley'],'phil.0.4':[5,'In','Plato_Silanion_Musei_Capitolini_MC1377.jpg','Plato'],'phil.0.5':[6,'Id','Christoph_Bernhard_Francke_-_Bildnis_des_Philosophen_Leibniz_%28ca._1695%29.jpg','Gottfried Wilhelm Leibniz'],'phil.0.6':[7,'Sc','Bertrand_Russell_in_1936.jpg','Bertrand Russell'],
+'phil.1.0':[8,'Ut','Jeremy_Bentham_by_Henry_William_Pickersgill.jpg','Jeremy Bentham'],'phil.1.1':[9,'Kd','Immanuel_Kant_-_Gemaelde_1.jpg','Immanuel Kant'],'phil.1.2':[10,'Ve','Aristotle_Altemps_Inv8575.jpg','Aristotle'],'phil.1.3':[11,'Ae','Peter_Singer_2017_%28cropped%29.jpg','Peter Singer'],'phil.1.5':[12,'Mr','1914_George_Edward_Moore_%28cropped%29.jpg','G. E. Moore'],'phil.1.6':[13,'Ma','David_Hume_Ramsay.jpg','David Hume'],
+'phil.2.0':[14,'Cg','Boethius.jpeg','Boethius'],'phil.2.1':[15,'On','Anselm_of_Canterbury.jpg','Anselm of Canterbury'],'phil.2.2':[16,'Te','William_Paley_by_George_Romney.jpg','William Paley'],'phil.2.3':[17,'Co','St-thomas-aquinasFXD.jpg','Thomas Aquinas'],'phil.2.4':[18,'Ev','Epikouros_BM_1843.jpg','Epicurus'],'phil.2.5':[19,'Rl','Alfred_Jules_Ayer.png','A. J. Ayer'],
+'phil.3.1':[20,'Sd','Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg','Ren\u00e9 Descartes'],'phil.3.2':[21,'Pd','David_chalmers.jpg','David Chalmers'],'phil.3.3':[22,'Bh','Ludwig_Wittgenstein_1929.jpg','Ludwig Wittgenstein'],'phil.3.4':[23,'It','Hilary_Putnam.jpg','Hilary Putnam'],'phil.3.5':[24,'Fn','Jerry_Fodor.jpg','Jerry Fodor'],'phil.3.6':[25,'Em','Patricia_Churchland%2C_2015_%28cropped%29.jpg','Patricia Churchland']};
+const TFAM=['#2D5B8A','#A23B4A','#A97C22','#2F7D6D'];
+function topicArt(t){const a=TART[t.id];if(!a)return subjEl(t.subj,true);const fam=TFAM[Number(t.id.split('.')[1])]||'var(--phil)';return '<figure class="tart"><div class="ph" style="background-image:url(\'https://commons.wikimedia.org/wiki/Special:FilePath/'+a[2]+'?width=420\')" role="img" aria-label="'+esc(a[3])+'"></div><div class="sel" style="--fam:'+fam+'" aria-hidden="true"><span class="n"><span>'+a[0]+'</span><span>7172</span></span><span class="s">'+a[1]+'</span><span class="nm">'+esc(t.name)+'</span></div><figcaption><a href="https://commons.wikimedia.org/wiki/File:'+a[2]+'" target="_blank" rel="noopener">'+esc(a[3])+'</a></figcaption></figure>'}function subjEl(k,big){const sp=SPEC[k];const s=subjStats(k);return '<div class="sel'+(big?' big':'')+'" style="--fam:'+(FAM[k]||'var(--phil)')+'" aria-hidden="true"><span class="n"><span>'+esc(sp.code)+'</span><span>'+esc(sp.board)+'</span></span><span class="s">'+esc(SUBJSYM[k]||sp.name.slice(0,2))+'</span><span class="nm">'+esc(sp.name)+'</span><span class="pc">'+s.g+'/'+s.n+' secure</span></div>'}
 function shelfNav(id){return '<span class="more"><button class="s" data-scroll="-1" data-row="'+id+'" aria-label="Scroll left">‹</button><button class="s" data-scroll="1" data-row="'+id+'" aria-label="Scroll right">›</button></span>'}
 function vHome(){
  const on=Object.keys(SPEC).filter(k=>isOn(k));
@@ -753,7 +857,7 @@ function vHome(){
  const next=interleave(priority().filter(p=>isDue(p.x))).slice(0,8);
  const sel=ui.topic&&topicById(ui.topic);const feat=sel||(next[0]&&next[0].t)||all[0];const x=tstate(feat.id);
  const facts='<p class="facts"><span><span class="dot '+rag(x)+'"></span>'+({r:'Weak',a:'Getting there',g:'Secure',none:'Not rated yet'}[rag(x)])+'</span><span>Confidence <b>'+(x.conf??'—')+'/5</b></span><span>Last score <b>'+(x.score!=null?x.score+'%':'—')+'</b></span><span>Reviewed <b>'+x.reviews.length+'×</b></span><span>Next due <b>'+(x.next&&x.next>today()?fmt(x.next):'now')+'</b></span></p>';
- const hero='<section class="hero" style="--fam:'+(FAM[feat.subj]||'var(--phil)')+';scroll-margin-top:150px" aria-label="'+(sel?'Selected spec point':'Up next')+'"><div><div class="eyebrow">'+(sel?'Selected':'<span class="serif" style="color:var(--ink);font-size:17px">Up next</span>')+' &nbsp;·&nbsp; '+esc(SPEC[feat.subj].name+' · '+feat.section)+'</div><h2>'+esc(feat.name)+'</h2>'+facts+'<div class="row"><button class="p" data-act="goQuick" data-id="'+esc(feat.id)+'">Start quick check</button><button data-act="goMake" data-id="'+esc(feat.id)+'">Make resources</button></div><div class="links">'+(libFor(feat.id)?'<button data-act="addLib" data-id="'+esc(feat.id)+'">Course library resources</button>':'')+'<button data-act="selfLog" data-id="'+esc(feat.id)+'">I revised this today</button>'+(sel?'<button data-act="topic" data-id="'+esc(feat.id)+'">Back to up next</button>':'')+'</div>'+tlChips(feat.id)+'</div><div class="stage">'+subjEl(feat.subj,true)+'</div></section>';
+ const hero='<section class="hero" style="--fam:'+(FAM[feat.subj]||'var(--phil)')+';scroll-margin-top:150px" aria-label="'+(sel?'Selected spec point':'Up next')+'"><div><div class="eyebrow">'+(sel?'Selected':'<span class="serif" style="color:var(--ink);font-size:17px">Up next</span>')+' &nbsp;·&nbsp; '+esc(SPEC[feat.subj].name+' · '+feat.section)+'</div><h2>'+esc(feat.name)+'</h2>'+facts+'<div class="row"><button class="p" data-act="goQuick" data-id="'+esc(feat.id)+'">Start quick check</button><button data-act="goMake" data-id="'+esc(feat.id)+'">Make resources</button></div><div class="links">'+(libFor(feat.id)?'<button data-act="addLib" data-id="'+esc(feat.id)+'">Course library resources</button>':'')+'<button data-act="selfLog" data-id="'+esc(feat.id)+'">I revised this today</button>'+(sel?'<button data-act="topic" data-id="'+esc(feat.id)+'">Back to up next</button>':'')+'</div>'+tlChips(feat.id)+'</div><div class="stage">'+topicArt(feat)+'</div></section>';
  const nextRow='<section class="shelf"><div class="shelfhead"><h3>Next up</h3><span class="fam">Due now, weakest first</span>'+(next.length>3?shelfNav('row-next'):'')+'</div><div class="row3d" id="row-next" style="padding-top:12px">'+(next.length?next.map(p=>'<div class="nextcard" style="--fam:'+(FAM[p.t.subj]||'var(--phil)')+'"><span class="sub">'+esc(SPEC[p.t.subj].name+' · '+p.t.section)+'</span><b>'+esc(p.t.name)+'</b><div class="row" style="margin-top:auto;padding-top:10px;gap:8px"><button class="s" data-act="goQuick" data-id="'+esc(p.t.id)+'">Quick check</button><button class="s" data-act="goMake" data-id="'+esc(p.t.id)+'">Make</button></div></div>').join(''):'<div class="nextcard"><b>Nothing due.</b><span class="note">Try a mixed quiz in Study.</span></div>')+'</div></section>';
  const legend='<div class="legend" aria-label="Key"><span><i style="background:var(--r)"></i>Weak</span><span><i style="background:var(--a)"></i>Getting there</span><span><i style="background:var(--g)"></i>Secure</span><span><i></i>Not rated</span><span><i style="background:var(--band);"></i>Due now</span></div>';
  const table=on.map(k=>{const ts=all.filter(t=>t.subj===k);const secs=[...new Set(ts.map(t=>t.section))];return '<div class="subjtitle" style="--fam:'+(FAM[k]||'var(--phil)')+'">'+subjEl(k)+'<div><h2>'+esc(SPEC[k].name)+'</h2><span class="code">'+esc(SPEC[k].board+' '+SPEC[k].code)+' · '+subjStats(k).g+' of '+subjStats(k).n+' secure</span></div></div>'+secs.map((sn,si)=>{const id='row-'+k+'-'+si;const tt=ts.filter(t=>t.section===sn);const done=tt.filter(t=>rag(tstate(t.id))==='g').length;return '<section class="shelf"><div class="shelfhead"><h3>'+esc(sn)+'</h3><span class="fam">'+esc(tt[0].paper)+' · '+done+' of '+tt.length+' secure</span>'+'</div><div class="tgrid" id="'+id+'">'+tt.map(t=>topicTile(t)).join('')+'</div></section>'}).join('')}).join('');
