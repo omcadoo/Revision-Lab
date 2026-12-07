@@ -904,23 +904,288 @@ html[data-theme][data-skin=lab] .lb-pills .lk:hover,.lb-pills .revl:hover{border
 html[data-theme][data-skin=lab] .lb-pills .lk:hover .lkt{text-decoration:none;color:var(--ink)}
 .lb-sb.lb-pills{padding-top:3px}a.btn{display:inline-flex;align-items:center;font:500 14px var(--sans);min-height:36px;padding:7px 14px;border-radius:var(--rad);border:1px solid #cfd8cd;color:#4e6257;text-decoration:none;transition:background .15s,color .15s}a.btn:hover{background:var(--panelc);color:var(--ink)}html[data-theme][data-skin=lab] .hero a.btn{color:#e8f0d8;border-color:rgba(232,246,225,.3)}html[data-theme][data-skin=lab] .hero a.btn:hover{background:rgba(255,255,255,.06);color:#fff}.hero .revdone{color:var(--acid,#d6f568)}
 .revdone{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--good,#2f6b55);padding:6px 2px}
+/* ===================== DESIGN SYSTEM LAYER (redesign, Dec 2026) =====================
+   Sits last so it wins over the older layers above. Everything reads the tokens in :root. */
+html[data-theme][data-skin=lab] body{font:400 var(--fs-base)/1.6 var(--sans);background:var(--bg);color:var(--ink);padding-bottom:var(--tabbar)}
+html[data-theme][data-skin=lab] body::before{opacity:.4;height:560px}
+html[data-theme][data-skin=lab] h1,html[data-theme][data-skin=lab] h2,html[data-theme][data-skin=lab] h3{color:var(--ink)}
+html[data-theme][data-skin=lab] a{color:var(--ink);text-decoration-color:color-mix(in srgb,currentColor 40%,transparent);text-underline-offset:3px}
+html[data-theme][data-skin=lab] a:hover{text-decoration-color:currentColor}
+html[data-theme][data-skin=lab] .sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+html[data-theme][data-skin=lab] .eyebrow,html[data-theme][data-skin=lab] .lb-kick,html[data-theme][data-skin=lab] .fc-eyebrow{font:500 var(--fs-xs)/1.3 var(--monof);letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+html[data-theme][data-skin=lab] th{font:500 var(--fs-xs) var(--monof);letter-spacing:.08em;color:var(--soft)}
+html[data-theme][data-skin=lab] .note,html[data-theme][data-skin=lab] .legend,html[data-theme][data-skin=lab] .shelfhead .fam,html[data-theme][data-skin=lab] .nextcard .sub,html[data-theme][data-skin=lab] .tp .pre{color:var(--mute)}
+html[data-theme][data-skin=lab] .tp .meter,html[data-theme][data-skin=lab] .el .meter,html[data-theme][data-skin=lab] .lb-meta,html[data-theme][data-skin=lab] .subjtitle .code,html[data-theme][data-skin=lab] .chip{font-size:var(--fs-xs)}
+html[data-theme][data-skin=lab] .tgrid .tp::after{font-size:var(--fs-xs);color:var(--soft)}
+
+/* focus: always visible, never removed */
+html[data-theme][data-skin=lab] :focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:6px}
+html[data-theme][data-skin=lab] :is(input,select,textarea):focus-visible{outline:3px solid var(--focus);outline-offset:1px;border-color:var(--focus)}
+html[data-theme][data-skin=lab] :is(.session,.hero,.fc,.intro-hero .ih-how) :focus-visible{outline-color:var(--acid)}
+
+/* ---------- top bar + brand ---------- */
+html[data-theme][data-skin=lab] .top{min-height:72px;background:var(--topbar);border-bottom:1px solid var(--line);gap:32px}
+html[data-theme][data-skin=lab] .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);border-radius:12px;margin-right:8px}
+html[data-theme][data-skin=lab] .brand .mark{width:38px;height:38px;flex:0 0 38px;display:block}
+html[data-theme][data-skin=lab] .wmw{display:flex;flex-direction:column;gap:2px;line-height:1}
+html[data-theme][data-skin=lab] .wm{font:800 18px/1 var(--brandf);letter-spacing:-.04em;color:var(--ink);white-space:nowrap}
+html[data-theme][data-skin=lab] .wm b{font-weight:800;color:var(--forest3)}
+html[data-theme][data-skin=lab] #who{font:500 var(--fs-xs)/1.2 var(--monof);letter-spacing:.06em;color:var(--soft);white-space:nowrap}
+html[data-theme][data-skin=lab] nav#nav{gap:6px;align-self:stretch;align-items:stretch}
+html[data-theme][data-skin=lab] nav#nav a{display:flex;align-items:center;gap:8px;padding:0 14px;font:500 14px var(--sans);color:var(--mute);border-radius:0;box-shadow:none;text-decoration:none;min-height:44px}
+html[data-theme][data-skin=lab] nav#nav a svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto;opacity:.85}
+html[data-theme][data-skin=lab] nav#nav a:hover{color:var(--ink)}
+html[data-theme][data-skin=lab] nav#nav a[aria-current=page]{color:var(--ink);font-weight:700;box-shadow:inset 0 -3px 0 var(--forest3)}
+html[data-theme][data-skin=lab] nav#nav a[aria-current=page] svg{opacity:1}
+
+/* ---------- buttons ---------- */
+html[data-theme][data-skin=lab] button{min-height:44px;padding:10px 18px;border-radius:10px;font:600 14px/1.2 var(--sans)}
+html[data-theme][data-skin=lab] button.s,html[data-theme][data-skin=lab] button.sm,html[data-theme][data-skin=lab] .demo button.sm{min-height:36px;padding:7px 14px;font-size:13.5px}
+html[data-theme][data-skin=lab] button:not(.p){background:transparent;border-color:var(--line2);color:var(--ink)}
+html[data-theme][data-skin=lab] button:not(.p):hover{background:var(--panelc);border-color:var(--forest3);color:var(--ink)}
+html[data-theme][data-skin=lab] button.p{background:var(--forest);border-color:var(--forest);color:#fff}
+html[data-theme][data-skin=lab] button.p:hover{background:var(--accentH);border-color:var(--accentH)}
+html[data-theme][data-skin=lab] button.p.lime,html[data-theme][data-skin=lab] .hero button.p{background:var(--acid);border-color:var(--acid);color:var(--forest);font-weight:700;box-shadow:0 10px 24px -12px rgba(22,60,49,.55)}
+html[data-theme][data-skin=lab] button.p.lime:hover,html[data-theme][data-skin=lab] .hero button.p:hover{background:var(--acidH);border-color:var(--acidH);color:var(--forest)}
+html[data-theme][data-skin=lab] button.ghost{border-color:transparent;background:none;color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent);text-underline-offset:4px;padding-left:8px;padding-right:8px;font-weight:600}
+html[data-theme][data-skin=lab] button.ghost:hover{background:none;border-color:transparent;text-decoration-color:currentColor}
+html[data-theme][data-skin=lab] button.chipb,html[data-theme][data-skin=lab] .ways .revl{display:inline-flex;align-items:center;min-height:40px;padding:8px 15px;border:1px solid var(--line2);border-radius:var(--radF);background:var(--panelc);color:var(--ink);font:600 13.5px var(--sans);text-decoration:none;cursor:pointer}
+html[data-theme][data-skin=lab] button.chipb:hover,html[data-theme][data-skin=lab] .ways .revl:hover{border-color:var(--forest3);background:var(--accentT)}
+html[data-theme][data-skin=lab] .demo{background:var(--accentT);border:1px solid var(--line2);color:var(--ink);font-size:14px;border-radius:12px;display:flex;width:max-content;max-width:100%;align-items:center;gap:10px}
+html[data-theme][data-skin=lab] .demo button.p{background:transparent;border-color:var(--line2);color:var(--ink);box-shadow:none}
+html[data-theme][data-skin=lab] .demo button.p:hover{background:var(--panelc);border-color:var(--forest3)}
+
+/* ---------- Today: first visit ---------- */
+html[data-theme][data-skin=lab] .intro-hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;align-items:center;padding:24px 0 56px}
+html[data-theme][data-skin=lab] .intro-hero h1{font:800 var(--fs-2xl)/.98 var(--sans);letter-spacing:-.055em;margin:14px 0 20px}
+html[data-theme][data-skin=lab] .intro-hero h1 em{font-style:normal;color:var(--forest3);background:linear-gradient(transparent 70%,color-mix(in srgb,var(--acid) 75%,transparent) 70%);padding:0 .04em}
+html[data-theme][data-skin=lab] .lede{font-size:var(--fs-md);line-height:1.6;color:var(--mute);max-width:36em;margin:0 0 28px}
+html[data-theme][data-skin=lab] .ih-how{list-style:none;margin:0;padding:28px;border-radius:var(--radL);background:var(--forest);color:var(--onForest);display:grid;gap:22px;counter-reset:how;box-shadow:var(--shadow)}
+html[data-theme][data-skin=lab] .ih-how li{display:grid;grid-template-columns:40px 1fr;column-gap:14px;counter-increment:how}
+html[data-theme][data-skin=lab] .ih-how li::before{content:counter(how);grid-row:1/3;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--acid);color:var(--forest);font:600 15px var(--monof)}
+html[data-theme][data-skin=lab] .ih-how b{font:700 var(--fs-md) var(--sans);color:#fff}
+html[data-theme][data-skin=lab] .ih-how span{color:var(--onForestMute);font-size:var(--fs-base);line-height:1.5}
+
+/* ---------- Today: returning student ---------- */
+html[data-theme][data-skin=lab] .greet{margin:0 0 20px}
+html[data-theme][data-skin=lab] .greet h1{font:800 var(--fs-xl)/1.05 var(--sans);letter-spacing:-.045em;margin:6px 0 0}
+html[data-theme][data-skin=lab] .today-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:20px;align-items:stretch;margin-bottom:48px}
+html[data-theme][data-skin=lab] .session{position:relative;overflow:hidden;isolation:isolate;background:var(--forest);color:var(--onForest);border-radius:var(--radL);padding:28px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:18px}
+html[data-theme][data-skin=lab] .session::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 90% 0%,rgba(214,245,104,.16),transparent 45%),repeating-linear-gradient(0deg,transparent 0 39px,rgba(242,255,224,.03) 40px),repeating-linear-gradient(90deg,transparent 0 39px,rgba(242,255,224,.03) 40px)}
+html[data-theme][data-skin=lab] .session .eyebrow{color:var(--acid)}
+html[data-theme][data-skin=lab] .session h2{color:#fff;font:800 clamp(26px,3vw,34px)/1.1 var(--sans);letter-spacing:-.04em;margin:8px 0 6px}
+html[data-theme][data-skin=lab] .session h2 span{color:var(--onForestMute);font-weight:600}
+html[data-theme][data-skin=lab] .ses-more{margin:0;color:var(--onForestMute);font-size:var(--fs-base)}
+html[data-theme][data-skin=lab] .ses-list{list-style:none;margin:0;padding:0;border-top:1px solid rgba(232,246,225,.14)}
+html[data-theme][data-skin=lab] .ses-list li{border-bottom:1px solid rgba(232,246,225,.14)}
+html[data-theme][data-skin=lab] .ses-list a{display:grid;grid-template-columns:12px minmax(0,1fr) auto 20px;align-items:center;gap:12px;padding:13px 2px;color:#fff;text-decoration:none;min-height:48px}
+html[data-theme][data-skin=lab] .ses-list a:hover .sn{text-decoration:underline;text-underline-offset:4px}
+html[data-theme][data-skin=lab] .ses-list .sn{font-weight:600;font-size:var(--fs-md);line-height:1.3}
+html[data-theme][data-skin=lab] .ses-list .ss{font-size:var(--fs-xs);font-family:var(--monof);color:var(--onForestMute);text-align:right}
+html[data-theme][data-skin=lab] .ses-list .go{color:var(--acid)}
+html[data-theme][data-skin=lab] .ses-list .dot{width:10px;height:10px;border-radius:50%;background:#7f9488;margin:0}
+html[data-theme][data-skin=lab] .ses-list .dot.r{background:#f08a6e}html[data-theme][data-skin=lab] .ses-list .dot.a{background:#f0c15e}html[data-theme][data-skin=lab] .ses-list .dot.g{background:var(--acid)}
+html[data-theme][data-skin=lab] .ses-acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:auto}
+html[data-theme][data-skin=lab] .session button.ghost{color:var(--onForest)}
+html[data-theme][data-skin=lab] .pg{background:var(--panelc);border:1px solid var(--line);border-radius:var(--radL);padding:24px;box-shadow:var(--shadow-sm)}
+html[data-theme][data-skin=lab] .pg h2{font:700 var(--fs-md) var(--sans);letter-spacing:-.02em;margin:0 0 14px}
+html[data-theme][data-skin=lab] .pg-row{display:grid;grid-template-columns:1fr 1fr;gap:0}
+html[data-theme][data-skin=lab] .pg-stat{padding:14px 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:2px}
+html[data-theme][data-skin=lab] .pg-stat:nth-child(odd){padding-right:14px}
+html[data-theme][data-skin=lab] .pg-stat b{font:800 30px/1.05 var(--sans);letter-spacing:-.04em;color:var(--ink)}
+html[data-theme][data-skin=lab] .pg-stat b small{font-size:16px;font-weight:600;color:var(--mute);letter-spacing:0}
+html[data-theme][data-skin=lab] .pg-stat span{font-size:var(--fs-sm);color:var(--mute);line-height:1.35}
+html[data-theme][data-skin=lab] .upnext .row3d{padding-top:12px}
+html[data-theme][data-skin=lab] a.nextcard{color:var(--ink);text-decoration:none;min-height:124px;transition:border-color .15s,transform .15s,box-shadow .15s}
+html[data-theme][data-skin=lab] a.nextcard:hover{border-color:var(--forest3);transform:translateY(-2px);box-shadow:0 12px 24px rgba(28,50,39,.09)}
+html[data-theme][data-skin=lab] a.nextcard b{font-weight:600}
+html[data-theme][data-skin=lab] .nextcard .st{margin-top:auto;display:flex;align-items:center;gap:6px;font-size:var(--fs-xs);color:var(--mute)}
+html[data-theme][data-skin=lab] .nextcard .st .dot{margin:0}
+html[data-theme][data-skin=lab] .spec-intro{margin-top:56px}
+html[data-theme][data-skin=lab] .spec-intro h2{font:800 var(--fs-xl)/1.1 var(--sans);letter-spacing:-.045em}
+html[data-theme][data-skin=lab] .spec-intro .note{margin:6px 0 0}
+html[data-theme][data-skin=lab] .legend .due-k{background:var(--accent)}
+
+/* subject monogram (was a chemistry-style element tile) */
+html[data-theme][data-skin=lab] .sel{width:56px;height:56px;aspect-ratio:auto;padding:0;border-radius:50%;display:grid;place-items:center;background:var(--forest);color:var(--acid);box-shadow:none}
+html[data-theme][data-skin=lab] .sel .n,html[data-theme][data-skin=lab] .sel .nm,html[data-theme][data-skin=lab] .sel .pc{display:none}
+html[data-theme][data-skin=lab] .sel .s{font:700 20px/1 var(--sans);letter-spacing:-.03em;margin:0;color:var(--acid)}
+
+/* ---------- portraits and monograms ---------- */
+html[data-theme][data-skin=lab] .tpic{display:block;width:48px;height:48px;flex:0 0 auto;border-radius:12px;background:var(--surface) center 20%/cover no-repeat;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
+html[data-theme][data-skin=lab] .tpic.mono{display:grid;place-items:center;background:var(--accentT);color:var(--forest3);font:700 17px/1 var(--sans);letter-spacing:-.02em;box-shadow:inset 0 0 0 1px var(--line2)}
+html[data-theme][data-skin=lab] .tpic.big{width:96px;height:112px;border-radius:16px}
+html[data-theme][data-skin=lab] .tpic.big.mono{font-size:32px}
+
+/* ---------- Library ---------- */
+html[data-theme][data-skin=lab] a.lb-card{grid-template-columns:48px 1fr;border-color:var(--line);min-height:88px}
+html[data-theme][data-skin=lab] a.lb-card .tpic{grid-row:1/3}
+html[data-theme][data-skin=lab] a.lb-card:hover,html[data-theme][data-skin=lab] a.lb-card:focus-visible{border-color:var(--forest3)}
+html[data-theme][data-skin=lab] .lb-name{font-size:15px}
+html[data-theme][data-skin=lab] .lb-meta{color:var(--mute)}
+html[data-theme][data-skin=lab] .lb-sec h3 .mono,html[data-theme][data-skin=lab] .lb-course h3{font-size:var(--fs-xs);color:var(--soft)}
+html[data-theme][data-skin=lab] .lb-tabs button{min-height:40px}
+html[data-theme][data-skin=lab] .lb-tabs button[aria-selected=true]{background:var(--forest);color:#fff}
+html[data-theme][data-skin=lab] .lb-bar input[type=search]{min-height:46px}
+
+/* ---------- topic page ---------- */
+html[data-theme][data-skin=lab] .lb-back{display:flex;width:max-content;align-items:center;min-height:44px;margin:0 0 6px;color:var(--mute);font-weight:600;text-decoration:none}
+html[data-theme][data-skin=lab] .lb-back:hover{color:var(--ink)}
+html[data-theme][data-skin=lab] .lb-head{display:flex;gap:24px;align-items:center;padding:24px;border:0;border-radius:var(--radL);background:var(--panelc);box-shadow:var(--shadow-sm);outline:1px solid var(--line);margin-bottom:20px}
+html[data-theme][data-skin=lab] .lb-head h2{font:800 clamp(26px,3.4vw,40px)/1.05 var(--sans);letter-spacing:-.045em;margin:6px 0 10px}
+html[data-theme][data-skin=lab] .lb-meta{display:flex;flex-wrap:wrap;gap:6px 18px;font:500 var(--fs-sm) var(--sans)}
+html[data-theme][data-skin=lab] .lb-meta .dot{margin-right:6px}
+html[data-theme][data-skin=lab] .lb-route{border:0;outline:1px solid var(--line);border-radius:var(--radL);max-width:1040px;box-shadow:var(--shadow-sm)}
+html[data-theme][data-skin=lab] .lb-step{grid-template-columns:40px 200px minmax(0,1fr);gap:20px;padding:26px 24px;border-top:1px solid var(--line)}
+html[data-theme][data-skin=lab] .lb-num{width:36px;height:36px;background:var(--forest);color:var(--acid);font:600 14px var(--monof)}
+html[data-theme][data-skin=lab] .lb-sh h3{font:700 var(--fs-lg) var(--sans);letter-spacing:-.03em;margin:2px 0 4px}
+html[data-theme][data-skin=lab] .lb-sh p{margin:0;font-size:var(--fs-sm);line-height:1.45;color:var(--mute)}
+html[data-theme][data-skin=lab] .rc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+html[data-theme][data-skin=lab] .rc-grid+.rc-grid,html[data-theme][data-skin=lab] .lb-ways .rc-grid{margin-top:10px}
+html[data-theme][data-skin=lab] .rc-grid.lead{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+html[data-theme][data-skin=lab] .rc{display:flex!important;align-items:flex-start;gap:12px;padding:12px 14px;min-height:64px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);text-decoration:none;cursor:pointer;transition:border-color .15s,background .15s,transform .15s;width:auto;font:inherit}
+html[data-theme][data-skin=lab] .rc:hover{border-color:var(--forest3);background:var(--panelc)}
+html[data-theme][data-skin=lab] .rc .lkt{text-decoration:none!important}
+html[data-theme][data-skin=lab] .rc-ic{flex:0 0 36px;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--accentT);color:var(--forest3)}
+html[data-theme][data-skin=lab] .rc-ic svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+html[data-theme][data-skin=lab] .rc-tx{display:flex;flex-direction:column;gap:2px;min-width:0}
+html[data-theme][data-skin=lab] .rc-t{font:600 15px/1.3 var(--sans);letter-spacing:-.01em;color:var(--ink)}
+html[data-theme][data-skin=lab] .rc-d{font-size:var(--fs-sm);color:var(--mute);line-height:1.4}
+html[data-theme][data-skin=lab] .rc-m{font:500 var(--fs-xs)/1.3 var(--monof);color:var(--soft);letter-spacing:.02em}
+html[data-theme][data-skin=lab] .rc.big{padding:18px;min-height:112px;background:var(--panelc);border:1px solid var(--line2);box-shadow:inset 4px 0 0 var(--acid),var(--shadow-sm)}
+html[data-theme][data-skin=lab] .rc.big:hover{border-color:var(--forest3)}
+html[data-theme][data-skin=lab] .rc.big .rc-ic{background:var(--forest);color:var(--acid);width:44px;height:44px;flex-basis:44px;border-radius:12px}
+html[data-theme][data-skin=lab] .rc.big .rc-t{font-size:var(--fs-md)}
+html[data-theme][data-skin=lab] .rc.off{opacity:.6;cursor:default}
+html[data-theme][data-skin=lab] .rc-primary{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:18px;border-radius:16px;background:var(--forest);color:var(--onForest)}
+html[data-theme][data-skin=lab] .rc-primary p{margin:0;flex:1 1 220px;color:var(--onForestMute);font-size:var(--fs-sm)}
+html[data-theme][data-skin=lab] .lb-ways{margin-top:12px}
+html[data-theme][data-skin=lab] .lb-ways>summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 4px;color:var(--ink);font-weight:600;list-style:none;cursor:pointer}
+html[data-theme][data-skin=lab] .lb-ways>summary::-webkit-details-marker{display:none}
+html[data-theme][data-skin=lab] .lb-ways>summary::before{content:"+";display:grid;place-items:center;width:24px;height:24px;border-radius:50%;border:1px solid var(--line2);font:500 15px/1 var(--monof);color:var(--forest3)}
+html[data-theme][data-skin=lab] .lb-ways[open]>summary::before{content:"\2212"}
+html[data-theme][data-skin=lab] .ways{display:flex;flex-wrap:wrap;gap:8px;padding:6px 0 4px}
+html[data-theme][data-skin=lab] .revdone{color:var(--gInk);padding:0}
+
+/* ---------- loading skeletons ---------- */
+html[data-theme][data-skin=lab] .sk{border-radius:16px;background:linear-gradient(90deg,var(--surface) 0%,var(--panelc) 50%,var(--surface) 100%);background-size:200% 100%;animation:rl-shimmer 1.4s ease-in-out infinite;border:1px solid var(--line)}
+html[data-theme][data-skin=lab] .sk-head{height:150px;margin-bottom:20px}
+html[data-theme][data-skin=lab] .sk-row{height:110px;margin-bottom:12px;max-width:1040px}
+html[data-theme][data-skin=lab] .sk-row.short{max-width:620px}
+html[data-theme][data-skin=lab] .sk-card{height:88px;border-radius:12px}
+html[data-theme][data-skin=lab] .lb-grid.skel{margin-top:26px}
+@keyframes rl-shimmer{from{background-position:100% 0}to{background-position:-100% 0}}
+
+/* ---------- other views, same language ---------- */
+html[data-theme][data-skin=lab] .fold>summary{min-height:56px}
+html[data-theme][data-skin=lab] .fold>summary:hover{color:var(--forest3)}
+html[data-theme][data-skin=lab] .panel,html[data-theme][data-skin=lab] .paper,html[data-theme][data-skin=lab] .res,html[data-theme][data-skin=lab] .card,html[data-theme][data-skin=lab] .nextcard,html[data-theme][data-skin=lab] .fold,html[data-theme][data-skin=lab] .lb-blk{background:var(--panelc);border-color:var(--line)}
+html[data-theme][data-skin=lab] .tp{background:var(--panelc);border-color:var(--line);color:var(--ink)}
+html[data-theme][data-skin=lab] .tgrid{background:var(--panelc);border-color:var(--line)}
+html[data-theme][data-skin=lab] .tp:hover{background:var(--accentT)}
+html[data-theme][data-skin=lab] .tp[aria-pressed=true]{background:var(--accentT)}
+html[data-theme][data-skin=lab] .lk>b,html[data-theme][data-skin=lab] .lb-n,html[data-theme][data-skin=lab] .lb-blk .lk>b,html[data-theme][data-skin=lab] .lb-sb .lk>b{color:var(--soft)!important;font-size:var(--fs-xs)!important}
+html[data-theme][data-skin=lab] .lb-rev .revl{background:var(--bg)}
+html[data-theme][data-skin=lab] input,html[data-theme][data-skin=lab] select,html[data-theme][data-skin=lab] textarea{background:var(--panelc);border-color:var(--line2);color:var(--ink);min-height:44px}
+html[data-theme][data-skin=lab] input[type=checkbox],html[data-theme][data-skin=lab] input[type=radio]{min-height:0;width:20px;height:20px}
+html[data-theme][data-skin=lab] textarea{min-height:110px}
+html[data-theme][data-skin=lab] .status.err{color:var(--rInk)}
+html[data-theme][data-skin=lab] .tag.ok{color:var(--gInk)}html[data-theme][data-skin=lab] .tag.ai{color:var(--aInk)}html[data-theme][data-skin=lab] .tag.bad{color:var(--rInk)}
+
+/* ---------- footer ---------- */
+html[data-theme][data-skin=lab] .site-foot{margin:48px auto 0;padding:28px 40px calc(36px + var(--tabbar));border-top:1px solid var(--line);font:400 var(--fs-sm)/1.6 var(--sans);letter-spacing:0;color:var(--mute);max-width:1240px}
+html[data-theme][data-skin=lab] .site-foot .foot-in{display:grid;gap:4px;max-width:720px}
+html[data-theme][data-skin=lab] .site-foot p{margin:0}
+html[data-theme][data-skin=lab] .site-foot b{color:var(--ink)}
+html[data-theme][data-skin=lab] .site-foot a{color:var(--ink);font-weight:600}
+
+/* ---------- responsive ---------- */
+@media (max-width:1000px){
+html[data-theme][data-skin=lab] .today-grid,html[data-theme][data-skin=lab] .intro-hero{grid-template-columns:minmax(0,1fr)}
+html[data-theme][data-skin=lab] .intro-hero{gap:28px;padding-bottom:32px}
+}
+@media (max-width:900px){
+html[data-theme][data-skin=lab] .top{min-height:60px;padding:0 20px;flex-wrap:nowrap}
+html[data-theme][data-skin=lab] .lb-step{grid-template-columns:40px minmax(0,1fr);gap:14px}
+html[data-theme][data-skin=lab] .lb-step .lb-sb{grid-column:2}
+}
+@media (max-width:760px){
+ :root{--tabbar:calc(68px + env(safe-area-inset-bottom,0px))}
+html[data-theme][data-skin=lab] body{font-size:16px}
+html[data-theme][data-skin=lab] .top{padding:0 16px;padding-top:env(safe-area-inset-top,0px);-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg)}
+html[data-theme][data-skin=lab] .brand .mark{width:34px;height:34px;flex-basis:34px}
+html[data-theme][data-skin=lab] #who{display:none}
+html[data-theme][data-skin=lab] nav#nav{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid!important;grid-template-columns:repeat(4,1fr);gap:0;flex:none;height:var(--tabbar);padding:0 6px env(safe-area-inset-bottom,0px);margin:0;background:var(--topbar);-webkit-backdrop-filter:saturate(1.4) blur(16px);backdrop-filter:saturate(1.4) blur(16px);border-top:1px solid var(--line);overflow:visible}
+html[data-theme][data-skin=lab] nav#nav a{flex-direction:column;justify-content:center;gap:3px;padding:6px 2px;min-height:56px;font-size:12px;font-weight:600;box-shadow:none;text-align:center}
+html[data-theme][data-skin=lab] nav#nav a svg{width:24px;height:24px}
+html[data-theme][data-skin=lab] nav#nav a[aria-current=page]{box-shadow:none;color:var(--forest3)}
+html[data-theme][data-skin=lab] nav#nav a[aria-current=page] svg{background:var(--accentT);border-radius:12px;width:44px;padding:2px 10px;box-sizing:content-box;height:22px;margin:0 -10px}
+html[data-theme][data-skin=lab] main{padding-left:16px;padding-right:16px;padding-top:20px}
+html[data-theme][data-skin=lab] .site-foot{padding-left:16px;padding-right:16px}
+html[data-theme][data-skin=lab] .session,html[data-theme][data-skin=lab] .pg,html[data-theme][data-skin=lab] .lb-head{padding:20px}
+html[data-theme][data-skin=lab] .ses-list .ss{display:none}
+html[data-theme][data-skin=lab] .ses-list a{grid-template-columns:12px minmax(0,1fr) 20px}
+html[data-theme][data-skin=lab] .ses-acts .p{width:100%}
+html[data-theme][data-skin=lab] .lb-head{flex-direction:row;align-items:flex-start;gap:16px}
+html[data-theme][data-skin=lab] .tpic.big{width:72px;height:84px;border-radius:14px}
+html[data-theme][data-skin=lab] .lb-step{padding:20px 16px;grid-template-columns:minmax(0,1fr)}
+html[data-theme][data-skin=lab] .lb-step .lb-num{display:none}
+html[data-theme][data-skin=lab] .lb-step .lb-sb{grid-column:1}
+html[data-theme][data-skin=lab] .rc-grid,html[data-theme][data-skin=lab] .rc-grid.lead{grid-template-columns:minmax(0,1fr)}
+html[data-theme][data-skin=lab] .rc-primary .p{width:100%}
+html[data-theme][data-skin=lab] .intro-hero h1{font-size:44px}
+html[data-theme][data-skin=lab] .pg-stat b{font-size:26px}
+html[data-theme][data-skin=lab] .demo{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+html[data-theme][data-skin=lab] .demo button.sm{margin-left:0}
+}
+
+/* ---------- dark mode: forest at night ---------- */
+@media (prefers-color-scheme:dark){
+html[data-theme][data-skin=lab] body::before{opacity:.12}
+html[data-theme][data-skin=lab] .session,html[data-theme][data-skin=lab] .ih-how,html[data-theme][data-skin=lab] .rc-primary{background:#173a2e;box-shadow:0 0 0 1px rgba(214,245,104,.12)}
+html[data-theme][data-skin=lab] .wm b{color:var(--acid)}
+html[data-theme][data-skin=lab] .brand .mark rect{fill:#1d4637}
+html[data-theme][data-skin=lab] button.p{background:var(--acid);border-color:var(--acid);color:var(--forest)}
+html[data-theme][data-skin=lab] button.p:hover{background:var(--acidH);border-color:var(--acidH);color:var(--forest)}
+html[data-theme][data-skin=lab] button:not(.p){color:var(--ink);border-color:var(--line2)}
+html[data-theme][data-skin=lab] nav#nav a[aria-current=page]{color:var(--ink);box-shadow:inset 0 -3px 0 var(--acid)}
+html[data-theme][data-skin=lab] .lb-tabs button[aria-selected=true]{background:var(--acid);color:var(--forest)}
+html[data-theme][data-skin=lab] .lb-num,html[data-theme][data-skin=lab] .sel,html[data-theme][data-skin=lab] .ih-how li::before{background:var(--acid);color:var(--forest)}
+html[data-theme][data-skin=lab] .sel .s{color:var(--forest)}
+html[data-theme][data-skin=lab] .tpic.mono,html[data-theme][data-skin=lab] .rc-ic{background:var(--accentT);color:var(--acid)}
+html[data-theme][data-skin=lab] .tpic{filter:saturate(.85) brightness(.92)}
+html[data-theme][data-skin=lab] .intro-hero h1 em{color:var(--acid);background:none}
+html[data-theme][data-skin=lab] .demo{background:var(--accentT)}
+html[data-theme][data-skin=lab] a.nextcard:hover,html[data-theme][data-skin=lab] a.lb-card:hover{box-shadow:none}
+html[data-theme][data-skin=lab] .fold>summary:hover{color:var(--acid)}
+html[data-theme][data-skin=lab] .tp .meter i,html[data-theme][data-skin=lab] .el .meter i{background:var(--surface)}
+html[data-theme][data-skin=lab] img{opacity:.92}
+}
+@media (max-width:760px) and (prefers-color-scheme:dark){
+html[data-theme][data-skin=lab] nav#nav a[aria-current=page]{color:var(--acid);box-shadow:none}
+}
+
+/* ---------- motion ---------- */
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+html[data-theme][data-skin=lab] .sk{animation:none}
+}
 </style>
 </head>
 <body>
 <header class="top">
   <div class="toprow">
-    <div class="brand">
-      <div class="logo" aria-hidden="true"><small>7</small>RL</div>
-      <div><h1>Revision Lab</h1><p id="who">Your spec, your timetable, your resources</p></div>
-    </div>
-    
+    <a class="brand" href="#today" aria-label="Revision Lab, go to Today">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="11" fill="#163c31"/><path d="M29.4 23.4A10 10 0 1 1 28.2 14.3" fill="none" stroke="#d6f568" stroke-width="3.2" stroke-linecap="round"/><path d="M29.5 9.1L28.5 14.7L22.9 13.7" fill="none" stroke="#d6f568" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="20" r="3.4" fill="#d6f568"/></svg>
+      <span class="wmw"><span class="wm">Revision <b>Lab</b></span><span id="who">AQA A-level Philosophy</span></span>
+    </a>
   </div>
   <nav id="nav" aria-label="Revision Lab sections"></nav>
-  
 </header>
-<main>
+<main id="main">
   <div id="view"></div>
 </main>
+<footer class="foot site-foot"><div class="foot-in"><p><b>Revision Lab</b> is made for AQA A-level Philosophy (7172) students at Godalming College.</p><p>Your progress is saved on this device only. To move it to another device, use <a href="#setup">Set up › Backup and restore</a>.</p></div></footer>
 <script>
 {
 const SPEC={
@@ -945,7 +1210,7 @@ const TYPES={
  cornell:{label:"Cornell notes",prompt:'Make Cornell notes. JSON: {"title":string,"sections":[{"heading":string,"points":[string]}],"cues":[string],"terms":[{"term":string,"def":string}]}. 3–5 sections of 3–5 points, 5–8 cue questions, 4–8 key terms.'},
  flash:{label:"Flashcards",prompt:'Make 10–14 flashcards. JSON: {"cards":[{"q":string,"a":string}]}. Each card tests one idea; answers under 40 words.'},
  map:{label:"Dual-coded mind map",prompt:'Make a mind map. JSON: {"centre":string,"branches":[{"label":string,"points":[string],"image":string}]}. 4–6 branches of 2–4 short points; "image" is a simple picture a student could sketch to stand for that branch.'},
- blurtsheet:{label:"Blurt sheet",prompt:'Make a blurt sheet. JSON: {"prompts":[string],"checklist":[string]}. 4–6 prompts to write everything they remember; a checklist of 8–12 things a complete answer includes.'},
+ blurtsheet:{label:"Brain dump sheet",prompt:'Make a blurt sheet. JSON: {"prompts":[string],"checklist":[string]}. 4–6 prompts to write everything they remember; a checklist of 8–12 things a complete answer includes.'},
  summary:{label:"Summary sheet",prompt:'Make a summary sheet. JSON: {"oneLine":string,"points":[string],"evaluation":[string]}. 6–8 key points; 3–5 evaluation points (strengths, criticisms, counter-arguments).'},
  exam:{label:"Exam questions",prompt:'Write 4 exam-style practice questions of different lengths in the style of this board. Do not claim they are real past-paper questions. JSON: {"questions":[{"q":string,"marks":number,"plan":[string]}]} where "plan" lists what a strong answer covers.'},
  model:{label:"Model answer to critique",prompt:'Write one exam-style question and a good but imperfect answer of about 250 words for the student to critique. JSON: {"question":string,"answer":string,"weaknesses":[string]} with 3 specific improvements.'},
@@ -955,6 +1220,7 @@ const TYPES={
  course:{label:'Booklets, texts & videos',prompt:''}
 };
 const VIEWS=[["today","Today"],["progress","Progress"],["library","Library"],["setup","Set up"]];
+const NAVI={today:'M4 9h16M8 3v3M16 3v3M6 5h12a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z',progress:'M6 20v-6M12 20V9M18 20V4M3 20h18',library:'M5 5.5A2.5 2.5 0 0 1 7.5 3H19v14H7.5A2.5 2.5 0 0 0 5 19.5zM5 19.5A1.5 1.5 0 0 0 6.5 21H19M9 7h6',setup:'M4 7h9M17 7h3M4 17h3M11 17h9M15 5v4M9 15v4'};
 const RULES='You are the AI inside a UK sixth-form student\'s Revision Lab. Write for an A-level student: precise, exam-relevant, British spelling. Stay strictly within the named specification topic. Prefer content from the student\'s own materials when given. Never invent studies, statistics, dates, quotations or researchers; if unsure of a specific detail, leave it out or add "(check this)". Reply with only JSON in the exact shape requested.';
 const COLS=['#3e6a9e','#a5493f','#2f7d57','#b7791f','#5b5f97','#2f7a78'];
 const LS='revision-lab-v1';
@@ -1110,8 +1376,8 @@ async function studyGaps(){const w=ui.study.gaps;const t=topicById(w.topic);if(!
  if(w.key)delete ui.gap[w.key];w.key='st-gap-'+rid();w.items=items;w.tid=t.id;render()}
 
 function header(){
- const n=state.student.name;$('#who').textContent='Learn · retrieve · log';
- $('#nav').innerHTML=VIEWS.filter(v=>v[0]!=='check'||S).map(v=>'<a href="#'+v[0]+'"'+(ui.view===v[0]?' aria-current="page"':'')+'>'+v[1]+'</a>').join('');
+ const cur=ui.view==='res'?'library':ui.view;
+ $('#nav').innerHTML=VIEWS.filter(v=>v[0]!=='check'||S).map(v=>'<a href="#'+v[0]+'"'+(cur===v[0]?' aria-current="page"':'')+'><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="'+(NAVI[v[0]]||'')+'"/></svg><span>'+v[1]+'</span></a>').join('');
 }
 const GSPEC={"Biology":"# Biological molecules\nMonomers and polymers\nCarbohydrates\nLipids\nProteins\nNucleic acids\nATP\nWater\nInorganic ions\n# Cells\nCell structure\nAll cells arise from other cells\nTransport across cell membranes\nCell recognition and the immune system\n# Organisms exchange substances with their environment\nSurface area to volume ratio\nGas exchange\nDigestion and absorption\nMass transport\n# Genetic information, variation and relationships between organisms\nDNA, genes and chromosomes\nDNA and protein synthesis\nMutation and meiosis\nGenetic diversity and adaptation\nSpecies and taxonomy\nBiodiversity within a community\nInvestigating diversity\n# Energy transfers in and between organisms\nPhotosynthesis\nRespiration\nEnergy and ecosystems\nNutrient cycles\n# Organisms respond to changes in their internal and external environments\nStimuli and response\nNervous coordination\nSkeletal muscle contraction\nHomeostasis\n# Genetics, populations, evolution and ecosystems\nInheritance\nPopulations\nEvolution may lead to speciation\nPopulations in ecosystems\n# The control of gene expression\nMutations and protein structure\nControl of gene expression\nUsing genome projects\nGene technologies",
 "Physics":"# Measurements and their errors\nUse of SI units and their prefixes\nLimitation of physical measurements\nEstimation of physical quantities\n# Particles and radiation\nParticles\nElectromagnetic radiation and quantum phenomena\n# Waves\nProgressive and stationary waves\nRefraction, diffraction and interference\n# Mechanics and materials\nForce, energy and momentum\nMaterials\n# Electricity\nCurrent electricity\n# Further mechanics and thermal physics\nPeriodic motion\nThermal physics\n# Fields and their consequences\nFields\nGravitational fields\nElectric fields\nCapacitance\nMagnetic fields\n# Nuclear physics\nRadioactivity\n# Astrophysics\nTelescopes\nClassification of stars\nCosmology\n# Medical physics\nPhysics of the eye\nPhysics of the ear\nBiological measurement\nNon-ionising imaging\nX-ray imaging\nRadionuclide imaging and therapy\n# Engineering physics\nRotational dynamics\nThermodynamics and engines\n# Turning points in physics\nThe discovery of the electron\nWave-particle duality\nSpecial relativity\n# Electronics\nDiscrete semiconductor devices\nAnalogue and digital signals\nAnalogue signal processing\nOperational amplifiers\nDigital signal processing\nData communication systems",
@@ -1185,14 +1451,11 @@ function vHome(){
  const on=Object.keys(SPEC).filter(k=>isOn(k));
  if(!on.length)return '<div class="panel"><h2>Start in Lab setup</h2><p>Choose your subjects and dates, and the lab builds your periodic table of spec points.</p><button class="p" data-act="go" data-id="setup">Set up my lab</button></div>';
  const all=allTopics();const numOf={};on.forEach(k=>all.filter(t=>t.subj===k).forEach((t,i)=>numOf[t.id]=i+1));
- const next=interleave(priority().filter(p=>isDue(p.x))).slice(0,8);
- const sel=ui.topic&&topicById(ui.topic);const feat=sel||(next[0]&&next[0].t)||all[0];const x=tstate(feat.id);
- const facts='<p class="facts"><span><span class="dot '+rag(x)+'"></span>'+({r:'Weak',a:'Getting there',g:'Secure',none:'Not rated yet'}[rag(x)])+'</span><span>Confidence <b>'+(x.conf??'—')+'/5</b></span><span>Last score <b>'+(x.score!=null?x.score+'%':'—')+'</b></span><span>Reviewed <b>'+x.reviews.length+'×</b></span><span>Next due <b>'+(x.next&&x.next>today()?fmt(x.next):'now')+'</b></span></p>';
- const hero='<section class="hero" style="--fam:'+(FAM[feat.subj]||'var(--phil)')+';scroll-margin-top:150px" aria-label="'+(sel?'Selected spec point':'Up next')+'"><div><div class="eyebrow">'+(sel?'Selected':'<span class="serif" style="color:var(--ink);font-size:17px">Up next</span>')+' &nbsp;·&nbsp; '+esc(SPEC[feat.subj].name+' · '+feat.section)+'</div><h2>'+esc(feat.name)+'</h2>'+facts+'<div class="row"><button class="p" data-act="goQuick" data-id="'+esc(feat.id)+'">Start quick check</button>'+(libFor(feat.id)?'<button class="tdflash" data-act="spaced" data-tid="'+esc(feat.id)+'" data-id="'+esc(feat.id)+'">Flashcards</button>':'<button data-act="goMake" data-id="'+esc(feat.id)+'">Make resources</button>')+'</div><div class="links">'+(libFor(feat.id)?'<button data-act="addLib" data-id="'+esc(feat.id)+'">Course library resources</button>':'')+(x.reviews.includes(today())?'<span class="revdone">&#10003; Revised today</span>':'')+(sel?'<button data-act="topic" data-id="'+esc(feat.id)+'">Back to up next</button>':'')+'</div></div><div class="stage">'+topicArt(feat)+'</div></section>';
- const nextRow='<section class="shelf"><div class="shelfhead"><h3>Next up</h3><span class="fam">Due now, weakest first</span>'+(next.length>3?shelfNav('row-next'):'')+'</div><div class="row3d" id="row-next" style="padding-top:12px">'+(next.length?next.map(p=>'<div class="nextcard" style="--fam:'+(FAM[p.t.subj]||'var(--phil)')+'"><span class="sub">'+esc(SPEC[p.t.subj].name+' · '+p.t.section)+'</span><b>'+esc(p.t.name)+'</b><div class="row" style="margin-top:auto;padding-top:10px;gap:8px"><button class="s" data-act="goQuick" data-id="'+esc(p.t.id)+'">Quick check</button><button class="s" data-act="goMake" data-id="'+esc(p.t.id)+'">Make</button></div></div>').join(''):'<div class="nextcard"><b>Nothing due.</b><span class="note">Try a mixed quiz in Study.</span></div>')+'</div></section>';
- const legend='<div class="legend" aria-label="Key"><span><i style="background:var(--r)"></i>Weak</span><span><i style="background:var(--a)"></i>Getting there</span><span><i style="background:var(--g)"></i>Secure</span><span><i></i>Not rated</span><span><i style="background:var(--band);"></i>Due now</span></div>';
+ const due=interleave(priority().filter(p=>isDue(p.x)));const next=(state.introSeen?due.slice(4):due).slice(0,8);
+ const nextRow=next.length?'<section class="shelf upnext"><div class="shelfhead"><h3>Up next</h3><span class="fam">Also due, weakest first</span>'+(next.length>3?shelfNav('row-next'):'')+'</div><div class="row3d" id="row-next">'+next.map(p=>{const r=rag(p.x);return '<a class="nextcard" href="#l/'+encodeURIComponent(p.t.id)+'"><span class="sub">'+esc(p.t.section)+'</span><b>'+esc(p.t.name)+'</b>'+(r!=='none'?'<span class="st"><span class="dot '+r+'" aria-hidden="true"></span>'+LB_ST[r]+'</span>':'')+'</a>'}).join('')+'</div></section>':'';
+ const legend='<div class="legend" aria-label="Key"><span><i style="background:var(--r)"></i>Weak</span><span><i style="background:var(--a)"></i>Getting there</span><span><i style="background:var(--g)"></i>Secure</span><span><i></i>Not rated yet</span><span><i class="due-k"></i>Due now</span></div>';
  const table=on.map(k=>{const ts=all.filter(t=>t.subj===k);const secs=[...new Set(ts.map(t=>t.section))];return '<div class="subjtitle" style="--fam:'+(FAM[k]||'var(--phil)')+'">'+subjEl(k)+'<div><h2>'+esc(SPEC[k].name)+'</h2><span class="code">'+esc(SPEC[k].board+' '+SPEC[k].code)+' · '+subjStats(k).g+' of '+subjStats(k).n+' secure</span></div></div>'+secs.map((sn,si)=>{const id='row-'+k+'-'+si;const tt=ts.filter(t=>t.section===sn);const done=tt.filter(t=>rag(tstate(t.id))==='g').length;return '<section class="shelf"><div class="shelfhead"><h3>'+esc(sn)+'</h3><span class="fam">'+esc(tt[0].paper)+' · '+done+' of '+tt.length+' secure</span>'+'</div><div class="tgrid" id="'+id+'">'+tt.map(t=>topicTile(t)).join('')+'</div></section>'}).join('')}).join('');
- return hero+nextRow+'<div class="intro" style="margin-top:56px"><div><h2>Your <span class="serif">spec map</span></h2><p class="note" style="margin:6px 0 0">Each subject is an element; each card is a spec point. Pick one to bring it to the front.</p></div>'+legend+'</div>'+table}
+ return nextRow+'<div class="intro spec-intro"><div><h2>Your spec map</h2><p class="note">Every topic in the course. Tap one to open its revision page.</p></div>'+legend+'</div>'+table}
 
 function vSetup(){
  const s=state;const subjBox=k=>{const sp=SPEC[k];let h='<div class="panel"><label><input type="checkbox" data-subj="'+k+'"'+(s.subjects[k].on?' checked':'')+'> '+esc([sp.board,'A-level',sp.name].filter(Boolean).join(' ')+(sp.code?' ('+sp.code+')':''))+'</label>'+(sp.custom?' <button class="sm" data-act="delSubj" data-id="'+k+'">Remove</button>':'');
@@ -1226,7 +1489,7 @@ function vTimetable(){
 function resHead(r){const t=topicById(r.topicId);const lab=r.label==='library'?'<span class="tag ok">Course library</span> <span class="tag ai">Awaiting teacher check</span>':r.label==='example'?'<span class="tag">Example</span>':r.label==='notes'?'<span class="tag">From your notes + AI</span>':'<span class="tag ai">AI-made, unchecked</span>';const chk=r.checked?(r.checked.wrong?'<span class="tag bad">'+r.checked.wrong+' to fix</span>':'<span class="tag ok">Fact-checked '+fmt(r.checked.date)+'</span>'):'';return '<div class="reshead"><div><h3>'+esc(TYPES[r.type].label)+'</h3><span class="note">'+esc(t?SPEC[t.subj].name+' · '+t.name:'Topic not in your subjects')+'</span></div><div class="row">'+lab+chk+(S?'<button class="s" data-act="toCheck" data-id="'+esc(r.id)+'">Fact-check</button>':'')+'<button class="s" data-act="exportRes" data-id="'+esc(r.id)+'">Download</button><button class="s" data-act="closeRes">Close</button></div></div>'+(arr(r.corrections).length?'<div><b>Corrections you accepted</b>'+r.corrections.map(c=>'<p class="corr"><s>'+esc(c.claim)+'</s><br>'+esc(c.correction)+'</p>').join('')+'</div>':'')}
 function fld(r,f,ph,tag){const v=esc((r.student||{})[f]||'');return tag==='input'?'<input data-res="'+esc(r.id)+'" data-f="'+f+'" value="'+v+'" placeholder="'+esc(ph)+'" style="width:100%">':'<textarea data-res="'+esc(r.id)+'" data-f="'+f+'" placeholder="'+esc(ph)+'">'+v+'</textarea>'}
 
-const REV=[['cornell','Cornell notes'],['flash','Flashcards'],['quizres','Quiz'],['crossword','Crossword'],['cloze','Fill the blanks'],['map','Mind map'],['blurtsheet','BLURT sheet'],['summary','Summary'],['model','Model answer'],['exam','Exam questions'],['course','Booklets, texts & videos']];
+const REV=[['cornell','Cornell notes'],['flash','Flashcards'],['quizres','Quiz'],['crossword','Crossword'],['cloze','Fill the blanks'],['map','Mind map'],['blurtsheet','Brain dump sheet'],['summary','Summary'],['model','Model answer'],['exam','Exam questions'],['course','Booklets, texts & videos']];
 function revLinks(tid,cur){const c=libFor(tid);if(!c)return '';const conv=libConvert(c);return REV.filter(([k])=>conv[k]).map(([k,l])=>'<a class="revl'+(k===cur?' on':'')+'" href="#r/'+encodeURIComponent(tid)+'/'+k+'"'+(k===cur?' aria-current="page"':'')+'>'+esc(l)+'</a>').join('')}
 function libRes(tid,type){const c=libFor(tid);if(!c)return null;const conv=libConvert(c);if(!conv[type])return null;let r=state.library.find(x=>x.topicId===tid&&x.type===type&&x.label==='library');if(!r){r={id:rid(),topicId:tid,type:type,created:new Date().toISOString(),data:conv[type],label:'library',student:{},corrections:[],checked:null};state.library.unshift(r);markRes(r)}else{r.data=conv[type]}return r}
 function vRes(){const q=ui.rr||{};const t=topicById(q.tid);if(!LIB)return '<div class="panel"><p>Loading the course resources…</p></div>';
@@ -1255,17 +1518,17 @@ function vMake(){const m=ui.make;const ts=allTopics();if(!ts.length)return '<div
  return '<h2>Construction</h2><p class="note">Pick a spec point and the resources you want. Each one ends with something for you to do — making it your own is where the learning happens.</p><div class="panel"><div class="field"><label for="mk-t">Spec point</label>'+tsel('mk-t',m.topic,'data-mk="topic"')+'</div><div class="field"><label>Resources</label><div class="row">'+Object.keys(TYPES).map(k=>'<label style="font-weight:400"><input type="checkbox" data-mktype="'+k+'"'+(m.types.includes(k)?' checked':'')+'> '+esc(TYPES[k].label)+'</label>').join('')+'</div></div>'+(m.types.includes('cloze')?'<div class="field"><label for="mk-cf">Fill-in-the-blank format</label><select id="mk-cf" data-mk="cloze">'+Object.keys(CLOZE_FMT).map(k=>'<option value="'+k+'"'+(m.cloze===k?' selected':'')+'>'+CLOZE_FMT[k]+'</option>').join('')+'</select></div>':'')+'<p class="note">'+(m.topic&&libFor(m.topic)?'Made from the course library for this spec point. No AI needed.':m.topic&&state.materials[(topicById(m.topic)||{}).subj]?'Using your own materials for this subject.':'No materials added for this subject — content will be AI-made and marked unchecked. Add notes in Set up for better accuracy.')+'</p><button class="p" data-act="generate"'+(m.busy?' disabled':'')+'>'+(m.busy?'Making…':'Make them')+'</button>'+status(m.log,m.err)+(m.topic&&libFor(m.topic)?'<div class="res" style="margin-top:12px"><h3>Course library resources are ready for this spec point</h3><p class="note">Cornell notes, flashcards (including every exam-bank question with an answer), a mind map, exam questions with plans, a quiz, a crossword, fill-in-the-blank exercises, a blurt sheet, a summary sheet, a model answer to critique, and the topic booklets, texts and videos. No AI needed.</p><button data-act="addLib" data-id="'+esc(m.topic)+'">Add them to my library</button></div>':'')+'</div>'+(open?renderRes(open):'')+'<h2 style="margin-top:24px">Your library</h2>'+(lib.length?'<ul class="list panel">'+lib.map(r=>{const t=topicById(r.topicId);return '<li class="row" style="justify-content:space-between"><div><b>'+esc(TYPES[r.type]?.label||r.type)+'</b> · '+esc(t?t.name:'Other topic')+'<br><span class="note">'+esc(t?SPEC[t.subj].name:'')+' · '+fmt(String(r.created).slice(0,10))+'</span></div><div class="row"><button class="s" data-act="openRes" data-id="'+esc(r.id)+'">Open</button><button class="s" data-act="delRes" data-id="'+esc(r.id)+'">Delete</button></div></li>'}).join('')+'</ul>':'<p>No resources yet.</p>')}
 
 function cardDeck(){const out=[],seen=new Set();for(const r of state.library){if(r.type!=='flash')continue;arr(r.data?.cards).forEach((c,i)=>{const k=r.id+'-'+i;seen.add(r.topicId+'|'+c.q);out.push({k,c,r,tid:r.topicId,rec:state.cards[k]||{box:0,next:null}})})}if(LIB)for(const t of allTopics()){const L=libFor(t.id);arr(L&&L.flash).forEach((c,i)=>{if(seen.has(t.id+'|'+c.q))return;seen.add(t.id+'|'+c.q);const k='c:'+t.id+'-'+i;out.push({k,c,tid:t.id,rec:state.cards[k]||{box:0,next:null}})})}return out}
-function vStudy(){const md=ui.study.mode;const modes=[['flash','Flashcards','Spaced: cards come back when they’re due'],['mixed','Mixed quiz','Interleaved across your weakest due topics'],['blurt','Blurt and check','Write it all down, see what you missed'],['teach','Teach it back','Explain it, then check it against the key points'],['exam','Exam practice','Answer a question, then mark it against the plan'],['crossword','Crossword','Key terms for a spec point or a whole section'],['gaps','Fill the gaps','Complete prose passages or premise–conclusion arguments']];
+function vStudy(){const md=ui.study.mode;const modes=[['flash','Flashcards','Spaced: cards come back when they’re due'],['mixed','Mixed quiz','Interleaved across your weakest due topics'],['blurt','Brain dump','Write down everything you remember, then see what you missed'],['teach','Teach it back','Explain it, then check it against the key points'],['exam','Exam practice','Answer a question, then mark it against the plan'],['crossword','Crossword','Key terms for a spec point or a whole section'],['gaps','Fill the gaps','Complete prose passages or premise–conclusion arguments']];
  let h='<h2>Study lab</h2><p class="note">Choose how you want to study. Every score feeds your retrieval engine.</p><div class="mode">'+modes.map(m=>'<button data-act="mode" data-id="'+m[0]+'" aria-pressed="'+(md===m[0])+'">'+m[1]+'<small>'+m[2]+'</small></button>').join('')+'</div>';
  const st=ui.study;
- if(md==='flash'){const all=cardDeck();const tid=st.tid&&all.some(d=>d.tid===st.tid)?st.tid:null;const deck=tid?all.filter(d=>d.tid===tid):all;const due=deck.filter(d=>!d.rec.next||d.rec.next<=today()).sort((a,b)=>(a.rec.next?0:1)-(b.rec.next?0:1));const lt=st.lastTid&&topicById(st.lastTid)?st.lastTid:tid;const ltn=lt&&topicById(lt);const scope=lt?'<div class="fc-scope"><button class="fc-chip" data-act="fcScope" data-id="'+esc(lt)+'" aria-pressed="'+(!!tid)+'">'+esc(ltn?ltn.name:lt)+'</button><button class="fc-chip" data-act="fcScope" data-id="" aria-pressed="'+(!tid)+'">All topics</button></div>':'';const tnn=tid&&topicById(tid);const head='<div class="fc-eyebrow">Spaced flashcards &middot; '+(tnn?esc(SPEC[tnn.subj].name+' · '+tnn.section):'All your topics')+'</div>';if(!deck.length)return h+'<div class="fc">'+head+scope+'<div class="fc-empty"><h3>No flashcards yet</h3><p>Switch on a subject in <a href="#setup">Set up</a>, or make some in <a href="#make">Make</a>.</p></div></div>';if(!due.length)return h+'<div class="fc">'+head+scope+'<div class="fc-empty"><h3>All caught up</h3><p>'+deck.length+' cards; the next ones are due '+fmt(deck.map(d=>d.rec.next).sort()[0])+'.</p></div></div>';const cur=due[0];const ct=topicById(cur.tid);const FCC=['#5b7fb5','#b0703f','#8a6bb0','#2f8a78','#b4493f','#b7791f'];const sx=ct&&/^\w+\.(\d+)\./.exec(ct.id);const tc=sx?FCC[Number(sx[1])%FCC.length]:'#2f7d57';const tag=esc(ct?ct.name:'Your cards');const pct=Math.round((deck.length-due.length)/deck.length*100);const rv=!!st.reveal;return h+'<div class="fc'+(rv?' rev':'')+'" style="--tc:'+tc+'">'+head+scope+'<div class="fc-top"><span>'+due.length+' due</span><div class="fc-track"><i style="width:'+pct+'%"></i></div><span>Box '+(cur.rec.box+1)+' of 6</span></div><div class="fc-wrap"><div class="fc-card'+(rv?' flipped':'')+'" data-act="fcFlip" role="button" tabindex="0" aria-label="Flip card"><div class="fc-face fc-front"><div class="fc-badges"><span class="fc-tag">'+tag+'</span><span class="fc-seal">?</span></div><div class="fc-lab">Question</div><div class="fc-q">'+esc(cur.c.q)+'</div><div class="fc-hint">Tap to reveal the answer</div></div><div class="fc-face fc-back"><div class="fc-badges"><span class="fc-tag">'+tag+'</span><span class="fc-seal">&#10003;</span></div><div class="fc-lab">Answer</div><div class="fc-a">'+esc(cur.c.a)+'</div><div class="fc-hint">How did you do?</div></div></div></div><div class="fc-ctl fc-flipc"><button class="fc-b fc-flip" data-act="fcFlip">Flip card</button></div><div class="fc-ctl fc-grade"><button class="fc-b fc-g0" data-act="rate" data-id="'+esc(cur.k)+'" data-n="0">Didn’t know</button><button class="fc-b fc-g1" data-act="rate" data-id="'+esc(cur.k)+'" data-n="1">Partly</button><button class="fc-b fc-g2" data-act="rate" data-id="'+esc(cur.k)+'" data-n="2">Knew it</button></div></div>'}
+ if(md==='flash'){const all=cardDeck();const tid=st.tid&&all.some(d=>d.tid===st.tid)?st.tid:null;const deck=tid?all.filter(d=>d.tid===tid):all;const due=deck.filter(d=>!d.rec.next||d.rec.next<=today()).sort((a,b)=>(a.rec.next?0:1)-(b.rec.next?0:1));const lt=st.lastTid&&topicById(st.lastTid)?st.lastTid:tid;const ltn=lt&&topicById(lt);const scope=lt?'<div class="fc-scope"><button class="fc-chip" data-act="fcScope" data-id="'+esc(lt)+'" aria-pressed="'+(!!tid)+'">'+esc(ltn?ltn.name:lt)+'</button><button class="fc-chip" data-act="fcScope" data-id="" aria-pressed="'+(!tid)+'">All topics</button></div>':'';const tnn=tid&&topicById(tid);const head='<div class="fc-eyebrow">Spaced flashcards &middot; '+(tnn?esc(SPEC[tnn.subj].name+' · '+tnn.section):'All your topics')+'</div>';if(!deck.length)return h+'<div class="fc">'+head+scope+'<div class="fc-empty"><h3>No flashcards yet</h3><p>Switch on a subject in <a href="#setup">Set up</a>, or make some in <a href="#make">Make</a>.</p></div></div>';if(!due.length)return h+'<div class="fc">'+head+scope+'<div class="fc-empty"><h3>All caught up</h3><p>'+deck.length+' cards; the next ones are due '+fmt(deck.map(d=>d.rec.next).sort()[0])+'.</p></div></div>';const cur=due[0];const ct=topicById(cur.tid);const FCC=['#5b7fb5','#b0703f','#8a6bb0','#2f8a78','#b4493f','#b7791f'];const sx=ct&&/^\w+\.(\d+)\./.exec(ct.id);const tc=sx?FCC[Number(sx[1])%FCC.length]:'#2f7d57';const tag=esc(ct?ct.name:'Your cards');const pct=Math.round((deck.length-due.length)/deck.length*100);const rv=!!st.reveal;return h+'<div class="fc'+(rv?' rev':'')+'" style="--tc:'+tc+'">'+head+scope+'<div class="fc-top"><span>'+due.length+' to go</span><div class="fc-track"><i style="width:'+pct+'%"></i></div><span>'+['New card','Still learning','Still learning','Getting there','Getting there','Known well'][Math.min(cur.rec.box||0,5)]+'</span></div><div class="fc-wrap"><div class="fc-card'+(rv?' flipped':'')+'" data-act="fcFlip" role="button" tabindex="0" aria-label="Flip card"><div class="fc-face fc-front"><div class="fc-badges"><span class="fc-tag">'+tag+'</span><span class="fc-seal">?</span></div><div class="fc-lab">Question</div><div class="fc-q">'+esc(cur.c.q)+'</div><div class="fc-hint">Tap to reveal the answer</div></div><div class="fc-face fc-back"><div class="fc-badges"><span class="fc-tag">'+tag+'</span><span class="fc-seal">&#10003;</span></div><div class="fc-lab">Answer</div><div class="fc-a">'+esc(cur.c.a)+'</div><div class="fc-hint">How did you do?</div></div></div></div><div class="fc-ctl fc-flipc"><button class="fc-b fc-flip" data-act="fcFlip">Flip card</button></div><div class="fc-ctl fc-grade"><button class="fc-b fc-g0" data-act="rate" data-id="'+esc(cur.k)+'" data-n="0">Didn’t know</button><button class="fc-b fc-g1" data-act="rate" data-id="'+esc(cur.k)+'" data-n="1">Partly</button><button class="fc-b fc-g2" data-act="rate" data-id="'+esc(cur.k)+'" data-n="2">Knew it</button></div></div>'}
  if(md==='mixed'){const q=st.mixed;h+='<div class="panel">';if(!q||!q.qs)h+='<p>Picks up to four due topics, weakest first, alternating subjects, and mixes the questions together.</p><button class="p" data-act="startMixed"'+(q&&q.busy?' disabled':'')+'>Start a mixed quiz</button>'+status(q?q.msg:'',q&&q.err);else h+='<p class="note">Topics: '+esc(q.topics.map(t=>t.name).join(' · '))+'</p>'+mcq('mixed',q.qs,'markMixed')+'<button style="margin-top:10px" data-act="resetMixed">New mixed quiz</button>';return h+'</div>'}
  if(md==='crossword'){const w=st.cw||(st.cw={topic:'',scope:'topic'});h+='<div class="panel"><div class="row" style="align-items:flex-end"><div class="field" style="flex:1 1 20em"><label for="st-cw">Spec point</label>'+tsel('st-cw',w.topic,'data-stcw="topic"')+'</div><div class="field"><label for="st-cws">Scope</label><select id="st-cws" data-stcw="scope"><option value="topic"'+(w.scope!=='section'?' selected':'')+'>This spec point</option><option value="section"'+(w.scope==='section'?' selected':'')+'>Whole section</option></select></div></div><button class="p" data-act="studyCw"'+(w.busy?' disabled':'')+'>'+(w.key?'New crossword':'Build crossword')+'</button>'+status(w.busy?'Building your crossword…':w.msg,w.err);if(w.key&&w.words)h+='<div style="margin-top:18px">'+cwBlock(w.key,w.words)+'</div>';return h+'</div>'}
  if(md==='gaps'){const w=st.gaps||(st.gaps={topic:'',fmt:'both'});h+='<div class="panel"><div class="row" style="align-items:flex-end"><div class="field" style="flex:1 1 20em"><label for="st-gp">Spec point</label>'+tsel('st-gp',w.topic,'data-stgap="topic"')+'</div><div class="field"><label for="st-gf">Format</label><select id="st-gf" data-stgap="fmt">'+Object.keys(CLOZE_FMT).map(k=>'<option value="'+k+'"'+(w.fmt===k?' selected':'')+'>'+CLOZE_FMT[k]+'</option>').join('')+'</select></div></div><button class="p" data-act="studyGaps"'+(w.busy?' disabled':'')+'>'+(w.key?'New exercise':'Build exercise')+'</button>'+status(w.busy?'Building your exercise…':w.msg,w.err);if(w.key&&w.items)h+='<div style="margin-top:18px">'+gapHTML(w.key,w.items,w.tid)+'</div>';return h+'</div>'}
  if(md==='blurt'||md==='teach'||md==='exam'){const w=st[md]||{};h+='<div class="panel"><div class="field"><label for="st-t">Spec point</label>'+tsel('st-t',w.topic||'','data-st="'+md+'"')+'</div>';
   if(md==='exam'){if(w.q)h+='<p><b>'+esc(w.q.question)+'</b> <span class="tag">'+esc(w.q.marks)+' marks</span></p><p class="note">A practice question from the course question bank. Write your answer, then tick off what it covers against the plan. Your score is a rough guide, not an official mark.</p><button data-act="examQ">A different question</button>';else h+='<button data-act="examQ">Give me a question</button>'}
   if(md!=='exam'||w.q)h+='<div class="field" style="margin-top:10px"><label for="st-x">'+(md==='blurt'?'Write everything you remember — no notes':md==='teach'?'Explain this topic as if teaching a friend':'Your answer')+'</label><textarea id="st-x" data-stx="'+md+'" style="min-height:180px">'+esc(w.text||'')+'</textarea></div><button class="p" data-act="studyCheck" data-id="'+md+'">'+(md==='exam'?'Mark it against the plan':'Check it against the key points')+'</button>';
-  if(w.self)h+='<div class="res selfck" style="margin-top:14px"><h3>'+(md==='exam'?'What a strong answer covers':md==='blurt'?'Blurt checklist':'Key points')+'</h3><p class="note">Tick each point your answer clearly covers. Be strict: a point you only hinted at doesn’t count.</p><ul class="pts" style="list-style:none;padding-left:0">'+w.self.items.map((p,i)=>'<li style="margin:6px 0"><label style="font-weight:400;display:flex;gap:8px;align-items:flex-start"><input type="checkbox" data-selfck="'+md+'" data-i="'+i+'"'+(w.self.ticks[i]?' checked':'')+(w.fb?' disabled':'')+'><span>'+esc(p)+'</span></label></li>').join('')+'</ul>'+(w.fb?'':'<button class="p" data-act="selfScore" data-id="'+md+'">Score it</button>')+'</div>';
+  if(w.self)h+='<div class="res selfck" style="margin-top:14px"><h3>'+(md==='exam'?'What a strong answer covers':md==='blurt'?'Brain dump checklist':'Key points')+'</h3><p class="note">Tick each point your answer clearly covers. Be strict: a point you only hinted at doesn’t count.</p><ul class="pts" style="list-style:none;padding-left:0">'+w.self.items.map((p,i)=>'<li style="margin:6px 0"><label style="font-weight:400;display:flex;gap:8px;align-items:flex-start"><input type="checkbox" data-selfck="'+md+'" data-i="'+i+'"'+(w.self.ticks[i]?' checked':'')+(w.fb?' disabled':'')+'><span>'+esc(p)+'</span></label></li>').join('')+'</ul>'+(w.fb?'':'<button class="p" data-act="selfScore" data-id="'+md+'">Score it</button>')+'</div>';
   h+=status(w.busy?'Thinking…':w.msg,w.err);const f=w.fb;if(f)h+='<div class="kpi"><div><b>'+esc(f.score)+'%</b><span>rough score</span></div></div>'+[['Got right',f.covered||f.strengths],['Missed',f.missed||f.gaps],['Mistakes',f.errors||f.misconceptions],['To improve',f.improvements]].filter(x=>arr(x[1]).length).map(x=>'<h3>'+x[0]+'</h3><ul class="pts">'+arr(x[1]).map(p=>'<li>'+esc(typeof p==='string'?p:(p.claim||'')+(p.correction?' → '+p.correction:''))+'</li>').join('')+'</ul>').join('')+(f.followUp?'<p><b>Try next:</b> '+esc(f.followUp)+'</p>':'');return h+'</div>'}
  return h}
 
@@ -1301,7 +1564,7 @@ function ttCSV(){const q=s=>'"'+String(s??'').replace(/"/g,'""')+'"';return [['S
 function clean(d){if(!d||typeof d!=='object')throw {code:'invalid_json'};return d}
 const A={
  go:(b,id)=>{location.hash=id},
- topic:(b,id)=>{ui.topic=ui.topic===id?null:id;render();if(ui.topic){const h=$('.hero');if(h)h.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}},
+ topic:(b,id)=>{location.hash='l/'+encodeURIComponent(id)},
  goQuick:(b,id)=>{location.hash='diagnose';startQuick(id)},
  goMake:(b,id)=>{ui.make.topic=id;location.hash='make'},
  selfLog:(b,id)=>{logReview(id,null);render()},
@@ -1583,7 +1846,7 @@ function ptProg(k){const ts=allTopics().filter(t=>t.subj===k);if(!ts.length)retu
 const ragOf=p=>p==null?'none':p>=75?'green':p>=50?'amber':p>0?'red':'none';
 let flaskN=0;
 function ragFlask(p,big){const st=ragOf(p);const id='fq'+(++flaskN);const lv=p>0?Math.max(3,Math.round(19*p/100)):0;const body='M9.5 2.5h5M10.5 2.5v8L4 25.5a2.3 2.3 0 0 0 2.1 3.2h11.8a2.3 2.3 0 0 0 2.1-3.2L13.5 10.5v-8';
- return '<span class="rag-flask'+(big?' large':'')+'" data-state="'+st+'" role="img" aria-label="'+(p>0?'Recall health '+st+', '+p+' percent':'Not rated yet')+'"><svg viewBox="0 0 24 32"><defs><clipPath id="'+id+'"><path d="'+body+'z"/></clipPath></defs><g clip-path="url(#'+id+')"><rect class="rag-liquid" x="0" y="'+(29-lv)+'" width="24" height="'+(lv+2)+'"/>'+(p>0?'<circle class="rag-bubble" cx="10" cy="'+(29-lv/2)+'" r="1.1"/><circle class="rag-bubble b2" cx="14" cy="'+(30-lv/3)+'" r=".8"/>':'')+'</g><path class="rag-outline" d="'+body+'"/></svg></span>'}
+ return '<span class="rag-flask'+(big?' large':'')+'" data-state="'+st+'" role="img" aria-label="'+(p>0?'Average score '+p+' percent':'Not rated yet')+'"><svg viewBox="0 0 24 32"><defs><clipPath id="'+id+'"><path d="'+body+'z"/></clipPath></defs><g clip-path="url(#'+id+')"><rect class="rag-liquid" x="0" y="'+(29-lv)+'" width="24" height="'+(lv+2)+'"/>'+(p>0?'<circle class="rag-bubble" cx="10" cy="'+(29-lv/2)+'" r="1.1"/><circle class="rag-bubble b2" cx="14" cy="'+(30-lv/3)+'" r=".8"/>':'')+'</g><path class="rag-outline" d="'+body+'"/></svg></span>'}
 function vTable(){
  const els=ptList();const prog=[];
  els.forEach(e=>{e.k=ptKey(e);e.p=e.k?ptProg(e.k):null;if(e.k)prog.push(e.p)});
@@ -1597,7 +1860,7 @@ function vTable(){
  const show=e=>f==='all'||(f==='mine'?!!e.k:f==='voc'?!/^A Level$/.test(e.qual):e.fam===f);
  const famLab=e=>(PT_FAM.find(x=>x[0]===e.fam)||[0,0,''])[2].toUpperCase();
  const qual=e=>/^A Level$/.test(e.qual)?'A-LEVEL':e.qual.replace('BTEC National ','BTEC ').replace('Extended ','EXT ').replace('Certificate','CERT').replace('Diploma','DIP').toUpperCase();
- const cards=els.filter(show).map(e=>'<button class="sx'+(e.k?' mine':'')+(e.away?' away':'')+'" data-act="ptOpen" data-id="'+(e.n-1)+'" title="'+esc(e.name+(e.away?' — not offered at Godalming':e.board?' — '+e.board+(e.code?' '+e.code:''):''))+'"><div class="sx-meta"><span>'+String(e.n).padStart(2,'0')+' / '+esc(e.sym.toUpperCase())+'</span><span>'+famLab(e)+'</span></div>'+ptIcon(e.name)+'<div class="sx-sym">'+esc(e.sym)+'</div><div><div class="sx-name">'+esc(e.name.replace(/\s*\(.*$/,'').replace(/^Design: 3D$/,'3D Design').replace(/^Design: /,''))+'</div><div class="sx-sub">'+(e.away?'NOT AT GODALMING':/\(/.test(e.name)?esc(e.name.match(/\((.*)\)/)[1].toUpperCase()):esc((e.board+' '+e.code).trim().toUpperCase()||qual(e)))+'</div></div><div class="sx-bot"><span>'+(e.k?e.p+'% · '+(ragOf(e.p)==='none'?'NOT RATED':ragOf(e.p).toUpperCase()):qual(e))+'</span>'+(e.k?ragFlask(e.p):'<span class="sx-add">+ ADD</span>')+'</div></button>').join('');
+ const cards=els.filter(show).map(e=>'<button class="sx'+(e.k?' mine':'')+(e.away?' away':'')+'" data-act="ptOpen" data-id="'+(e.n-1)+'" title="'+esc(e.name+(e.away?' — not offered at Godalming':e.board?' — '+e.board+(e.code?' '+e.code:''):''))+'"><div class="sx-meta"><span>'+String(e.n).padStart(2,'0')+' / '+esc(e.sym.toUpperCase())+'</span><span>'+famLab(e)+'</span></div>'+ptIcon(e.name)+'<div class="sx-sym">'+esc(e.sym)+'</div><div><div class="sx-name">'+esc(e.name.replace(/\s*\(.*$/,'').replace(/^Design: 3D$/,'3D Design').replace(/^Design: /,''))+'</div><div class="sx-sub">'+(e.away?'NOT AT GODALMING':/\(/.test(e.name)?esc(e.name.match(/\((.*)\)/)[1].toUpperCase()):esc((e.board+' '+e.code).trim().toUpperCase()||qual(e)))+'</div></div><div class="sx-bot"><span>'+(e.k?e.p+'% · '+(ragOf(e.p)==='none'?'ADDED':ragOf(e.p).toUpperCase()):qual(e))+'</span>'+(e.k?ragFlask(e.p):'<span class="sx-add">+ ADD</span>')+'</div></button>').join('');
  return hero+'<section class="lt-map" id="ltmap"><div class="section-top"><p class="note">Every Godalming course. Tap one to add it, or use the form below.</p></div><div class="subject-filters" role="group" aria-label="Filter subjects">'+chips.map(c=>'<button class="filter-chip'+(c[0]===f?' active':'')+'" data-act="ptFilt" data-id="'+c[0]+'"'+(c[0]===f?' aria-pressed="true"':' aria-pressed="false"')+'>'+esc(c[1])+'</button>').join('')+'</div><div class="subject-map">'+cards+'</div></section>'}
 A.ptFilt=(b,id)=>{ui.ptf=id;render()};
 A.ptScroll=()=>{const m=document.getElementById('ltmap');if(m)m.scrollIntoView({behavior:'smooth',block:'start'})};
@@ -1608,7 +1871,27 @@ ui.fold={};
 function fold(k,title,body){return '<details class="fold" data-fold="'+k+'"'+(ui.fold[k]?' open':'')+'><summary>'+title+'</summary><div class="foldin">'+String(body).replace(/^<h2>[\s\S]*?<\/h2>(<p class="note">[\s\S]*?<\/p>)?/,'')+'</div></details>'}
 document.addEventListener('toggle',e=>{const d=e.target;if(d&&d.dataset&&d.dataset.fold)ui.fold[d.dataset.fold]=d.open},true);
 const anyOn=()=>Object.keys(SPEC).some(k=>isOn(k));
-function vToday(){const m=vTable();const hero=m.slice(0,m.indexOf('<section class="lt-map"'));if(!anyOn())return hero;return (state.introSeen?'':hero)+vHome()+fold('study','Other ways to study',vStudy())}
+function greet(){const h=new Date().getHours();return h<12?'Good morning':h<18?'Good afternoon':'Good evening'}
+function shortName(t){const i=t.name.indexOf(':');return i>0?t.name.slice(i+1).trim().replace(/^./,c=>c.toUpperCase()):t.name}
+function vIntro(){const ok=anyOn();return '<section class="intro-hero" aria-labelledby="intro-h"><div class="ih-copy"><p class="eyebrow">Welcome to Revision Lab</p><h1 id="intro-h">Make it stick.<br><em>By design.</em></h1><p class="lede">Revision Lab turns the revision you do into the next short session you need. It remembers what you’ve forgotten, spaces out your practice and keeps every topic in rotation.</p><div class="ih-acts"><button class="p lime" data-act="'+(ok?'introDone':'go')+'" data-id="setup">'+(ok?'Show me today’s session':'Set up your subjects')+'</button></div></div><ol class="ih-how" aria-label="How it works"><li><b>Read</b><span>Start each topic with its booklet and one-page knowledge organiser.</span></li><li><b>Recall</b><span>Close the booklet and test yourself with flashcards or a quick check.</span></li><li><b>Repeat</b><span>Each topic comes back just before you’d forget it, and your progress builds here.</span></li></ol></section>'}
+function vSession(){
+ const due=interleave(priority().filter(p=>isDue(p.x)));const ses=due.slice(0,4);const mins=ses.length*4;
+ const deck=LIB?cardDeck():[];const dueCards=deck.filter(d=>!d.rec.next||d.rec.next<=today()).length;
+ const d0=today();const all=allTopics();const revs=[];all.forEach(t=>tstate(t.id).reviews.forEach(r=>revs.push(r)));
+ const days=[...new Set(revs)].sort();const last=days.filter(x=>x<d0).pop();
+ const wk=addDays(d0,-6);const wkTopics=all.filter(t=>tstate(t.id).reviews.some(r=>r>=wk)).length;
+ const sec=all.filter(t=>rag(tstate(t.id))==='g').length;
+ let streak=0;for(let d=days.includes(d0)?d0:addDays(d0,-1);days.includes(d)&&streak<400;d=addDays(d,-1))streak++;
+ const nm=(state.student.name||'').trim().split(/\s+/)[0];
+ const date=new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
+ const first=ses[0]&&ses[0].t;
+ const list=ses.map(p=>'<li><a href="#l/'+encodeURIComponent(p.t.id)+'"><span class="dot '+rag(p.x)+'" aria-hidden="true"></span><span class="sn">'+esc(shortName(p.t))+'</span><span class="ss">'+esc(p.t.section)+'</span><span class="go" aria-hidden="true">→</span></a></li>').join('');
+ const card=first?'<section class="session" aria-labelledby="ses-h"><div class="ses-top"><p class="eyebrow">Today’s session</p><h2 id="ses-h">'+ses.length+' topic'+(ses.length>1?'s':'')+' <span>· about '+mins+' minutes</span></h2>'+(due.length>ses.length?'<p class="ses-more">'+(due.length-ses.length)+' more topic'+(due.length-ses.length>1?'s are':' is')+' due after these.</p>':'<p class="ses-more">A quick check on each, weakest first.</p>')+'</div><ol class="ses-list">'+list+'</ol><div class="ses-acts"><button class="p lime" data-act="goQuick" data-id="'+esc(first.id)+'">Start with '+esc(shortName(first))+'</button>'+(dueCards?'<button class="ghost" data-act="spaced" data-id="">'+(dueCards>60?'or review your flashcards':'or review '+dueCards+' flashcard'+(dueCards>1?'s':''))+'</button>':'')+'</div></section>'
+  :'<section class="session done" aria-labelledby="ses-h"><div class="ses-top"><p class="eyebrow">Today’s session</p><h2 id="ses-h">All caught up</h2><p class="ses-more">Nothing is due today. A few flashcards will keep it fresh.</p></div><div class="ses-acts"><button class="p lime" data-act="spaced" data-id="">Review flashcards</button></div></section>';
+ const stat=(v,l)=>'<div class="pg-stat"><b>'+v+'</b><span>'+l+'</span></div>';
+ const prog='<section class="pg" aria-labelledby="pg-h"><h2 id="pg-h">Since you started</h2><div class="pg-row">'+stat(wkTopics,'topic'+(wkTopics===1?'':'s')+' revised this week')+stat(sec+'<small> / '+all.length+'</small>','topics secure')+stat(streak,'day'+(streak===1?'':'s')+' in a row')+stat(last?esc(fmt(last)):'–','last time you revised')+'</div></section>';
+ return '<header class="greet"><p class="eyebrow">'+esc(date)+'</p><h1>'+greet()+(nm?', '+esc(nm):'')+'.</h1></header><div class="today-grid">'+card+prog+'</div>'}
+function vToday(){if(!anyOn())return vIntro();return (state.introSeen?vSession():vIntro())+vHome()+fold('study','Other ways to study',vStudy())}
 function vProgress(){if(!anyOn())return vTimetable();if(ui.quick)ui.fold.rate=true;const tt=vTimetable(),i=tt.indexOf('</p>')+4;return tt.slice(0,i)+fold('rate','Rate your topics and take a quick check',vDiagnose())+fold('week','Weekly plan, check-in and tutor share',vTrack())+tt.slice(i)}
 function vLibAll(){return ui.lib.edit?vLibGrid():vLibrary()}
 function vSetupAll(){if(!anyOn()&&ui.fold.map==null)ui.fold.map=true;const m=vTable();const map=m.slice(m.indexOf('<section class="lt-map"'));const s=vSetup();const i=s.indexOf('</p>')+4;return s.slice(0,i)+fold('map','Add a subject from the map',map)+s.slice(i)+fold('teach','Teacher tools','<p>Edit the course library: add or change links to files, see coverage, and export library.json to publish.</p><button data-act="libTeach">Edit the course library</button>')}
@@ -1642,28 +1925,44 @@ function vLibrary(){
  const groups=[];on.forEach(k=>SPEC[k].sections.forEach((s,si)=>groups.push({k,si,id:k+'.'+si,name:s[1],paper:s[0],ts:all.filter(x=>x.subj===k&&x.section===s[1])})));
  const chips=on.length>1?on.map(k=>[k,SPEC[k].name]):groups.map(g=>[g.id,g.name]);const f=L.f&&chips.some(c=>c[0]===L.f)?L.f:'';
  let h='<h2>Library</h2>'+tabs+'<div class="lb-bar"><label class="sr" for="lib-q">Search</label><input id="lib-q" type="search" placeholder="Search topics and files" value="'+esc(L.q||'')+'" data-libq="1"><div class="lb-chips">'+[['','All']].concat(chips).map(c=>'<button class="filter-chip'+(c[0]===f?' active':'')+'" data-act="lbFilt" data-id="'+esc(c[0])+'" aria-pressed="'+(c[0]===f)+'">'+esc(c[1])+'</button>').join('')+'</div></div>';
- let shown=0;
+ let shown=0;if(!TLIB_PUB&&!(TLIB.items||[]).length)return h+'<div class="lb-grid skel" aria-busy="true" aria-label="Loading topics">'+'<div class="sk sk-card"></div>'.repeat(9)+'</div>';
  groups.forEach(g=>{if(f&&f!==g.k&&f!==g.id)return;const ts=g.ts.filter(x=>!q||x.name.toLowerCase().includes(q)||lbItems(x).items.some(it=>String(it.title||'').toLowerCase().includes(q)));if(!ts.length)return;shown+=ts.length;
-  h+='<section class="lb-sec"><h3><span class="mono">'+esc(g.paper)+'</span>'+esc(on.length>1?SPEC[g.k].name+' · '+g.name:g.name)+'</h3><div class="lb-grid">'+ts.map(x=>{const n=lbItems(x).items.length;const st=rag(tstate(x.id));return '<a class="lb-card" href="#l/'+encodeURIComponent(x.id)+'" style="--fam:'+(TFAM[g.si]||'var(--accent)')+'"><span class="lb-sym">'+esc(lbSym(x))+'</span><span class="lb-name">'+esc(x.name)+'</span><span class="lb-meta"><span><span class="dot '+st+'"></span>'+LB_ST[st]+'</span><span>'+(n?n+' file'+(n>1?'s':''):'Make your own')+'</span></span></a>'}).join('')+'</div></section>'});
+  h+='<section class="lb-sec"><h3><span class="mono">'+esc(g.paper)+'</span>'+esc(on.length>1?SPEC[g.k].name+' · '+g.name:g.name)+'</h3><div class="lb-grid">'+ts.map(x=>{const n=lbItems(x).items.length;const st=rag(tstate(x.id));return '<a class="lb-card" href="#l/'+encodeURIComponent(x.id)+'">'+tPic(x)+'<span class="lb-name">'+esc(x.name)+'</span><span class="lb-meta">'+(st!=='none'?'<span><span class="dot '+st+'" aria-hidden="true"></span>'+LB_ST[st]+'</span>':'')+'<span>'+(n?n+' resource'+(n>1?'s':''):'Make your own')+'</span></span></a>'}).join('')+'</div></section>'});
  if(!shown)h+='<p class="note">Nothing matches that search.</p>';
  const course=tlItems('course');if(course.length&&!q)h+='<section class="lb-course"><h3>Whole course</h3><div>'+course.map(it=>tlLink(Object.assign({},it,{title:it.title||LT[it.type].l}))).join('')+'</div></section>';
  return h}
-function lbTopic(t){const {stem,items}=lbItems(t);const x=tstate(t.id);const st=rag(x);const si=Number(t.id.split('.')[1]);
- const row=it=>tlLink(Object.assign({},it,{title:lbClean(it,stem),variant:''}));
+function tPic(t,cls){const a=TART[t.id];if(a)return '<span class="tpic '+(cls||'')+'" style="background-image:url(\'https://commons.wikimedia.org/wiki/Special:FilePath/'+a[2]+'?width=200\')" role="img" aria-label="Portrait: '+esc(a[3])+'"></span>';return '<span class="tpic mono '+(cls||'')+'" aria-hidden="true">'+esc(lbSym(t))+'</span>'}
+const RIC={doc:'M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6',play:'M5 5h14v14H5zM10 9l5 3-5 3z',slides:'M4 5h16v11H4zM12 16v4M8 20h8',link:'M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1',cards:'M8 4h11v13H8zM5 7v13h11'};
+function rcard(it,stem,big,desc){const url=String(it.url||'');const u=tlSafe(it.url);const f=String(tlFmt(it)).toLowerCase();const html=/\.html?$/i.test(url);
+ const fl=html?'Opens in your browser':({docx:'Word document',pptx:'PowerPoint slides',pdf:'PDF',xlsx:'Spreadsheet',video:'Video',link:'Website',mp4:'Video',mp3:'Audio'}[f]||f.toUpperCase());
+ const ic=it.type==='video'||f==='video'?'play':it.type==='deck'?'slides':/flashcard/i.test(String(it.title||''))?'cards':(f==='link'&&!html)?'link':'doc';
+ const inner='<span class="rc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="'+RIC[ic]+'"/></svg></span><span class="rc-tx"><span class="rc-t lkt">'+esc(lbClean(it,stem))+'</span>'+(desc?'<span class="rc-d">'+esc(desc)+'</span>':'')+'<span class="rc-m">'+esc(fl)+(it.type==='video'&&it.note?' · '+esc(it.note):'')+'</span></span>';
+ const cls='lk rc'+(big?' big':'');
+ if(/^\/_blob\/[0-9a-f]+$/.test(url)||(/^(files|booklets|decks|epistemology|god|mind)\/|^Exam%20/.test(url)&&!html)){const nm=it.name||((it.title||'file')+'.'+tlFmt(it));return '<span role="button" tabindex="0" class="'+cls+' lkdl" data-act="getBooklet" data-href="'+esc(url)+'" data-name="'+esc(nm)+'" title="Download '+esc(nm)+'">'+inner+'</span>'}
+ return u?'<a class="'+cls+'" href="'+esc(u)+'" target="_blank" rel="noopener">'+inner+'</a>':'<span class="'+cls+' off">'+inner+'</span>'}
+function lbSkel(){return '<div class="skel" aria-busy="true" aria-label="Loading your topic"><div class="sk sk-head"></div><div class="sk sk-row"></div><div class="sk sk-row"></div><div class="sk sk-row short"></div></div>'}
+function lbTopic(t){if(!TLIB_PUB&&!(TLIB.items||[]).length)return '<a class="lb-back" href="#library">&larr; All topics</a>'+lbSkel();
+ const {stem,items}=lbItems(t);const x=tstate(t.id);const st=rag(x);
  const rev=revLinks(t.id,'').replace(/<a [^>]*\/course"[^>]*>[^<]*<\/a>/,'');
- const ti=it=>String(it.title||'');const pick=f=>items.filter(f);const ra=rev.match(/<a [\s\S]*?<\/a>/g)||[];const revMain=ra.filter(a=>/\/(flash|quizres|crossword|cloze|blurtsheet)"/.test(a)).join(''),revMore=ra.filter(a=>!/\/(flash|quizres|crossword|cloze|blurtsheet)"/.test(a)).join('');
+ const ti=it=>String(it.title||'');const pick=f=>items.filter(f);const ra=rev.match(/<a [\s\S]*?<\/a>/g)||[];
+ const raMain=ra.filter(a=>!/\/flash"/.test(a));
  const booklets=pick(it=>it.type==='booklet').sort((a,b)=>(a.variant==='annotated'?-1:1)-(b.variant==='annotated'?-1:1));
- const read=booklets.concat(pick(it=>it.type==='deck'),pick(it=>it.type==='organiser'),pick(it=>it.type==='handout'&&!/flashcard/i.test(ti(it))));
+ const ann=booklets.filter(b=>b.variant==='annotated'),org=pick(it=>it.type==='organiser');
+ const lead=org.slice(0,1).concat(ann.slice(0,1));const leadSet=new Set(lead);
+ const read=booklets.concat(org,pick(it=>it.type==='deck'),pick(it=>it.type==='handout'&&!/flashcard/i.test(ti(it)))).filter(it=>!leadSet.has(it));
  const watch=pick(it=>it.type==='video'||it.type==='more');
  const recall=pick(it=>it.type==='handout'&&/flashcard/i.test(ti(it)));
  const practise=pick(it=>it.type==='examq').concat(pick(it=>(it.type==='worksheet'&&!/scaffold/i.test(ti(it)))||it.type==='test'));
  const scaf=pick(it=>it.type==='worksheet'&&/scaffold/i.test(ti(it))).sort((a,b)=>(/25/.test(ti(b))?1:0)-(/25/.test(ti(a))?1:0));
  const write=scaf.slice(0,1).concat(pick(it=>it.type==='model'),scaf.slice(1));
- const steps=[['Read','Start with the annotated booklet.',read,''],['Watch','A short video to make it click.',watch,''],['Recall','Close the booklet and test your memory.',recall,revMain],['Practise','Answer real exam questions, then mark them.',practise,''],['Write','Plan and write the 25-marker.',write,'']].filter(s=>s[2].length||s[3]);
- const more=(a,x)=>(a.length||x)?'<details class="lb-more"><summary>'+(a.length+(x?(x.match(/<a /g)||[]).length:0))+' more</summary>'+(x?'<div class="lb-rev">'+x+'</div>':'')+a.map(row).join('')+'</details>':'';
- const body=steps.map(([lab,hint,its,chips],i)=>'<li class="lb-step"><span class="lb-num">'+(i+1)+'</span><div class="lb-sh"><b>'+lab+'</b><span>'+hint+'</span></div><div class="lb-sb lb-pills">'+(chips?chips+revMore:'')+its.map(row).join('')+'</div></li>').join('');
- return '<a class="lb-back" href="#library">&larr; All topics</a><div class="lb-head" style="--fam:'+(TFAM[si]||'var(--accent)')+'"><span class="lb-sym big">'+esc(lbSym(t))+'</span><div><p class="lb-kick">'+esc(SPEC[t.subj].name+' · '+t.section)+'</p><h2>'+esc(t.name)+'</h2><p class="lb-meta"><span><span class="dot '+st+'"></span>'+LB_ST[st]+'</span><span>'+items.length+' file'+(items.length===1?'':'s')+'</span></p></div><div class="lb-acts"><button class="p" data-act="goQuick" data-id="'+esc(t.id)+'">Quick check</button><button data-act="goMake" data-id="'+esc(t.id)+'">Make my own</button></div></div>'+
-  (steps.length?'<ol class="lb-route">'+body+'</ol>':'<div class="panel"><p>No course files for this topic yet. Make your own resources, or add your notes in <a href="#setup">Set up</a>.</p></div>')}
+ const L=libFor(t.id);const hasFlash=!!(L&&arr(L.flash).length),hasQuiz=!!(L&&arr(L.quiz).length);
+ const cards=(a,big)=>a.length?'<div class="rc-grid'+(big?' lead':'')+'">'+a.map(it=>rcard(it,stem,big,big?(it.type==='organiser'?'The whole topic on one page. Start here.':'The full topic, with teacher notes.'):'')).join('')+'</div>':'';
+ const recallBody=(hasFlash?'<div class="rc-primary"><button class="p lime tdflash" data-act="spaced" data-tid="'+esc(t.id)+'" data-id="'+esc(t.id)+'">Start spaced flashcards</button><p>Cards come back just before you’d forget them. About five minutes.</p></div>':hasQuiz?'<div class="rc-primary"><button class="p lime" data-act="goQuick" data-id="'+esc(t.id)+'">Start a quick check</button><p>Six questions from the course question bank, marked for you.</p></div>':'')+
+  '<details class="lb-ways"'+(!hasFlash&&!hasQuiz?' open':'')+'><summary>More ways to revise</summary><div class="ways">'+(hasFlash&&hasQuiz?'<button class="chipb" data-act="goQuick" data-id="'+esc(t.id)+'">Quick check</button>':'')+raMain.join('')+'<button class="chipb" data-act="goMake" data-id="'+esc(t.id)+'">Make my own</button></div>'+cards(recall)+'</details>';
+ const steps=[['Read','Start with the knowledge organiser, then the annotated booklet.',cards(lead,true)+cards(read)],['Watch','A short video to make it click.',cards(watch)],['Recall','Close the booklet and test your memory.',recallBody],['Practise','Answer real exam questions, then mark them.',cards(practise)],['Write','Plan and write the 25-marker.',cards(write)]].filter(s=>s[2]);
+ const body=steps.map(([lab,hint,html],i)=>'<li class="lb-step"><span class="lb-num" aria-hidden="true">'+(i+1)+'</span><div class="lb-sh"><h3>'+lab+'</h3><p>'+hint+'</p></div><div class="lb-sb">'+html+'</div></li>').join('');
+ return '<a class="lb-back" href="#library">&larr; All topics</a><div class="lb-head">'+tPic(t,'big')+'<div><p class="lb-kick">'+esc(SPEC[t.subj].name+' · '+t.section)+'</p><h2>'+esc(t.name)+'</h2><p class="lb-meta">'+(st!=='none'?'<span><span class="dot '+st+'" aria-hidden="true"></span>'+LB_ST[st]+'</span>':'')+(x.reviews.includes(today())?'<span class="revdone">&#10003; Revised today</span>':'')+'<span>'+items.length+' resource'+(items.length===1?'':'s')+'</span></p></div></div>'+
+  (items.length||hasFlash||hasQuiz?'<ol class="lb-route">'+body+'</ol>':'<div class="panel"><p>No course files for this topic yet. Make your own resources, or add your notes in <a href="#setup">Set up</a>.</p><button data-act="goMake" data-id="'+esc(t.id)+'">Make my own</button></div>')}
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('.lb-route a,.lb-route .lk,.tdflash');if(!a)return;const m=location.hash.match(/^#l\/(.+)$/);const id=a.dataset.tid||(m&&decodeURIComponent(m[1]));if(!id)return;if(!topicById(id))return;if(!tstate(id).reviews.includes(today()))logReview(id,null)},true);
 A.lbTab=(b,id)=>{ui.lib.tab=id;render()};
 A.lbFilt=(b,id)=>{ui.lib.f=id;render()};
