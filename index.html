@@ -1,33 +1,72 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-<script>try{document.documentElement.dataset.theme="b";document.documentElement.dataset.skin="lab"}catch(e){document.documentElement.dataset.theme="b"}
-document.documentElement.classList.add('brand-wait');setTimeout(function(){document.documentElement.classList.add('brand-ok')},3000)</script>
-<style>html.brand-wait:not(.brand-ok) .brand h1,html.brand-wait:not(.brand-ok) .brand #who{visibility:hidden}</style>
 <meta charset="utf-8">
-<meta name="theme-color" content="#fbfbf9">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Revision Lab</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&family=Inter+Tight:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" id="gfonts">
-<script>(function(){var d=document.documentElement,l=document.getElementById('gfonts'),ok=function(){d.classList.add('brand-ok')},go=function(){try{Promise.all([document.fonts.load('800 16px Inter'),document.fonts.load('500 10px "DM Mono"')]).then(ok,ok)}catch(e){ok()}};if(l.sheet)go();else{l.addEventListener('load',go);l.addEventListener('error',ok)}})()</script>
+<script>document.documentElement.dataset.theme="b";document.documentElement.dataset.skin="lab"</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Revision Lab · AQA A-level Philosophy</title>
+<meta name="description" content="Revision Lab: a calm, spaced revision planner for AQA A-level Philosophy (7172) students at Godalming College. Booklets, knowledge organisers, flashcards and quick checks for every topic.">
+<meta name="theme-color" content="#163c31">
+<meta name="color-scheme" content="light dark">
+<meta name="application-name" content="Revision Lab">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Revision Lab">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Revision Lab">
+<meta property="og:title" content="Revision Lab · AQA A-level Philosophy">
+<meta property="og:description" content="Your topics, your booklets and spaced flashcards in one calm place. Made for AQA A-level Philosophy (7172) at Godalming College.">
+<meta property="og:url" content="https://omcadoo.github.io/Revision-Lab/">
+<meta property="og:image" content="https://omcadoo.github.io/Revision-Lab/icons/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Revision Lab: make it stick, by design">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/dm-mono-500.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-/* VOICE calm, intelligent, confident: a study instrument, never a toy
-   IDEA a quiet lab notebook: the course laid out precisely, colour only where it means something
-   PICTURE a warm paper page, a neat sidebar, tables and cards ruled with hairlines
-   COLOUR warm off-white ground, charcoal-navy ink, one muted blue for action; green/amber/red only for status
-   TYPE Geist for the interface, Geist Mono for numbers, Source Serif 4 for long reading
-   LAYOUT fixed left sidebar (top bar on small screens); 1120px content; tables over cards */
+/* REVISION LAB DESIGN SYSTEM
+   VOICE calm, intelligent, confident: a study instrument, never a toy
+   BRAND forest #163c31 and lime #d6f568 on warm cream; one lime (or forest) primary action per screen
+   TYPE Inter for everything you read, DM Mono for small labels and numbers (self-hosted, OFL)
+   TOKENS one set below: colour, type scale, spacing, radius, shadow. Dark mode swaps the colour tokens only. */
+@font-face{font-family:"Inter";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/inter-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Inter";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/inter-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+/* the wordmark never shows a fallback font: it waits (block) for the same preloaded file */
+@font-face{font-family:"Inter Brand";font-style:normal;font-weight:400 800;font-display:block;src:url(fonts/inter-latin.woff2) format("woff2")}
+@font-face{font-family:"DM Mono";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/dm-mono-400.woff2) format("woff2")}
+@font-face{font-family:"DM Mono";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/dm-mono-500.woff2) format("woff2")}
 :root{color-scheme:light;
- --bg:#faf9f6;--surface:#f1f0ec;--panelc:#ffffff;--ink:#1b2330;--mute:#5c6573;--soft:#8a919c;--line:#e3e1db;--line2:#d2cfc6;
- --accent:#3e6a9e;--accentH:#335b88;--accentT:#e8eef6;
- --g:#2f7d57;--a:#b7791f;--r:#b4493f;--n:#d9d6ce;--gT:#e6f2ec;--aT:#f7eedd;--rT:#f6e5e2;
- --phil:#4f5b93;--psych:#2f7a78;
- --band:var(--accent);--bandInk:#ffffff;--hi:var(--accent);--blue:var(--accent);--blueT:var(--accentT);--red:var(--r);--glass:var(--surface);--bg2:#ffffff;--panel:var(--panelc);
- --side:248px;--rad:6px;--radP:10px;
- --sans:Geist,"Segoe UI Variable Text","Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
- --monof:"Geist Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
- --serif:"Source Serif 4",Georgia,"Times New Roman",serif}
+ /* colour: brand */
+ --forest:#163c31;--forest2:#214e3f;--forest3:#2d6450;--acid:#d6f568;--acidH:#e4fb8f;--onForest:#eef4e6;--onForestMute:#c3d2c4;
+ /* colour: surfaces and ink (all text tokens >= 4.5:1 on --bg and --panelc) */
+ --bg:#f4f3ec;--surface:#eeefe8;--panelc:#fffefa;--ink:#172620;--mute:#53625a;--soft:#5d6b62;--line:#dfe3da;--line2:#cfd8cd;
+ --accent:#163c31;--accentH:#245642;--accentT:#e6eee0;--sage:#5d7a45;--focus:#2d6450;--topbar:rgba(244,243,236,.9);
+ /* colour: status (dots and bars; text uses the darker ink versions) */
+ --g:#4f8a3f;--a:#c98a22;--r:#c4553a;--n:#d4d8cf;--gT:#e8f0de;--aT:#f7ecd6;--rT:#f8e4dc;--gInk:#2f6630;--aInk:#7a5214;--rInk:#8a3229;
+ --phil:#163c31;--psych:#426c52;
+ /* type */
+ --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--disp:var(--sans);--serif:var(--sans);--brandf:"Inter Brand","Inter",system-ui,sans-serif;
+ --monof:"DM Mono",ui-monospace,"SF Mono",Consolas,monospace;
+ --fs-xs:12px;--fs-sm:13.5px;--fs-base:15px;--fs-md:17px;--fs-lg:22px;--fs-xl:clamp(28px,3.2vw,40px);--fs-2xl:clamp(34px,5vw,58px);
+ /* space, radius, shadow */
+ --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:64px;
+ --rad:8px;--radP:12px;--radL:20px;--radF:999px;
+ --shadow-sm:0 4px 14px rgba(28,50,39,.04);--shadow:0 22px 60px rgba(28,50,39,.1);
+ --side:236px;--tabbar:0px;
+ /* legacy aliases used by older components */
+ --band:var(--accent);--bandInk:#fff;--hi:var(--accent);--blue:var(--accent);--blueT:var(--accentT);--red:var(--r);--glass:var(--surface);--bg2:var(--panelc);--panel:var(--panelc)}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;
+ --bg:#0c1814;--surface:#11201b;--panelc:#152721;--ink:#e9f0e7;--mute:#b3c1b7;--soft:#a5b5aa;--line:#24392f;--line2:#33493f;
+ --accent:#d6f568;--accentH:#e4fb8f;--accentT:#1d352b;--sage:#a9c98a;--focus:#d6f568;--topbar:rgba(12,24,20,.9);
+ --g:#86c26a;--a:#e3b158;--r:#ef8a6f;--n:#3a4b43;--gT:#1b3324;--aT:#382d17;--rT:#3a221e;--gInk:#a8dc8c;--aInk:#f0c879;--rInk:#f6a892;
+ --phil:#2d6450;--psych:#4f8064;--shadow-sm:none;--shadow:0 22px 60px rgba(0,0,0,.45)}}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip;min-height:100vh}
@@ -302,82 +341,81 @@ td:last-child button{margin:0 4px 4px 0}
 .tgrid .tp::after{content:counter(sec) "." counter(pt)}
 
 /* ===== Top-bar layout, used by A and C ===== */
-html[data-theme=a] .top,html[data-theme=c] .top{position:sticky;inset:auto;top:0;width:auto;flex-direction:row;align-items:center;gap:28px;padding:0 32px;border-right:0;overflow:visible}
-html[data-theme=a] .toprow,html[data-theme=c] .toprow{flex-direction:row;align-items:center;gap:28px}
-html[data-theme=a] .toprow p,html[data-theme=c] .toprow p{display:none}
-html[data-theme=a] nav,html[data-theme=c] nav{flex-direction:row;order:1;flex:1;overflow-x:auto;scrollbar-width:none}
-html[data-theme=a] .count,html[data-theme=c] .count{order:2;flex-direction:row;border:0;background:none;padding:0;gap:18px}
-html[data-theme=a] .chip,html[data-theme=c] .chip{border:0;padding:0;gap:6px}
-html[data-theme=a] .chip b,html[data-theme=c] .chip b{order:0}
-html[data-theme=a] .top>.toprow{order:0}
-html[data-theme=a] main,html[data-theme=c] main,html[data-theme=a] .foot,html[data-theme=c] .foot{margin-left:auto;margin-right:auto;max-width:1240px}
-html[data-theme=a] .top,html[data-theme=c] .top{display:flex}
-html[data-theme=a] .top .count,html[data-theme=c] .top .count{margin-left:auto}
+
+
+
+
+
+
+
+
+
+
+
 
 /* ===================== A · INSTRUMENT ===================== */
-html[data-theme=a]{--bg:#eaeae6;--surface:#f4f4f1;--panelc:#f4f4f1;--ink:#111;--mute:#55554f;--soft:#6b6b66;--line:#c9c9c3;--line2:#111;--accent:#ff4f12;--accentH:#ff6a35;--accentT:#ffd9c9;--rad:0px;--radP:0px;--g:#1e9e5a;--a:#d19100;--r:#d93025;--n:#b5b5ae;--gT:#dcefe3;--aT:#f6ebcc;--rT:#f8dcd9;--sans:"Inter Tight",system-ui,sans-serif;--monof:"IBM Plex Mono",ui-monospace,monospace;--serif:"Inter Tight",system-ui,sans-serif}
-html[data-theme=a] body{font-family:var(--monof);font-size:14px;background:var(--bg)}
-html[data-theme=a] h1,html[data-theme=a] h2,html[data-theme=a] h3{font-family:var(--sans);letter-spacing:-.03em}
-html[data-theme=a] h2{font-size:34px}
-html[data-theme=a] .top{background:var(--bg);border-bottom:1px solid #111;min-height:60px}
-html[data-theme=a] .logo{border-radius:0;background:#111;width:26px;height:26px}
-html[data-theme=a] .logo::after{background:var(--accent)}
-html[data-theme=a] nav{counter-reset:n;gap:0}
-html[data-theme=a] nav a{counter-increment:n;border-radius:0;padding:0 12px;line-height:60px;font:500 12px var(--monof);letter-spacing:.06em;text-transform:uppercase;color:#6b6b66;background:none}
-html[data-theme=a] nav a::before{content:"0" counter(n) " ";font-size:10px;color:#8a8a84}
-html[data-theme=a] nav a[aria-current=page]{color:#111;background:none;box-shadow:inset 0 -3px 0 var(--accent);font-weight:600}
-html[data-theme=a] .chip span{font:500 10px var(--monof);letter-spacing:.06em;text-transform:uppercase}
-html[data-theme=a] .chip b{font:500 20px/1 var(--monof)}
-html[data-theme=a] button{font:500 12px var(--monof);letter-spacing:.05em;text-transform:uppercase;border-color:#111;background:transparent;min-height:38px;padding:8px 16px}
-html[data-theme=a] button:hover{background:#fff}
-html[data-theme=a] button.p{background:var(--accent);border-color:var(--accent);color:#111;font-weight:600}
-html[data-theme=a] button.p:hover{background:var(--accentH)}
-html[data-theme=a] .links button,html[data-theme=a] .cwclues button{text-transform:none;letter-spacing:0;font-family:var(--sans);font-size:14px}
-html[data-theme=a] .panel,html[data-theme=a] .res,html[data-theme=a] .paper,html[data-theme=a] .card,html[data-theme=a] .argbox{border-color:var(--line);background:var(--surface)}
-html[data-theme=a] .hero{background:var(--surface);border:1px solid #111;padding:36px}
-html[data-theme=a] .hero .eyebrow{font:500 11px var(--monof);letter-spacing:.08em;text-transform:uppercase}
-html[data-theme=a] .hero h2{font-size:60px;letter-spacing:-.045em;line-height:1}
-html[data-theme=a] .hero .facts{border:1px solid var(--line);background:#fff;padding:0;gap:0}
-html[data-theme=a] .hero .facts>span{padding:10px 14px;border-left:1px solid var(--line);font-size:12px}
-html[data-theme=a] .hero .facts>span:first-child{border-left:0}
-html[data-theme=a] .sel{background:#111;border-radius:0}
-html[data-theme=a] .sel.big{border-radius:0}
-html[data-theme=a] .subjtitle{border-top:1px solid #111}
-html[data-theme=a] .shelfhead h3{font:600 12px var(--monof);letter-spacing:.08em;text-transform:uppercase}
-html[data-theme=a] .tgrid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px}
-html[data-theme=a] .tp{background:var(--surface);border:1px solid var(--line);border-radius:0;min-height:96px;padding:28px 10px 10px}
-html[data-theme=a] .tp:hover{background:#fff;border-color:#111;box-shadow:none}
-html[data-theme=a] .tp[aria-pressed=true]{border-color:#111;box-shadow:inset 0 0 0 1px #111;background:#fff}
-html[data-theme=a] .tgrid .tp::after{position:absolute;top:9px;left:10px;font:500 10px var(--monof);color:#6b6b66}
-html[data-theme=a] .tp::before{content:"";position:absolute;top:10px;right:10px;width:8px;height:8px;border-radius:50%;background:var(--st,#b5b5ae)}
-html[data-theme=a] .tp.none{--st:#b5b5ae}
-html[data-theme=a] .tp .due{top:auto;bottom:10px;right:10px;width:6px;height:6px;border-radius:0;background:var(--accent)}
-html[data-theme=a] .tp .pre{font:500 10px var(--monof);text-transform:uppercase;letter-spacing:.04em}
-html[data-theme=a] .tp .hd{font:500 14px/1.25 var(--sans)}
-html[data-theme=a] .tp .meter i{height:3px;box-shadow:none;background:#dcdcd6;border-radius:0}
-html[data-theme=a] .tp .meter i b{border-radius:0}
-html[data-theme=a] .nextcard{border-radius:0;background:var(--surface)}
-html[data-theme=a] .mode button{text-transform:none;letter-spacing:0;font:600 15px var(--sans);border-color:var(--line);background:var(--surface)}
-html[data-theme=a] .mode button[aria-pressed=true]{border-color:#111;background:#111;color:#f4f4f1;box-shadow:none}
-html[data-theme=a] .mode button[aria-pressed=true] small{color:#c9c9c3}
-html[data-theme=a] .mode small{font-family:var(--sans)}
-html[data-theme=a] th{background:#111;color:#eaeae6;font:500 11px var(--monof);letter-spacing:.06em;text-transform:uppercase}
-html[data-theme=a] input,html[data-theme=a] select,html[data-theme=a] textarea{border-color:#111;background:#fff;font-family:var(--monof);font-size:13px}
-html[data-theme=a] .cwgrid{border:2px solid #111;gap:1px;background:#111}
-html[data-theme=a] .cwcell{box-shadow:none}
-html[data-theme=a] .cwcell:focus-within{background:var(--accent)}
-html[data-theme=a] .cwcell.hl{background:#ffd9c9}
-html[data-theme=a] .cwclues button.hl{background:#111;color:#f4f4f1}
-html[data-theme=a] .cwclues button.hl b{color:#ff8a5c}
-html[data-theme=a] .gap{border-bottom-color:#111;background:#fff;font-family:var(--monof)}
-html[data-theme=a] .gapt,html[data-theme=a] .argbox li,html[data-theme=a] .cornell{font-family:var(--sans)}
-html[data-theme=a] .demo{border-radius:0;border-color:#111;font-family:var(--monof);font-size:12px}
-html[data-theme=a] .tag{border-radius:0;font-family:var(--monof);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
-html[data-theme=a] .kpi,html[data-theme=a] .kpi div{border-color:var(--line);border-radius:0}
-html[data-theme=a] .kpi b{font-size:34px}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* ===================== B · WORKBENCH ===================== */
-html[data-theme=b]{--bg:#fbfaf8;--surface:#f3f2ef;--panelc:#fff;--ink:#15171c;--mute:#5d616a;--line:#e6e4df;--line2:#dedbd4;--accent:#3b63a8;--accentH:#2f5290;--accentT:#e8eef8;--rad:7px;--radP:10px;--sans:"Inter Tight",system-ui,sans-serif;--monof:"JetBrains Mono",ui-monospace,monospace;--side:236px}
 html[data-theme=b] body{font-size:14px;letter-spacing:-.005em}
 html[data-theme=b] h2{font-size:24px}
 html[data-theme=b] nav a{font-size:14px;padding:6px 10px}
@@ -405,67 +443,67 @@ html[data-theme=b] button{border-radius:7px}
 html[data-theme=b] .mode button{border-radius:10px}
 
 /* ===================== C · LIVING TEXTBOOK ===================== */
-html[data-theme=c]{--bg:#fbf8f3;--surface:#f3eee5;--panelc:#fff;--ink:#1e1d1b;--mute:#55514b;--soft:#77726a;--line:#e7e1d6;--line2:#cdc6ba;--accent:#2f6fcf;--accentH:#255eb5;--accentT:#e3edfb;--rad:10px;--radP:16px;--sans:"Inter Tight",system-ui,sans-serif;--serif:"Newsreader",Georgia,serif;--monof:"Inter Tight",system-ui,sans-serif;--ch:#3d7dd8;--cht:#e3edfb}
-html[data-theme=c] body{font-size:15px}
-html[data-theme=c] h1,html[data-theme=c] h2{font-family:var(--serif);font-weight:400;letter-spacing:-.02em}
-html[data-theme=c] h2{font-size:38px}
-html[data-theme=c] h3{font-family:var(--serif);font-weight:500;font-size:20px}
-html[data-theme=c] .top{background:rgba(251,248,243,.94);border-bottom:1px solid var(--line);min-height:64px}
-html[data-theme=c] .toprow h1{font:500 21px var(--serif)}
-html[data-theme=c] .logo{border-radius:50%;width:28px;height:28px;background:var(--ch)}
-html[data-theme=c] .logo::after{display:none}
-html[data-theme=c] nav{gap:20px}
-html[data-theme=c] nav a{padding:20px 0;border-radius:0;color:#6e6a63;background:none}
-html[data-theme=c] nav a[aria-current=page]{color:var(--ink);background:none;box-shadow:inset 0 -2px 0 var(--ink)}
-html[data-theme=c] .chip b{font:600 15px var(--sans)}
-html[data-theme=c] button{border-radius:999px;border-width:1.5px;border-color:var(--ink);padding:8px 16px}
-html[data-theme=c] button.p{background:var(--accent);border-color:var(--accent)}
-html[data-theme=c] .links button,html[data-theme=c] .cwclues button,html[data-theme=c] .mode button,html[data-theme=c] .conf button,html[data-theme=c] .tp{border-radius:var(--radP)}
-html[data-theme=c] .cwclues button,html[data-theme=c] .links button{border-radius:10px}
-html[data-theme=c] .hero{border:0;background:#fff;border-radius:20px;box-shadow:0 1px 0 var(--line)}
-html[data-theme=c] .hero .eyebrow{color:var(--accent);font-weight:600}
-html[data-theme=c] .hero h2{font-size:52px;line-height:1.02}
-html[data-theme=c] .sel{border-radius:50%;aspect-ratio:1;width:56px;align-items:center;justify-content:center;padding:0;background:var(--ch)}
-html[data-theme=c] .sel .n{display:none}
-html[data-theme=c] .sel .s{margin:0;font:400 26px var(--serif)}
-html[data-theme=c] .sel.big{width:170px;border-radius:50%;padding:0}
-html[data-theme=c] .sel.big .s{font-size:72px}
-html[data-theme=c] .sel.big .nm,html[data-theme=c] .sel.big .pc{display:none}
-html[data-theme=c] .subjtitle{border-top:0}
-html[data-theme=c] #view>section:nth-of-type(3){--ch:#3d7dd8;--cht:#e3edfb}
-html[data-theme=c] #view>section:nth-of-type(4){--ch:#d9533f;--cht:#fbe7e3}
-html[data-theme=c] #view>section:nth-of-type(5){--ch:#c98a1f;--cht:#f8eedb}
-html[data-theme=c] #view>section:nth-of-type(6){--ch:#2f9384;--cht:#dff1ee}
-html[data-theme=c] #view>section.shelf:has(.tgrid){background:var(--cht);border-radius:18px;padding:18px 22px 14px;margin-bottom:12px}
-html[data-theme=c] #view>section.shelf:has(.tgrid) .shelfhead h3{font-size:26px}
-html[data-theme=c] #view>section.shelf:has(.tgrid) .shelfhead h3::before{content:counter(sec) "  ";color:var(--ch);font-size:30px}
-html[data-theme=c] .tgrid{grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:4px 8px}
-html[data-theme=c] .tp{background:transparent;border:0;align-items:center;text-align:center;min-height:0;padding:8px 4px;gap:2px}
-html[data-theme=c] .tp:hover{background:rgba(255,255,255,.6);box-shadow:none}
-html[data-theme=c] .tp[aria-pressed=true]{background:#fff;box-shadow:0 0 0 2px var(--ch)}
-html[data-theme=c] .tgrid .tp::after{display:none}
-html[data-theme=c] .tp .pre{display:none}
-html[data-theme=c] .tp .hd{font-size:13px;font-weight:500;line-height:1.25;padding:0}
-html[data-theme=c] .tp .meter{order:-1;flex-direction:column;gap:4px;padding:0 0 6px;margin:0;font:500 11px var(--sans);color:var(--mute)}
-html[data-theme=c] .tp .meter i{flex:none;width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 1.5px var(--ch);transform:rotate(-90deg)}
-html[data-theme=c] .tp .meter i b{background:var(--ch);border-radius:0}
-html[data-theme=c] .tp.none .meter i{box-shadow:inset 0 0 0 1.5px #cdc6ba;background:transparent}
-html[data-theme=c] .tp .due{top:6px;right:18px;background:var(--ch)}
-html[data-theme=c] .nextcard{border-radius:16px;border:0;box-shadow:0 1px 0 var(--line)}
-html[data-theme=c] .mode button{border-color:var(--line)}
-html[data-theme=c] .mode button[aria-pressed=true]{background:var(--accentT);border-color:var(--accent);box-shadow:none}
-html[data-theme=c] .cwgrid{gap:3px;background:transparent;border:0}
-html[data-theme=c] .cwgrid .b{background:transparent}
-html[data-theme=c] .cwcell{border-radius:5px;box-shadow:inset 0 0 0 1px #cdc6ba}
-html[data-theme=c] .cwcell input{font-family:var(--serif)}
-html[data-theme=c] .cwcell.hl{background:#cfe0f8}
-html[data-theme=c] .cwcell:focus-within{background:var(--accent)}
-html[data-theme=c] .cwcell:focus-within input{color:#fff}
-html[data-theme=c] .cwclues h3{font:500 20px var(--serif);text-transform:none;letter-spacing:0;color:var(--ink)}
-html[data-theme=c] .cwclues button.hl{background:var(--accentT)}
-html[data-theme=c] .panel,html[data-theme=c] .res{border:0;box-shadow:0 1px 0 var(--line);border-radius:18px}
-html[data-theme=c] th{background:var(--surface)}
-html[data-theme=c] .demo{border-radius:999px}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* ===== Direction switcher (prototype only) ===== */
 .dirsw{position:fixed;right:16px;bottom:16px;z-index:100;display:flex;align-items:center;gap:4px;padding:5px;border-radius:999px;background:#1b1d22;color:#fff;font:500 12px/1 system-ui,sans-serif;box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}
@@ -474,58 +512,58 @@ html[data-theme=c] .demo{border-radius:999px}
 .dirsw button[aria-pressed=true]{background:#fff;color:#1b1d22}
 .dirsw button:focus-visible{outline:2px solid #8fb0d6;outline-offset:2px}
 /* review fixes */
-html[data-theme=a] .tp,html[data-theme=a] .opt,html[data-theme=a] .mode button,html[data-theme=a] .links button,html[data-theme=a] .cwclues button,html[data-theme=a] .conf button,html[data-theme=a] .dirsw button{text-transform:none;letter-spacing:0}
-html[data-theme=a] .tp .pre{text-transform:uppercase;letter-spacing:.04em}
-html[data-theme=a] .opt{font:400 15px var(--sans)}
-html[data-theme=a] .links button{color:#111;text-decoration:underline;text-underline-offset:3px;font-weight:500}
-html[data-theme=a] .links button:hover{color:var(--accent);background:none}
-html[data-theme=c] .tp .due{display:none}
+
+
+
+
+
+
 .dirsw{right:auto;left:16px}
-html[data-theme=a] .tp .due{top:11px;bottom:auto;right:24px}
+
 
 /* ===== A · Instrument with flasks ===== */
-html[data-theme=a] .tgrid{gap:0;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));border-top:1px solid #111;border-left:1px solid var(--line);padding:0;margin-top:8px}
-html[data-theme=a] .tp{background:transparent;border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);align-items:center;text-align:center;padding:30px 10px 14px;min-height:178px;gap:3px}
-html[data-theme=a] .tp:hover{background:#fff;border-color:var(--line);box-shadow:none}
-html[data-theme=a] .tp[aria-pressed=true]{background:#fff;box-shadow:inset 0 0 0 2px #111}
-html[data-theme=a] .tp .meter{order:-1;position:relative;flex-direction:column;gap:6px;margin:0 0 8px;padding:11px 0 0;font:500 11px var(--monof);color:#4a4a46}
-html[data-theme=a] .tp .meter::before{content:"";position:absolute;top:0;left:50%;width:12px;height:13px;margin-left:-7.5px;border:1.5px solid #111;border-bottom:0;background:#fff;z-index:1}
-html[data-theme=a] .tp .meter i{flex:none;width:54px;height:54px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 1.5px #111;transform:rotate(-90deg)}
-html[data-theme=a] .tp .meter i b{background:var(--st,#b5b5ae);border-radius:0}
-html[data-theme=a] .tp.none .meter i{box-shadow:inset 0 0 0 1.5px #b5b5ae;background:repeating-linear-gradient(0deg,transparent 0 5px,#e4e4df 5px 6px)}
-html[data-theme=a] .tp.none .meter::before{border-color:#b5b5ae}
-html[data-theme=a] .tp .pre{margin-top:2px}
-html[data-theme=a] .tp .hd{font:500 13.5px/1.25 var(--sans);padding:0}
-html[data-theme=a] .tp .pre,html[data-theme=a] .tp .hd{padding-right:0}
-html[data-theme=a] .tp .due{top:11px;right:24px}
-html[data-theme=a] .shelf{margin-bottom:30px}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* bring the flask map above the fold */
-html[data-theme=a] #view{display:flex;flex-direction:column}
-html[data-theme=a] #view>.demo{order:-1;align-self:flex-start}
-html[data-theme=a] #view>.hero{order:0;padding:22px 28px;margin-bottom:22px}
-html[data-theme=a] #view>.hero h2{font-size:44px}
-html[data-theme=a] #view>.hero .sel.big{width:120px;padding:12px}
-html[data-theme=a] #view>.hero .sel.big .s{font-size:52px}
-html[data-theme=a] #view>.intro{order:1;margin-top:0!important}
-html[data-theme=a] #view>.subjtitle{order:1;margin-top:18px;padding-top:16px}
-html[data-theme=a] #view>section.shelf:has(.tgrid){order:1}
-html[data-theme=a] #view>section.shelf:not(:has(.tgrid)){order:2;margin-top:20px}
-html[data-theme=a] main{padding-top:22px}
-html[data-theme=a] #view>.demo{order:5;margin-top:24px}
-html[data-theme=a] #view>.intro{display:none}
-html[data-theme=a] #view>.hero{padding:18px 24px;margin-bottom:14px;gap:20px}
-html[data-theme=a] #view>.hero .eyebrow{margin-bottom:6px}
-html[data-theme=a] #view>.hero h2{font-size:38px;margin-bottom:10px}
-html[data-theme=a] #view>.hero .facts{margin-bottom:14px}
-html[data-theme=a] #view>.hero .links{margin-top:8px}
-html[data-theme=a] #view>.hero .sel.big{width:96px;padding:10px}
-html[data-theme=a] #view>.hero .sel.big .s{font-size:40px}
-html[data-theme=a] #view>.hero .sel.big .nm,html[data-theme=a] #view>.hero .sel.big .pc{font-size:10px}
-html[data-theme=a] #view>.subjtitle{margin-top:6px;padding-top:12px;gap:12px}
-html[data-theme=a] #view>.subjtitle h2{font-size:22px}
-html[data-theme=a] #view>.subjtitle .sel{width:40px}
-html[data-theme=a] #view>.subjtitle .sel .s{font-size:18px}
-html[data-theme=a] #view>.subjtitle .sel .n{display:none}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* ===== Library (Instrument style) ===== */
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -567,13 +605,12 @@ table.libt td{min-width:110px;background:transparent}
 .filebtn:focus-within{outline:2px solid var(--accent);outline-offset:2px}
 .libform .field small{font-size:12px;margin-top:2px}
 
-html[data-theme=a] table.libt tbody th{background:var(--surface);color:#111;font:500 13px/1.35 var(--sans);text-transform:none;letter-spacing:0}
-html[data-theme=a] table.libt tbody th .mono{font-family:var(--monof)}
+
+
 .cwgrid{gap:1px!important;background:#111!important;border:3px solid #111!important;border-radius:0!important;padding:0!important}.cwgrid .b{background:#111!important;border-radius:0!important}.cwcell{border-radius:0!important;box-shadow:none!important;background:#fff}.cwcell .no{font-size:9px;line-height:1;top:2px;left:2px}.cwcell input{border-radius:0!important}
 .crumbs{font-size:13px;margin:4px 0 2px;opacity:.8}.restitle{margin:2px 0 10px}.revnav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}.revl{display:inline-block;border:1px solid currentColor;padding:4px 9px;font:500 12.5px/1.3 var(--sans);text-decoration:none;color:inherit;background:transparent}.revl:hover,.revl:focus-visible{text-decoration:underline}.revl.on{background:#1B1F3B;color:#fff;border-color:#1B1F3B}.revcell{min-width:260px}.revcell .revl{margin:2px 3px 2px 0;font-size:11.5px;padding:3px 7px}
 html[data-theme] nav.revnav a.revl{display:inline-block;width:auto;margin:0;padding:6px 12px;border:1px solid var(--line2);border-radius:999px;background:var(--panelc);color:var(--ink);font:500 13px/1.3 var(--sans);text-decoration:none}html[data-theme] nav.revnav a.revl:hover{border-color:var(--accent);color:var(--accent)}html[data-theme] nav.revnav a.revl.on{background:var(--accent);border-color:var(--accent);color:#fff}html[data-theme] nav.revnav{display:flex;flex-direction:row;flex-wrap:wrap;align-items:flex-start;width:auto;gap:8px;margin:6px 0 18px}
 /* ===================== LAB SKIN (matches /lab/) ===================== */
-html[data-theme][data-skin=lab]{--bg:#fbfbf9;--surface:#f4f4f1;--panelc:#fff;--ink:#0e1116;--mute:#5f6670;--soft:#8b919a;--line:#e6e6e1;--line2:#d6d6cf;--accent:#0e1116;--accentH:#2a2f38;--accentT:#eef0f3;--rad:999px;--radP:14px;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--disp:"Inter Tight","Inter",system-ui,sans-serif;--monof:"JetBrains Mono",ui-monospace,Consolas,monospace;--phil:#0e1116;--psych:#2f7d6d}
 html[data-theme][data-skin=lab] body{font-size:14.5px;letter-spacing:0;position:relative;font-feature-settings:"ss01","cv11"}
 html[data-theme][data-skin=lab] body::before{content:"";position:absolute;left:0;right:0;top:0;height:680px;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:32px 32px;-webkit-mask-image:linear-gradient(#000,transparent);mask-image:linear-gradient(#000,transparent);opacity:.75;pointer-events:none;z-index:0}
 html[data-theme][data-skin=lab] h1,html[data-theme][data-skin=lab] h2,html[data-theme][data-skin=lab] h3{font-family:var(--disp);letter-spacing:-.03em}
@@ -673,7 +710,6 @@ html[data-theme][data-skin=lab] .tart figcaption a:hover{color:var(--ink)}
 
 
 /* ===== Forest skin: the site-wide look (from the Revision Lab mockup) ===== */
-html[data-theme][data-skin=lab]{--bg:#f4f3ec;--surface:#eeefe8;--panelc:#fffefa;--ink:#172620;--mute:#66746b;--soft:#89958b;--line:#dfe3da;--line2:#cfd8cd;--accent:#163c31;--accentH:#245642;--accentT:#e6eee0;--forest:#163c31;--forest2:#214e3f;--acid:#d6f568;--sage:#90a96d;--g:#5f8f4e;--a:#d39a3a;--r:#db785c;--gT:#e8f0de;--aT:#f7ecd6;--rT:#f8e4dc;--rad:8px;--radP:12px;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--disp:"Inter",system-ui,sans-serif;--monof:"DM Mono",ui-monospace,Consolas,monospace;--phil:#163c31;--psych:#426c52;--shadow:0 22px 60px rgba(28,50,39,.1)}
 html[data-theme][data-skin=lab] body{background:var(--bg);color:var(--ink)}
 html[data-theme][data-skin=lab] body::before{opacity:.45;background-size:40px 40px}
 html[data-theme][data-skin=lab] h1,html[data-theme][data-skin=lab] h2,html[data-theme][data-skin=lab] h3{font-weight:700}
