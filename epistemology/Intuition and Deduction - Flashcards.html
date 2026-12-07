@@ -265,6 +265,8 @@ footer{color:#89a08f;font-family:"DM Mono",ui-monospace,monospace}.topic-tag,.se
 const TOPICS = {
   terms: { label: "Key Terms", color: "#7FA88E" },
   core:  { label: "Core Knowledge", color: "#D2B04F" },
+  who:   { label: "Key Thinkers", color: "#B08D57" },
+  args:  { label: "Arguments & Objections", color: "#6E8FB5" },
 };
 
 const CARDS = [
@@ -293,6 +295,14 @@ const CARDS = [
   { t:"core", q:"Explain Hume’s fork", a:"Hume divides all knowledge into two kinds. Relations of ideas: known a priori, analytic and necessary (denying them is a contradiction), e.g. mathematics, 'all bachelors are unmarried'; but they tell us nothing about the world. Matters of fact: known a posteriori through experience, synthetic and contingent (their denial is conceivable), e.g. 'the sun will rise tomorrow'. There is no synthetic a priori knowledge. Anything that fits neither, like metaphysics, should be 'committed to the flames'." },
   { t:"core", q:"Explain the meaning of ‘intuition’ and ‘deduction’ and the distinction between them", a:"Intuition is knowing a proposition directly, by rational insight, without inference from other propositions: its truth is seen immediately by the mind, e.g. the cogito or that a triangle has three sides. Deduction is reaching a new truth by valid reasoning from premises that are already known, often by intuition: e.g. Descartes deduces God's existence and then the external world from the cogito and clear and distinct ideas. The intuition and deduction thesis says we can gain synthetic a priori knowledge in these ways." },
   { t:"core", q:"Outline Descartes’ proof of the external world", a:"Descartes: I have sensations of physical objects which come to me involuntarily, so they are caused by something other than me. Either by God directly, or by something else (e.g. physical objects). God has given me a strong natural inclination to believe they come from physical objects, and no faculty to correct this belief. God is no deceiver. So if they did not come from physical objects, God would be a deceiver. So physical objects exist (at least with the properties I clearly and distinctly perceive: extension, shape, motion)." },
+  // --- Added: full-spec coverage ---
+  { t:"terms", q:"What is local scepticism?", a:"Doubting one domain of knowledge, e.g. the senses." },
+  { t:"terms", q:"What is global scepticism?", a:"Doubting all domains of knowledge." },
+  { t:"terms", q:"What does 'begging the question' mean?", a:"Assuming in the premises what the conclusion is meant to prove." },
+  { t:"terms", q:"What is constant conjunction?", a:"Hume: causation is just repeated succession that becomes a habit of mind." },
+  { t:"args", q:"What is Hume's bundle theory objection to the cogito?", a:"We never have an impression of a self apart from our thoughts and perceptions, so the 'I' is just a bundle of activity. Response: thinking requires a thinker, as running requires a runner. But is that a category error?" },
+  { t:"args", q:"Why does Hume argue causation is not a priori, against Descartes' trademark argument?", a:"Causation is constant conjunction. We have no repeated experience of God causing the idea of God, so we cannot infer that God caused it." },
+  { t:"who", q:"Who is David Hume and what is his role in intuition and deduction?", a:"David Hume (1711–1776): empiricist critic of Descartes. The copy principle, the bundle theory and Hume's fork." },
 ];
 
 let order = CARDS.map((_, i) => i);

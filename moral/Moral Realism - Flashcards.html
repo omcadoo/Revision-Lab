@@ -265,6 +265,8 @@ footer{color:#89a08f;font-family:"DM Mono",ui-monospace,monospace}.topic-tag,.se
 const TOPICS = {
   terms: { label: "Key Terms", color: "#7FA88E" },
   core:  { label: "Core Knowledge", color: "#D2B04F" },
+  who:   { label: "Key Thinkers", color: "#B08D57" },
+  args:  { label: "Arguments & Objections", color: "#6E8FB5" },
 };
 
 const CARDS = [
@@ -291,6 +293,9 @@ const CARDS = [
   { t:"core", q:"Outline Mackie’s argument from relativity", a:"Mackie observes that moral codes vary greatly between societies and periods (e.g. on sexual behaviour, punishment or the treatment of animals). The best explanation of this variation is not that some societies perceive objective moral facts better than others, but that moral codes reflect people's adherence to and participation in different ways of life. Since anti-realism explains moral disagreement better than realism, we have reason to believe there are no objective moral values." },
   { t:"core", q:"Outline Mackie’s arguments from queerness", a:"Metaphysical queerness: objective moral values would have to be entities of a very strange kind, utterly unlike anything else in the universe, because they would be intrinsically action-guiding (having 'to-be-pursuedness' built in) and would supervene on natural facts in a mysterious way. Epistemological queerness: we would need a special faculty of moral intuition to know them, utterly different from our ordinary ways of knowing. Since such entities and faculties are so odd, it is more reasonable to think there are no objective moral values." },
   { t:"core", q:"Outline Moore's ‘open question’ argument", a:"Moore argues that any definition of 'good' in natural terms fails. Take a proposed definition, e.g. 'good = pleasure'. If it were correct, asking 'pleasure is pleasant, but is it good?' would be as pointless as asking 'is pleasure pleasure?'. But the question remains open: it is meaningful and not trivially answered. This shows 'good' does not mean 'pleasure' (or any other natural property). So 'good' is a simple, indefinable, non-natural property known by intuition." },
+  // --- Added: full-spec coverage ---
+  { t:"args", q:"What are the issues for intuitionism?", a:"There is no empirical investigation; no way to check intuitions; they conflict within us and between people; and some people have bad intuitions." },
+  { t:"who", q:"Who is David Hume and what are his arguments against moral realism?", a:"David Hume (1711–1776): Hume's fork, the motivation argument and the is-ought gap." },
 ];
 
 let order = CARDS.map((_, i) => i);

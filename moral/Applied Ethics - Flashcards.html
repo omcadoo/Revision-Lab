@@ -265,6 +265,8 @@ footer{color:#89a08f;font-family:"DM Mono",ui-monospace,monospace}.topic-tag,.se
 const TOPICS = {
   terms: { label: "Key Terms", color: "#7FA88E" },
   core:  { label: "Core Knowledge", color: "#D2B04F" },
+  who:   { label: "Key Thinkers", color: "#B08D57" },
+  args:  { label: "Arguments & Objections", color: "#6E8FB5" },
 };
 
 const CARDS = [
@@ -288,6 +290,16 @@ const CARDS = [
   { t:"core", q:"What would a prescriptivist say “it is wrong to tell lies” means?", a:"For a  prescriptivist the claim that ‘it is wrong to tell lies’ means ‘do not lie’ (an imperative) and includes the commitment that everyone in the same situation should not lie (universality)." },
   { t:"core", q:"What would an emotivist say “it is wrong to eat animals” means?", a:"In emotivism, our moral judgements are (or at least involve) expressions of our emotions (pro-attitudes or con-attitudes). ‘X is wrong’ would be seen as the equivalent of booing (informally, the ‘boo-hurrah’ theory). So ‘Eating animals is wrong’ means ‘Eating animals, boo!’." },
   { t:"core", q:"What would an error theorist say about the statement “it is wrong to steal”?", a:"An error theorist would say that the statement \"it is wrong to steal\" is false, as it is an attempt to state a belief about a property (wrongness) that doesn't exist." },
+  // --- Added: full-spec coverage ---
+  { t:"terms", q:"What is speciesism?", a:"Singer: treating animals as lesser just because they are not human; a prejudice like racism." },
+  { t:"terms", q:"What is catharsis?", a:"Experiencing high emotions in a controlled setting, such as a tragic play (Aristotle)." },
+  { t:"terms", q:"What is Kant's imperfect duty to develop ourselves, and how does it apply to animals?", a:"We should cultivate compassion, which cruelty to animals may weaken; so we have indirect duties regarding animals." },
+  { t:"args", q:"How would a preference utilitarian approach an applied ethics issue?", a:"Weigh the preferences of every morally relevant being and their strength. The majority preference wins unless the minority's is far stronger." },
+  { t:"args", q:"How would a Kantian deontologist approach an applied ethics issue?", a:"1st formulation: universalise the maxim; a contradiction in conception gives a perfect duty. 2nd formulation: never treat rational agents merely as a means." },
+  { t:"args", q:"How would each meta-ethical theory treat the claim 'lying is bad'?", a:"Realism: true if lying has the property of badness. Error theory: always false. Emotivism: 'boo to lying'. Prescriptivism: 'do not lie'." },
+  { t:"who", q:"Who is Immanuel Kant and what is his position on telling lies?", a:"Immanuel Kant (1724–1804): the axe murderer; lying is never justified." },
+  { t:"who", q:"Who is Peter Singer and what is he known for in applied ethics?", a:"Peter Singer (1946–): preference utilitarian; speciesism; painless slaughter." },
+  { t:"who", q:"Who is Cora Diamond and what is her view on eating animals?", a:"Cora Diamond (1937–): factory farming is less virtuous; how we see animals matters morally." },
 ];
 
 let order = CARDS.map((_, i) => i);

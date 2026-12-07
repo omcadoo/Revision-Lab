@@ -265,6 +265,8 @@ footer{color:#89a08f;font-family:"DM Mono",ui-monospace,monospace}.topic-tag,.se
 const TOPICS = {
   terms: { label: "Key Terms", color: "#7FA88E" },
   core:  { label: "Core Knowledge", color: "#D2B04F" },
+  who:   { label: "Key Thinkers", color: "#B08D57" },
+  args:  { label: "Arguments & Objections", color: "#6E8FB5" },
 };
 
 const CARDS = [
@@ -293,6 +295,16 @@ const CARDS = [
   { t:"core", q:"Explain Russell’s claim that the existence of the external world is the ‘best hypothesis’", a:"Russell admits we cannot prove the external world exists, but argues it is the best hypothesis to explain our experiences. Our experiences are orderly and coherent: e.g. a cat seen in one corner then in another seems to move through the space between, and gets hungry between perceptions. These are naturally explained by a cat existing continuously and independently, whereas explaining them as unconnected sense-data is complex and ad hoc. So belief in an external world is rational." },
   { t:"core", q:"Explain the response to scepticism from the coherence of various kinds of experience", a:"Our different senses coherently agree: I see a fire, feel its heat as I approach, and hear it crackle; others report the same; and what I perceive follows regular, predictable patterns. If there were no external world, this extensive coherence would be an unexplained coincidence. So the existence of external objects that cause our experiences is the best explanation (Locke). Critics: a coherent dream or demon would produce the same coherence." },
   { t:"core", q:"Explain the role/function of philosophical scepticism", a:"Philosophical scepticism is a method for testing knowledge claims. Descartes uses it methodically: doubt everything that can possibly be doubted, to find what is certain and build knowledge on secure foundations. It forces us to examine the justification for our beliefs and the standards of knowledge, exposes assumptions, and motivates theories of knowledge (e.g. reliabilism, which rejects the demand for certainty). It need not be a doctrine; it is a challenge." },
+  // --- Added: full-spec coverage ---
+  { t:"terms", q:"What is a deductive argument?", a:"One where the conclusion follows necessarily from the premises: if valid and sound, it is certain." },
+  { t:"terms", q:"What is an inductive argument?", a:"One that moves from specific examples to a likely general conclusion." },
+  { t:"terms", q:"What is an abductive argument?", a:"Inference to the best hypothesis, judged by simplicity, accuracy, plausibility, scope and coherence." },
+  { t:"args", q:"What is Putnam's brain in a vat scenario?", a:"A scientist's computer stimulates your brain to produce experience identical to the real thing. Given there would be no difference, how do you know you are not a brain in a vat?" },
+  { t:"args", q:"How does Descartes respond deductively to scepticism, and what is the problem?", a:"The cogito gives one certainty; God's existence rules out the demon; involuntary perceptions from a non-deceiving God prove the external world. Issue: without God he reaches only solipsism, and the Cartesian circle: God guarantees the clear and distinct ideas that prove God." },
+  { t:"args", q:"How does Locke respond inductively to scepticism, and what is the problem?", a:"Perceptions are involuntary, and our senses cohere (touch the crooked straw), so mind-independent objects are their most likely cause. Issue: dreams are involuntary and can be coherent; induction gives only likelihood." },
+  { t:"args", q:"How does Russell respond abductively to scepticism, and what is the problem?", a:"The hungry cat on your return is best explained by a world that exists unperceived; this hypothesis wins on all five criteria. Issue: abduction is still inductive, so it cannot give certainty." },
+  { t:"who", q:"Who is Hilary Putnam and what is his role in scepticism?", a:"Hilary Putnam (1926–2016): the brain in a vat scenario." },
+  { t:"who", q:"Who is Bertrand Russell and what is his response to scepticism?", a:"Bertrand Russell (1872–1970): the external world is the best hypothesis (abductive)." },
 ];
 
 let order = CARDS.map((_, i) => i);

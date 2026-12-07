@@ -265,6 +265,8 @@ footer{color:#89a08f;font-family:"DM Mono",ui-monospace,monospace}.topic-tag,.se
 const TOPICS = {
   terms: { label: "Key Terms", color: "#7FA88E" },
   core:  { label: "Core Knowledge", color: "#D2B04F" },
+  who:   { label: "Key Thinkers", color: "#B08D57" },
+  args:  { label: "Arguments & Objections", color: "#6E8FB5" },
 };
 
 const CARDS = [
@@ -292,6 +294,16 @@ const CARDS = [
   { t:"core", q:"Explain how indirect realism leads to scepticism about the existence of mind-independent objects", a:"If all we immediately perceive are sense-data, we never perceive mind-independent objects themselves. We cannot step outside our experience to check whether our sense-data are caused by anything external. So it seems possible that there is no external world at all (e.g. a dream, or an evil demon causing our sense-data). The 'veil of perception' leads to scepticism about the existence of mind-independent objects." },
   { t:"core", q:"Explain how indirect realism leads to scepticism about the nature of mind-independent objects", a:"Even if mind-independent objects exist, the indirect realist only has access to sense-data, never to the objects themselves. So we cannot know what objects are really like: whether they resemble our sense-data at all. Berkeley argues that since ideas can only resemble ideas, we can have no idea of what a mind-independent object is like, so we cannot know its nature." },
   { t:"core", q:"Explain Locke’s primary/secondary quality distinction", a:"Locke distinguishes primary qualities, which are inseparable from objects (solidity, extension, figure, motion, number) and whose ideas resemble them, from secondary qualities (colour, taste, sound, smell), which are powers in objects to produce ideas in us via their primary qualities, but which do not resemble anything in the object. E.g. the heat felt from a fire is a secondary quality: the fire's particles move rapidly (primary), producing a sensation of warmth. Evidence: secondary qualities vary with the perceiver (water feels warm to one hand and cold to the other)." },
+  // --- Added: full-spec coverage ---
+  { t:"terms", q:"What is unnecessary reification?", a:"Claiming something exists without justification." },
+  { t:"terms", q:"What is an inductive argument?", a:"One that moves from specific examples to a likely general conclusion." },
+  { t:"terms", q:"What is an abductive argument?", a:"Inference to the best hypothesis, judged by simplicity, accuracy, plausibility, scope and coherence." },
+  { t:"args", q:"What are the three indirect realist responses to scepticism about the external world?", a:"1) Involuntary (Locke): I cannot choose what I perceive, so something outside me most likely causes it. 2) Coherence (Locke, Cockburn): the senses check each other (touch the crooked straw); fire always looks, sounds and feels alike. 3) Best hypothesis (Russell): the cat is hungry again on your return; a world that changes unperceived best explains this." },
+  { t:"args", q:"How do dreams challenge Locke's responses to scepticism?", a:"Dreams are involuntary and can be coherent, yet we would not infer real objects behind them; inductive arguments are open to counter-example and uncertain. Response: dreams are usually incoherent, and taken together the two arguments are fairly convincing." },
+  { t:"args", q:"What is Berkeley's likeness principle objection to indirect realism?", a:"An idea can only be like another idea, so mind-dependent ideas cannot resemble mind-independent objects. We cannot know their nature, or that they exist: this leads to idealism. Response (Russell): the best hypothesis is not judged case by case, so it can only be beaten by a better hypothesis." },
+  { t:"who", q:"Who is John Locke and what is his role in indirect realism?", a:"John Locke (1632–1704): the primary/secondary quality distinction; our experience is involuntary and coherent, so it is most likely caused by external objects." },
+  { t:"who", q:"Who is Bertrand Russell and what is his role in indirect realism?", a:"Bertrand Russell (1872–1970): sense-data; the external world is the best hypothesis (the hungry cat)." },
+  { t:"who", q:"Who is George Berkeley and what is his role in the indirect realism debate?", a:"George Berkeley (1685–1753): rejects the primary/secondary quality distinction and argues from the likeness principle that indirect realism leads to scepticism." },
 ];
 
 let order = CARDS.map((_, i) => i);

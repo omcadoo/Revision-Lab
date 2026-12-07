@@ -265,6 +265,7 @@ footer{color:#89a08f;font-family:"DM Mono",ui-monospace,monospace}.topic-tag,.se
 const TOPICS = {
   terms: { label: "Key Terms", color: "#7FA88E" },
   core:  { label: "Core Knowledge", color: "#D2B04F" },
+  who:   { label: "Key Thinkers", color: "#B08D57" },
 };
 
 const CARDS = [
@@ -307,6 +308,9 @@ const CARDS = [
   { t:"core", q:"Outline a case in which someone has a lucky true belief", a:"Smith and Jones apply for a job. Smith has strong evidence that Jones will get it and has counted ten coins in Jones's pocket, so he believes 'the man who gets the job has ten coins in his pocket'. In fact Smith gets the job and, unknown to him, also has ten coins. His belief is true and justified, but only luckily true. Another: a stopped clock that happens to show the right time." },
   { t:"core", q:"Outline and explain the tripartite view of knowledge", a:"The tripartite view says that S knows that p if and only if: (1) p is true; (2) S believes that p; (3) S is justified in believing that p. Each condition is necessary (you cannot know what is false, what you don't believe, or what you merely guess) and together they are claimed to be sufficient. For example, I know my bike is outside if it is there, I believe it is, and I have good reason (I left it there)." },
   { t:"core", q:"Outline one of Gettier’s counter examples to the tripartite definition of knowledge", a:"Gettier's coins case: Smith has strong evidence that Jones will get a job and that Jones has ten coins in his pocket. He infers: 'the man who will get the job has ten coins in his pocket'. In fact Smith gets the job, and unknown to him he also has ten coins. His belief is justified (by good evidence), true and believed, yet he does not know it, because it is true by luck. So justified true belief is not sufficient for knowledge." },
+  // --- Added: full-spec coverage ---
+  { t:"who", q:"Who is Edmund Gettier and what is he known for?", a:"Edmund Gettier (1927–2021): 'Is Justified True Belief Knowledge?' (1963). His cases of epistemic luck show that justified true belief is not sufficient for knowledge." },
+  { t:"who", q:"Who is Ernest Sosa and what is he known for?", a:"Ernest Sosa (1940–): virtue epistemology. Knowledge is belief that meets the Triple A Standard: accurate (true), adroit (skilful) and apt (accurate because adroit)." },
 ];
 
 let order = CARDS.map((_, i) => i);

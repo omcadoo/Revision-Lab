@@ -265,6 +265,8 @@ footer{color:#89a08f;font-family:"DM Mono",ui-monospace,monospace}.topic-tag,.se
 const TOPICS = {
   terms: { label: "Key Terms", color: "#7FA88E" },
   core:  { label: "Core Knowledge", color: "#D2B04F" },
+  who:   { label: "Key Thinkers", color: "#B08D57" },
+  args:  { label: "Arguments & Objections", color: "#6E8FB5" },
 };
 
 const CARDS = [
@@ -300,6 +302,11 @@ const CARDS = [
   { t:"core", q:"Explain the issue that utilitarianism ignores the moral integrity of the individual", a:"Moral integrity is a person's commitment to their own moral values. Utilitarianism gives no intrinsic value to any act or belief, so if going against your values maximises happiness you are obliged to do so. Williams's example: George, a chemist with a family to support, is offered a job making chemical and biological weapons, which he opposes; if he refuses, someone enthusiastic will take it. Utilitarianism says George must take the job. This ignores the moral significance of George's integrity and treats him as a mere channel for producing good outcomes." },
   { t:"core", q:"Explain why utilitarianism has an issue with partiality.", a:"Utilitarianism requires impartiality: everyone's happiness counts equally, so we may not favour friends or family over strangers. Singer argues this means we should give our surplus income to those in severe need rather than, say, buying a friend a birthday present. But most people think we are morally justified, even obliged, to show special concern for those close to us; relationships seem to generate special duties. So utilitarianism conflicts with our intuitions about partiality (a point Virtue Ethics presses)." },
   { t:"core", q:"Outline Mill’s ‘proof’ of the greatest happiness principle", a:"P1: Utilitarianism is true if and only if happiness is the only thing desirable for its own sake. P2: The only proof that something is desirable is that people actually desire it. P3: Each person desires their own happiness for its own sake. C1: So happiness is desired by humanity as a whole (the general happiness is good for all). C2: So happiness is desirable for its own sake. P4: Other things we desire (money, virtue, health) are desired as parts of happiness. C3: So happiness is the only thing desirable for its own sake, and utilitarianism is true. Critics allege equivocation (desired/desirable), composition and the naturalistic fallacy." },
+  // --- Added: full-spec coverage ---
+  { t:"args", q:"What is Smart's 'rule worship or collapse' objection to rule utilitarianism?", a:"Strong rules must be kept even when breaking them increases happiness (rule worship); weak rules, which allow exceptions, collapse into act utilitarianism." },
+  { t:"who", q:"Who is Jeremy Bentham and what is he known for?", a:"Jeremy Bentham (1748–1832): act utilitarianism with quantitative hedonism; the utility (hedonic) calculus." },
+  { t:"who", q:"Who is Robert Nozick and what is he known for?", a:"Robert Nozick (1938–2002): the experience machine. We would not plug in, so pleasure is not the only thing of value." },
+  { t:"who", q:"Who is Bernard Williams and what is he known for?", a:"Bernard Williams (1929–2003): George the chemist and moral integrity; utilitarianism ignores the moral agent's own commitments." },
 ];
 
 let order = CARDS.map((_, i) => i);

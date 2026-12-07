@@ -265,6 +265,8 @@ footer{color:#89a08f;font-family:"DM Mono",ui-monospace,monospace}.topic-tag,.se
 const TOPICS = {
   terms: { label: "Key Terms", color: "#7FA88E" },
   core:  { label: "Core Knowledge", color: "#D2B04F" },
+  who:   { label: "Key Thinkers", color: "#B08D57" },
+  args:  { label: "Arguments & Objections", color: "#6E8FB5" },
 };
 
 const CARDS = [
@@ -301,6 +303,11 @@ const CARDS = [
   { t:"core", q:"Explain the issue that not all virtues contribute to Eudaimonia", a:"Aristotle defines a virtue as a trait that contributes to eudaimonia. But some traits we regard as virtues may not help their possessor flourish, e.g. great honesty or courage may lead to suffering, persecution or death (a whistle-blower). Conversely, some traits that help a person flourish, such as ruthlessness, are not virtues. So there may be no necessary link between virtue and flourishing, undermining the definition of virtue through eudaimonia." },
   { t:"core", q:"Explain why Aristotelian virtue ethics has an issue with clashing/competing virtues", a:"Virtues can seem to conflict in a particular situation: honesty may require telling a friend a hurtful truth while kindness or loyalty suggests not doing so; justice may conflict with mercy. Virtue ethics gives no ranking of virtues or rules to settle such clashes, so it seems unable to tell us what to do. Aristotle could reply that practical wisdom weighs the virtues in context, and that properly understood (the unity of the virtues) the truly virtuous act does not involve vice." },
   { t:"core", q:"Outline Aristotle’s function argument.", a:"P1: The function of a thing is its characteristic activity, and a good thing is one that performs its function well. P2: Living, growth, reproduction, perception and pleasure are shared with plants and animals, so they are not the human function. P3: Being guided by reason is distinctive of human beings. C1: So the human function is to live a life guided by reason. P4: A good human performs this function well, i.e. in accordance with virtue. C2: So the good for humans (eudaimonia) is rational activity in accordance with virtue, over a complete life." },
+  // --- Added: full-spec coverage ---
+  { t:"terms", q:"What is existentialism?", a:"The view that existence precedes essence: we create our own purpose." },
+  { t:"args", q:"What is the existentialist objection to Aristotle's function argument?", a:"Sartre: if existence precedes essence, humans have no fixed function, so there is no objective good life and flourishing is optional." },
+  { t:"who", q:"Who is Julia Annas and what is she known for?", a:"Julia Annas (1946–): defends virtue ethics against the objections of circularity and egoism." },
+  { t:"who", q:"Who is Jean-Paul Sartre and what is his challenge to virtue ethics?", a:"Jean-Paul Sartre (1905–1980): existence precedes essence, so there is no human function or objective telos." },
 ];
 
 let order = CARDS.map((_, i) => i);

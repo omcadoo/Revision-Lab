@@ -265,6 +265,8 @@ footer{color:#89a08f;font-family:"DM Mono",ui-monospace,monospace}.topic-tag,.se
 const TOPICS = {
   terms: { label: "Key Terms", color: "#7FA88E" },
   core:  { label: "Core Knowledge", color: "#D2B04F" },
+  who:   { label: "Key Thinkers", color: "#B08D57" },
+  args:  { label: "Arguments & Objections", color: "#6E8FB5" },
 };
 
 const CARDS = [
@@ -292,6 +294,13 @@ const CARDS = [
   { t:"core", q:"Outline the ‘argument from illusion’ against direct realism", a:"P1: In an illusion, I perceive an object as having a property it does not have, e.g. a straight straw looks bent in water. P2: What I immediately perceive is bent. P3: The straw itself is not bent. C1: So what I immediately perceive is not the straw itself (two things with different properties are different), but something mind-dependent (sense-data). C2: So we do not directly perceive mind-independent objects, and direct realism is false." },
   { t:"core", q:"Outline the ‘argument from perceptual variation’ against direct realism", a:"P1: The properties an object appears to have vary with the perceiver and conditions, e.g. Russell's table looks different colours from different viewpoints and in different light. P2: The table itself does not change. C1: So the properties we immediately perceive (the varying colours) are not properties of the table. C2: So what we immediately perceive is not the mind-independent object but something mind-dependent, and direct realism is false." },
   { t:"core", q:"Outline the ‘time lag argument’ against direct realism", a:"P1: Light takes time to travel from objects to our eyes. P2: In that time the object may have changed or ceased to exist; e.g. we see the sun as it was eight minutes ago, and distant stars as they were thousands of years ago. C1: So what we immediately perceive is not the object as it is now. C2: So we do not perceive mind-independent objects directly, and direct realism is false." },
+  // --- Added: full-spec coverage ---
+  { t:"terms", q:"What is non-veridical perception?", a:"A 'false' perception that does not correspond with reality: illusion and hallucination." },
+  { t:"terms", q:"What is Ockham's razor, and how does it support direct realism?", a:"The simplest explanation is often the best: do not multiply entities beyond necessity. Direct realism posits no extra entities (sense-data) between us and the world." },
+  { t:"args", q:"Why accept direct realism?", a:"It is intuitive (most of us think like this); it is robust (it explains how we perceive the world for the most part); and it is supported by Ockham's razor (no extra entities between us and the world)." },
+  { t:"args", q:"Give the three answers to 'if a tree falls and no one hears it, does it make a sound?'", a:"Direct realism: the world and its properties are real regardless of a perceiver. Indirect realism: some properties (secondary qualities) depend on a perceiver. Idealism: there is no external world, only minds and ideas." },
+  { t:"who", q:"Who is Bertrand Russell and what is his role in the direct realism debate?", a:"Bertrand Russell (1872–1970): 'The Problems of Philosophy' (1912). He objects to direct realism using time-lag and perceptual variation (the table)." },
+  { t:"who", q:"Who is J.L. Austin and what is he known for?", a:"J.L. Austin (1911–1960): disjunctivism. Veridical and non-veridical perception are different kinds of experience, so illusion and hallucination do not show we perceive sense-data." },
 ];
 
 let order = CARDS.map((_, i) => i);

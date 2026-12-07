@@ -265,6 +265,8 @@ footer{color:#89a08f;font-family:"DM Mono",ui-monospace,monospace}.topic-tag,.se
 const TOPICS = {
   terms: { label: "Key Terms", color: "#7FA88E" },
   core:  { label: "Core Knowledge", color: "#D2B04F" },
+  who:   { label: "Key Thinkers", color: "#B08D57" },
+  args:  { label: "Arguments & Objections", color: "#6E8FB5" },
 };
 
 const CARDS = [
@@ -296,6 +298,11 @@ const CARDS = [
   { t:"core", q:"Explain the distinctions between impressions and ideas", a:"Hume divides perceptions into impressions and ideas. Impressions are lively, vivid perceptions: sensations (outer) and feelings or emotions (inner). Ideas are fainter copies of impressions, used in memory, imagination and thought. The difference is one of force and vivacity: feeling heat versus remembering it. Hume's copy principle: every simple idea is copied from a simple impression, so we can test a concept's meaning by asking from what impression it derives." },
   { t:"core", q:"Explain the view that the mind is a ‘tabula rasa’ at birth", a:"Empiricists (Locke) claim the mind is a tabula rasa, a blank slate, at birth: it contains no innate ideas or knowledge. All concepts and knowledge come from experience: sensation (perception of the external world) and reflection (awareness of our own mental operations). Simple ideas are acquired through experience and complex ideas are formed by combining them. The variety of beliefs between cultures and the lack of knowledge in infants support this." },
   { t:"core", q:"Explain Descartes’ cogito and how an empiricist might respond", a:"Descartes' cogito: 'I think, therefore I am'. Even if I doubt everything, I cannot doubt that I am doubting, i.e. thinking, and so I must exist. It is known a priori by rational intuition. Empiricists may respond that 'I think' is itself known through introspective experience, so the cogito is a posteriori; and Hume argues that introspection reveals only a bundle of perceptions, not a self, so Descartes is entitled only to 'there is thinking', not 'I exist' as a thinking substance." },
+  // --- Added: full-spec coverage ---
+  { t:"terms", q:"What is Hume's fork?", a:"All knowledge is either a relation of ideas (a priori, analytic, necessary) or a matter of fact (a posteriori, synthetic, contingent)." },
+  { t:"args", q:"What is Locke's 'indistinguishable' objection to innate knowledge?", a:"Innate knowledge would feel the same as knowledge from experience, and ideas can be traced back to experience. Response (Leibniz): we can tell them apart; necessary truths are innate, everything else comes from experience." },
+  { t:"who", q:"Who is John Locke and what is his position on innatism?", a:"John Locke (1632–1704): empiricist. There is no universal assent, so no innate knowledge; the mind at birth is a tabula rasa (blank slate)." },
+  { t:"who", q:"Who is David Hume and what is his position on innatism?", a:"David Hume (1711–1776): empiricist. The copy principle (all ideas are copies of impressions) and Hume's fork." },
 ];
 
 let order = CARDS.map((_, i) => i);

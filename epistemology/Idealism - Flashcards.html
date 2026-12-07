@@ -265,6 +265,8 @@ footer{color:#89a08f;font-family:"DM Mono",ui-monospace,monospace}.topic-tag,.se
 const TOPICS = {
   terms: { label: "Key Terms", color: "#7FA88E" },
   core:  { label: "Core Knowledge", color: "#D2B04F" },
+  who:   { label: "Key Thinkers", color: "#B08D57" },
+  args:  { label: "Arguments & Objections", color: "#6E8FB5" },
 };
 
 const CARDS = [
@@ -295,6 +297,13 @@ const CARDS = [
   { t:"core", q:"Explain why Berkeley’s idealism has an issue with illusions", a:"If an object is just the ideas we perceive, then when an oar looks bent in water, the oar really is bent, since its being is being perceived. But we know it is straight. So idealism seems to imply that objects really change their properties with perception, which is absurd; it seems unable to distinguish appearance from reality." },
   { t:"core", q:"Explain why there may be a problem with the role played by God in Berkeley’s idealism.", a:"Berkeley relies on God to cause our ideas and to keep objects existing when unperceived. But this may be problematic: it relies on God's existence, which is controversial; it is unclear how ideas in God's infinite, unchanging mind relate to our changing, finite perceptions (does God feel pain? perceive from viewpoints?); and if our ideas are God's ideas, God seems to share our experiences, which is odd. Also Berkeley's argument for God from the order of ideas could equally support many minds or a non-divine cause." },
   { t:"core", q:"Outline and explain Berkeley’s ‘master’ argument", a:"Berkeley's master argument: try to conceive of something (e.g. a tree) existing unperceived and unconceived. In doing so, you are conceiving it, so it is not unconceived. So it is impossible to conceive of anything existing outside all minds. Therefore the idea of mind-independent existence is contradictory, and everything that exists must be perceived or conceived by some mind. Critics: conceiving of an unperceived tree is not the same as conceiving of a perceived tree; Berkeley confuses the act of conceiving with its content." },
+  // --- Added: full-spec coverage ---
+  { t:"terms", q:"What is an incoherent concept?", a:"One that contains a self-contradiction, like a square circle." },
+  { t:"terms", q:"What is metaphysical solipsism?", a:"The view that nothing exists external to one's own mind." },
+  { t:"args", q:"Why does Berkeley argue that matter is an incoherent concept?", a:"Every quality we perceive is mind-dependent, so we cannot even conceive of a material substance apart from them. Idealism is simpler (Ockham's razor) and avoids scepticism of the external world by denying it exists." },
+  { t:"args", q:"What is Russell's 'thought vs object' objection to Berkeley?", a:"Conceiving of the tree is a mind-dependent thought, but the tree it is about need not be. Berkeley confuses a thought with what it is about, so there is no contradiction in an unperceived tree." },
+  { t:"who", q:"Who is George Berkeley and what is he known for?", a:"George Berkeley (1685–1753): 'Three Dialogues Between Hylas and Philonous' (1713). Idealism: to be is to be perceived (esse est percipi)." },
+  { t:"who", q:"Who is Bertrand Russell and what is his objection to idealism?", a:"Bertrand Russell (1872–1970): Berkeley confuses a thought (the act of apprehension) with what it is about (the object)." },
 ];
 
 let order = CARDS.map((_, i) => i);

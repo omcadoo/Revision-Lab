@@ -265,6 +265,8 @@ footer{color:#89a08f;font-family:"DM Mono",ui-monospace,monospace}.topic-tag,.se
 const TOPICS = {
   terms: { label: "Key Terms", color: "#7FA88E" },
   core:  { label: "Core Knowledge", color: "#D2B04F" },
+  who:   { label: "Key Thinkers", color: "#B08D57" },
+  args:  { label: "Arguments & Objections", color: "#6E8FB5" },
 };
 
 const CARDS = [
@@ -296,6 +298,10 @@ const CARDS = [
   { t:"core", q:"Explain the issue of clashing/competing duties facing Kantian deontological ethics.", a:"Kant holds that moral duties are absolute and categorical. But duties can seem to conflict, e.g. Sartre's student during the Nazi occupation must choose between staying to care for his mother and leaving to join the Free French; or a duty not to lie conflicts with a duty to protect a friend from a murderer. Whatever the person does, they seem to break a duty and so act wrongly, and Kant gives no clear guidance. Kant might reply that genuine conflicts cannot occur, or that perfect duties override imperfect ones, but conflicts between two perfect duties remain." },
   { t:"core", q:"Explain the issue that Kant ignores that value of certain motives (eg love, friendship, kindness)", a:"For Kant only the motive of duty gives an act moral worth; acting from love, friendship, kindness or compassion is not morally worthy (though not immoral). But this seems wrong: a friend who visits you in hospital 'because it is my duty' rather than because they care seems to lack something morally important. We value acting from love and care, and they seem part of what makes an act good. So Kant's theory ignores morally valuable motives and can make the moral person seem cold." },
   { t:"core", q:"Explain why Kantian deontology is susceptible to the issue that consequences of actions determine their moral value", a:"Kant says the rightness of an act depends only on whether it is done from duty, not on consequences; so the duty never to lie holds even when lying would save a life (the murderer at the door). Critics argue that consequences do determine moral character: it seems clearly right to lie to a murderer asking where your friend is hiding. If consequences can make an act right or wrong, Kant's view that duties are absolute regardless of outcome is mistaken and leads to counter-intuitive conclusions." },
+  // --- Added: full-spec coverage ---
+  { t:"args", q:"How does the axe murderer case show that consequences matter, against Kant?", a:"The axe murderer asks where your friend is hiding. Kant says you must not lie, even to save a life. Response: no end is good without qualification; means-ends reasoning belongs to hypothetical imperatives only." },
+  { t:"who", q:"Who is Immanuel Kant and what is he known for in ethics?", a:"Immanuel Kant (1724–1804): the good will, duty and the categorical imperative." },
+  { t:"who", q:"Who is Jean-Paul Sartre and what is his example against Kant?", a:"Jean-Paul Sartre (1905–1980): his student must choose between caring for his mother and fighting for France. Duties clash and Kant gives no way to decide." },
 ];
 
 let order = CARDS.map((_, i) => i);
