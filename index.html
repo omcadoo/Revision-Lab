@@ -1985,6 +1985,7 @@ setSync('Saved on this device, in this browser');
   if(st){state=Object.assign(blank(),structuredClone(st));state.library=lib.map(x=>structuredClone(x))}else{state.library.forEach(r=>r._dirty=true);flush()}
   setSync('Saved to your account');render()}catch(e){clearTimeout(timer);DB=null;setSync('Saving in this browser')}})();
 }
+if('serviceWorker' in navigator&&location.protocol==='https:')window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 </script>
 </body>
 </html>
