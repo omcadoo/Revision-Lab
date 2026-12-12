@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<script>document.documentElement.dataset.theme="b";document.documentElement.dataset.skin="lab";try{var m=localStorage.getItem("rl-mode");if(m==="dark"||m==="light")document.documentElement.dataset.mode=m}catch(e){}</script>
+<script>document.documentElement.dataset.theme="b";document.documentElement.dataset.skin="lab";try{var m=localStorage.getItem("rl-mode");if(m==="dark"||m==="light")document.documentElement.dataset.mode=m;var tx=localStorage.getItem("rl-text"),rd=localStorage.getItem("rl-read");if(tx)document.documentElement.dataset.text=tx;if(rd)document.documentElement.dataset.read=rd}catch(e){}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Revision Lab · AQA A-level Philosophy</title>
 <meta name="description" content="Revision Lab: a calm, spaced revision planner for AQA A-level Philosophy (7172) students at Godalming College. Booklets, knowledge organisers, flashcards and quick checks for every topic.">
@@ -1455,6 +1455,170 @@ html[data-theme][data-skin=lab] nav#nav{order:4!important;flex:0 0 100%!importan
 html[data-theme][data-skin=lab] .intro-hero{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)!important;gap:28px!important}
 #view .ih-how .cyc{width:100%}
 }
+
+/* ===== Activities, ladder, arguments, confidence, teacher tools ===== */
+#view .tt-tabs{display:flex;gap:6px;margin:0 0 18px;padding:5px;border:1px solid var(--line);border-radius:14px;background:var(--panelc);width:max-content;max-width:100%}
+#view .tt-tabs button{border:0;background:transparent;min-height:42px;padding:8px 18px;border-radius:10px;font:600 15px var(--sans);color:var(--mute);display:inline-flex;align-items:center;gap:8px}
+#view .tt-tabs button[aria-selected=true]{background:var(--forest);color:#fff}
+#view .tt-tabs button[aria-selected=true] .tt-n{background:rgba(255,255,255,.22)}
+:root[data-mode=dark] #view .tt-tabs button[aria-selected=true]{background:var(--acid);color:var(--forest)}
+@media (prefers-color-scheme:dark){:root:not([data-mode=light]) #view .tt-tabs button[aria-selected=true]{background:var(--acid);color:var(--forest)}}
+#view .tt-n{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:var(--accentT,rgba(22,60,49,.1));color:inherit;font:600 12px var(--monof)}
+#view .act-wrap{border:1px solid var(--line);border-radius:22px;background:var(--panelc);padding:22px}
+#view .act-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+#view .act-card{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;min-height:92px;padding:14px 16px;border-radius:14px;border:1px solid var(--line2);background:var(--surface);color:var(--ink);font:400 14px/1.4 var(--sans)}
+#view .act-card b{font:600 15.5px var(--sans);display:flex;align-items:center;gap:8px}
+#view .act-card span{color:var(--mute)}
+#view .act-card:hover{border-color:var(--accent)}
+#view .act-card[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+#view .act-hint{margin:16px 2px 0}
+#view .act-body{margin-top:22px;padding-top:22px;border-top:1px solid var(--line);scroll-margin-top:90px}
+#view .act-h{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+#view .act-h h3{margin:0;font:700 20px var(--sans)}
+#view .act-ta{width:100%;min-height:120px;font:400 15.5px/1.55 var(--sans)}
+#view .act-ta.tall{min-height:220px}
+#view .act-ck{margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+#view .act-ck h4,#view .act-fb h4{margin:0 0 8px;font:600 15px var(--sans)}
+#view label.ck,.tpage label.ck,.rd-panel label.ck{display:flex;gap:10px;align-items:flex-start;padding:6px 0;font-weight:400;line-height:1.45;cursor:pointer}
+label.ck input{width:18px;height:18px;margin-top:2px;flex:none;accent-color:var(--forest3,#2d6450)}
+#view .act-fb{margin-top:14px;padding:16px 18px;border-radius:14px;background:var(--accentT,rgba(214,245,104,.18));border:1px solid var(--line)}
+#view .act-score{margin:0 0 8px;font-size:16px}#view .act-score b{font:800 30px var(--sans);margin-right:6px;letter-spacing:-.02em}
+/* ladder */
+#view .ld-wrap{display:grid;grid-template-columns:minmax(220px,280px) minmax(0,1fr);gap:22px;align-items:start;margin-top:12px}
+#view .ladder{list-style:none;margin:0;padding:0;display:grid;gap:8px;position:relative}
+#view .ladder li button{width:100%;display:flex;align-items:center;gap:12px;text-align:left;padding:10px 12px;border-radius:12px;border:1px solid var(--line2);background:var(--surface);color:var(--ink);min-height:58px}
+#view .ladder li.on button{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+#view .ladder li.done button{background:var(--accentT,rgba(214,245,104,.2))}
+#view .ld-m{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--forest);color:var(--acid);font:700 15px var(--monof)}
+#view .ld-t{display:flex;flex-direction:column;gap:2px;flex:1}#view .ld-t b{font:600 15px var(--sans)}#view .ld-t small{color:var(--mute);font-size:12.5px}
+#view .ld-ok{font-weight:700;color:var(--accent)}
+#view .ld-q h4{font:600 18px/1.35 var(--sans);margin:4px 0 6px}
+#view .ld-model{margin:10px 0;padding:12px 14px;border-left:3px solid var(--accent);background:var(--surface);border-radius:0 10px 10px 0}
+#view .ld-pick{align-self:center}
+@media (max-width:760px){#view .ld-wrap{grid-template-columns:1fr}}
+/* argument builder */
+#view .ar-pick{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px}
+#view .ar-built{list-style:none;margin:12px 0;padding:0;display:grid;gap:8px}
+#view .ar-built li{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:12px;border:1px solid var(--line2);background:var(--surface);line-height:1.45}
+#view .ar-built li.ar-slot{border-style:dashed;color:var(--mute);background:transparent}
+#view .ar-built li.ok{border-color:#3f8a5a;box-shadow:inset 3px 0 0 #3f8a5a}#view .ar-built li.bad{border-color:#c4553f;box-shadow:inset 3px 0 0 #c4553f}
+#view .ar-lab{flex:none;min-width:30px;font:700 13px var(--monof);color:var(--accent);padding-top:2px}
+#view .ar-txt{flex:1}
+#view .ar-x{flex:none;border:0;background:none;min-height:0;padding:0 4px;font-size:20px;line-height:1;color:var(--mute)}
+#view .ar-bank{display:grid;gap:8px;margin:6px 0 12px}
+#view .ar-card{text-align:left;padding:12px 14px;border-radius:12px;border:1px solid var(--line2);background:var(--panelc);color:var(--ink);font:400 15px/1.45 var(--sans);min-height:48px}
+#view .ar-card:hover{border-color:var(--accent)}
+/* confidence */
+#view .qc{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px;font-size:13px;color:var(--mute)}
+#view .qc span{margin-right:2px}
+#view .qc-b{min-height:32px;padding:4px 12px;border-radius:999px;font:500 13px var(--sans);border:1px solid var(--line2);background:transparent;color:var(--ink);width:auto}
+#view .qc-b[aria-pressed=true]{background:var(--forest);color:#fff;border-color:var(--forest)}
+:root[data-mode=dark] #view .qc-b[aria-pressed=true]{background:var(--acid);color:var(--forest);border-color:var(--acid)}
+@media (prefers-color-scheme:dark){:root:not([data-mode=light]) #view .qc-b[aria-pressed=true]{background:var(--acid);color:var(--forest);border-color:var(--acid)}}
+#view .qc-flag{margin:8px 0 0;font-size:13.5px;font-weight:600;color:var(--mute)}#view .qc-flag.bad{color:#c4553f}
+#view .qc-sum{margin:14px 0;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--surface)}#view .qc-sum p{margin:0}
+/* set work, countdown, tools */
+#view .setw{margin:0 0 22px;padding:18px 20px;border-radius:18px;border:1px solid var(--line);background:var(--panelc)}
+#view .setw-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+#view .setw h2{margin:2px 0 12px;font:700 20px var(--sans)}
+#view .setw-list{display:flex;flex-wrap:wrap;gap:8px}
+#view .setw-list button{min-height:42px;border-radius:999px;padding:8px 16px}
+#view .setw-list button.done{background:var(--accentT,rgba(214,245,104,.2));color:var(--ink)}
+#view .cd-box{margin:14px 0 18px;padding:16px 18px;border-radius:16px;border:1px solid var(--line);background:var(--panelc)}
+#view .cd-box.ok{border-color:var(--accent)}#view .cd-box p{margin:0}#view .cd-box p+p{margin-top:4px}
+#view .prog-tools .row{gap:8px;flex-wrap:wrap}
+a.btnlink{display:inline-flex;align-items:center;min-height:42px;padding:8px 16px;border-radius:12px;border:1px solid var(--line2);background:var(--panelc);color:var(--ink);font:500 14.5px var(--sans);text-decoration:none}
+a.btnlink:hover{border-color:var(--accent)}a.btnlink.sm{min-height:34px;padding:4px 12px;font-size:13.5px}
+a.btnlink.p{background:var(--acid);border-color:var(--acid);color:var(--forest);font-weight:600}
+#view .cc-in{flex:1;min-width:0;font:400 13px var(--monof)}
+#view .st-sec{margin:28px 0 8px;font:700 20px var(--sans)}
+#view .st-q{margin:10px 0}#view .st-q .note{margin:0 0 4px}
+#view .st-tf .opt{flex:1 1 8em;width:auto}
+#view .st-fin{margin-top:18px}
+#view .mk-card{margin-top:10px}
+/* teacher page */
+.tpage .tp-topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:4px 22px;margin:8px 0 14px}
+.tpage .tp-sec h3{margin:10px 0 2px;font:600 15px var(--sans)}
+.tpage .cp-wrap{overflow-x:auto}
+.tpage table.cp{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0 18px}
+.tpage .cp th,.tpage .cp td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.tpage .cp th{font:600 12.5px var(--sans);color:var(--mute)}
+.tpage .cp-bar{display:inline-block;width:110px;height:8px;border-radius:4px;background:var(--line);vertical-align:middle;overflow:hidden}
+.tpage .cp-bar i{display:block;height:100%;border-radius:4px}.tpage .cp-bar i.r{background:#c4553f}.tpage .cp-bar i.a{background:#d19a2e}.tpage .cp-bar i.g{background:#3f8a5a}
+/* save status */
+.savepill{order:3;margin-left:auto;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid var(--line2);background:var(--panelc);color:var(--ink);font:500 13.5px/1 var(--sans);text-decoration:none;white-space:nowrap;max-width:220px}
+.savepill span{overflow:hidden;text-overflow:ellipsis}
+.savepill i{width:9px;height:9px;border-radius:50%;flex:none;background:#d19a2e}
+.savepill.ok i{background:#3f8a5a}
+.savepill:hover{border-color:var(--accent)}
+html[data-theme][data-skin=lab] .top .modebtn{margin-left:8px!important}
+@media (max-width:1100px){.savepill span{display:none}.savepill{padding:8px 12px}}
+/* reading options */
+html[data-text="1"] #main{zoom:1.12}
+html[data-text="2"] #main{zoom:1.25}
+html[data-read="1"] #main{letter-spacing:.03em;word-spacing:.14em}
+html[data-read="1"] #main p,html[data-read="1"] #main li,html[data-read="1"] #main label{line-height:1.75}
+html[data-read="1"] #main em,html[data-read="1"] #main i{font-style:normal}
+.rd-panel .rd-size{align-items:center;gap:8px;margin-bottom:8px}.rd-panel .rd-size span{margin-right:6px}
+.rd-panel .rd-size button[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+/* printing */
+#printarea{display:none}
+@media print{
+html.printing body>*:not(#printarea){display:none!important}
+html.printing body{background:#fff!important}
+html.printing body::before{display:none!important}
+html.printing #printarea{display:block;color:#000;font:11.5pt/1.45 Georgia,'Times New Roman',serif}
+#printarea .pr-head{display:flex;justify-content:space-between;font:9pt Arial,sans-serif;color:#555;border-bottom:1px solid #999;padding-bottom:4px;margin-bottom:10mm}
+#printarea h1{font:bold 20pt Arial,sans-serif;margin:0 0 3mm}
+#printarea h2{font:bold 13pt Arial,sans-serif;margin:6mm 0 2mm}
+#printarea .pr-note{font-style:italic;color:#333;margin:0 0 4mm}
+#printarea .pr-prompts{margin:0 0 4mm;padding-left:6mm}
+#printarea .pr-lines div{height:9mm;border-bottom:1px solid #aaa}
+#printarea .pr-break{break-before:page;page-break-before:always}
+#printarea .pr-ck{list-style:none;padding:0}#printarea .pr-ck li{padding:2mm 0 2mm 9mm;position:relative}
+#printarea .pr-ck li::before{content:"";position:absolute;left:0;top:2.6mm;width:4.5mm;height:4.5mm;border:1px solid #000}
+#printarea .pr-cw{border-collapse:collapse;margin:4mm 0 6mm}
+#printarea .pr-cw td{width:var(--cs,8mm);height:var(--cs,8mm);padding:0;position:relative;border:0!important;background:none!important}
+#printarea .pr-cw td.c{border:1px solid #000!important}
+#printarea .pr-clues{font-size:9.5pt}
+#printarea .pr-cw td small{position:absolute;top:0.4mm;left:0.8mm;font:6.5pt Arial,sans-serif}
+#printarea .pr-cols{display:grid;grid-template-columns:1fr 1fr;gap:8mm}
+#printarea .pr-clues{padding-left:7mm;margin:0}#printarea .pr-clues li{margin-bottom:1.5mm}
+#printarea .pr-ans{font-size:10pt}
+}
+#view .act-body .reshead{display:none}
+#view .act-body .res{border:0;padding:0;background:none;box-shadow:none}
+/* exam ladder extras, exam cards, essay builder */
+#view .ld-bar{display:block;height:4px;border-radius:2px;background:var(--line);margin-top:5px;overflow:hidden}#view .ld-bar i{display:block;height:100%;background:var(--accent)}
+#view .ld-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;font-size:13.5px;color:var(--mute)}
+#view .ld-nav button{min-width:40px;font-size:18px;line-height:1}
+#view .ld-ans{margin:10px 0}#view .ld-ans p{margin:8px 0 0}
+#view .xc-chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+#view .xc-scope{display:flex;gap:8px;margin-bottom:10px}
+#view .xc-card{border:1px solid var(--line2);border-radius:18px;background:var(--surface);padding:22px;max-width:760px}
+#view .xc-top{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+#view .xc-m{font:700 12.5px var(--monof);padding:4px 10px;border-radius:999px;background:var(--forest);color:var(--acid)}
+#view .xc-left{margin-left:auto}
+#view .xc-q{font:600 19px/1.4 var(--sans);margin:0 0 16px}
+#view .xc-back{border-top:1px solid var(--line);padding-top:14px;margin-bottom:14px}
+#view .xc-empty{padding:18px;border:1px dashed var(--line2);border-radius:14px}
+#view .rc-primary .xc-open{background:transparent;color:var(--acid);border:1px solid rgba(214,245,104,.5);min-height:44px;padding:8px 16px;border-radius:12px;font-weight:600}
+#view .rc-primary .xc-open:hover{border-color:var(--acid)}
+#view .eb-q{font-size:17px;margin:4px 0}
+#view .eb-ing{margin:12px 0;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+#view .eb-ing h4{margin:10px 0 4px;font:600 14px var(--sans)}
+#view .eb-part{margin:16px 0;padding:16px 18px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+#view .eb-part h4{margin:0 0 10px;font:700 16px var(--sans)}
+#view .eb-f{display:block;margin:0 0 10px;font-weight:400}
+#view .eb-f span{display:block;font:600 13px var(--sans);color:var(--mute);margin-bottom:4px}
+#view .eb-f .act-ta{min-height:0}
+#view .eb-tip{margin:4px 0;padding-left:18px;position:relative}#view .eb-tip::before{content:"";position:absolute;left:2px;top:.55em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+#view .eb-out{margin-top:16px;padding:20px 22px;border-radius:16px;border:1px solid var(--accent);background:var(--panelc)}
+#view .eb-out p{line-height:1.65;max-width:72ch}
+#view details.mp{margin:12px 0;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+#view details.mp summary{font-weight:600;cursor:pointer}
+#view .mp h5,#view .xc-back h5{margin:12px 0 4px;font:600 14.5px var(--sans)}
+#view .mp .pts,#view .xc-back .pts{margin-top:0}
 </style>
 </head>
 <body>
@@ -1464,6 +1628,7 @@ html[data-theme][data-skin=lab] .intro-hero{grid-template-columns:minmax(0,1.15f
       <span class="mark rl-logo" aria-hidden="true"><small>7</small>RL</span>
       <span class="wmw"><span class="wm">Revision <b>Lab</b></span><span id="who">Learn · retrieve · log · repeat</span></span>
     </a>
+    <a class="savepill warn" id="savepill" href="#setup"><i aria-hidden="true"></i><span>Not backed up</span></a>
     <button type="button" class="modebtn" id="modebtn" aria-label="Switch to dark mode"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="ml">Dark</span></button>
   </div>
   <nav id="nav" aria-label="Revision Lab sections"></nav>
@@ -1661,7 +1826,7 @@ async function studyGaps(){const w=ui.study.gaps;const t=topicById(w.topic);if(!
  if(!items||!items.length){w.busy=true;render();try{const r=await makeRes(t,'cloze',fmt);items=arr(r.data.items);w.msg='Made with AI and saved to your library — fact-check it in Check.'}catch(e){w.busy=false;w.msg=errMsg(e);w.err=true;return render()}w.busy=false}
  if(w.key)delete ui.gap[w.key];w.key='st-gap-'+rid();w.items=items;w.tid=t.id;render()}
 
-function header(){
+function header(){savePill();
  const cur=ui.view==='res'?'library':ui.view==='quiz'?'today':ui.view;
  $('#nav').innerHTML=VIEWS.filter(v=>v[0]!=='check'||S).map(v=>'<a href="#'+v[0]+'"'+(cur===v[0]?' aria-current="page"':'')+'><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="'+(NAVI[v[0]]||'')+'"/></svg><span>'+v[1]+'</span></a>').join('');
 }
@@ -1717,7 +1882,7 @@ const GCAT=[["Ancient History","A Level","OCR","H407","https://www.godalming.ac.
 const CPAL=['#2F6B55','#7A5C3A','#4F6E8A','#A0583F','#6B6A3A','#5A5478'];
 function regCustom(){const cs=state.custom||[];for(const k of Object.keys(SPEC))if(SPEC[k].custom&&!cs.some(c=>c.key===k))delete SPEC[k];cs.forEach((c,i)=>{SPEC[c.key]={name:c.name,board:c.board||'',code:c.code||'',custom:true,sections:c.sections};if(!FAM[c.key])FAM[c.key]=CPAL[i%CPAL.length];if(!state.subjects[c.key])state.subjects[c.key]={on:true};if(state.materials[c.key]==null)state.materials[c.key]=''})}
 function parseTopics(txt){const secs=[];let cur=null;String(txt).split(/\n/).map(l=>l.trim()).filter(Boolean).forEach(l=>{if(l[0]==='#'){cur=['',l.replace(/^#+\s*/,'')||'Topics',[]];secs.push(cur)}else{if(!cur){cur=['','Topics',[]];secs.push(cur)}cur[2].push(l)}});return secs.filter(s=>s[2].length)}
-function render(){regCustom();const keep={};document.querySelectorAll('.row3d[id]').forEach(r=>keep[r.id]=r.scrollLeft);header();const f={res:vRes,quiz:vQuiz,today:vToday,progress:vProgress,library:vLibAll,setup:vSetupAll}[ui.view]||vToday;$('#view').innerHTML=(FS&&FH&&!fhOK?'<p class="demo">Your lab saves to '+esc(FH.name)+'. <button class="p sm" data-act="fileReconnect">Reconnect</button></p>':'')+(state.demo?(ui.confirmReset?'<p class="demo">This clears the example data on this device so you can set up as a new student. <button class="p sm" data-act="reset">Yes, start fresh</button> <button class="sm" data-act="noReset">Keep the example</button></p>':'<p class="demo">This is example data. New student? <button class="p sm" data-act="askReset">Start fresh</button></p>'):'')+f();for(const id in keep){const r=document.getElementById(id);if(r)r.scrollLeft=keep[id]}}
+function render(){regCustom();const keep={};document.querySelectorAll('.row3d[id]').forEach(r=>keep[r.id]=r.scrollLeft);header();const f={res:vRes,quiz:vQuiz,today:()=>setBanner()+vToday(),progress:()=>progExtra(vProgress()),library:vLibAll,setup:()=>setupExtra(vSetupAll()),starter:vStarter,teacher:vTeacher,mistakes:vMistakes}[ui.view]||vToday;$('#view').innerHTML=(FS&&FH&&!fhOK?'<p class="demo">Your lab saves to '+esc(FH.name)+'. <button class="p sm" data-act="fileReconnect">Reconnect</button></p>':'')+(state.demo?(ui.confirmReset?'<p class="demo">This clears the example data on this device so you can set up as a new student. <button class="p sm" data-act="reset">Yes, start fresh</button> <button class="sm" data-act="noReset">Keep the example</button></p>':'<p class="demo">This is example data. New student? <button class="p sm" data-act="askReset">Start fresh</button></p>'):'')+f();for(const id in keep){const r=document.getElementById(id);if(r)r.scrollLeft=keep[id]}}
 
 const FAM={phil:'var(--phil)',psych:'var(--psych)'};
 const SUBJSYM={phil:'Ph',psych:'Ps'};
@@ -1759,12 +1924,12 @@ function vDiagnose(){
   if(ui.quick&&ui.quick.id===t.id)h+=quickPanel();return h+'</li>'}).join('')+'</ul></div>'}).join('');
  return '<h2>Diagnostics</h2><p class="note">Rate each spec point 1 (no idea) to 5 (could teach it), then test yourself with a quick check — the score is what drives your retrieval engine.</p>'+cal+rows}
 function quickPanel(){const q=ui.quick;const done=!!q.res;const mc=arr(q.mc),tf=arr(q.tf),gp=arr(q.gp),fc=arr(q.fc);let h='<div class="res quick">';let no=0;const L='ABCD';let part=0;const ph=(t,n)=>'<h3>Part '+L[part++]+' · '+t+'</h3><p class="note">'+n+'</p>';
- if(mc.length)h+=ph('Multiple choice','Pick one answer for each question.')+mc.map((x,i)=>{const pick=ui.answers['qk-'+i];return '<div class="card" style="margin:10px 0"><p><b>'+(++no)+'. '+esc(x.q)+'</b></p>'+arr(x.options).map((o,j)=>{let cl='opt';if(done){if(j===Number(x.answer))cl+=' right';else if(j===pick)cl+=' wrong'}return '<button class="'+cl+'" data-act="pick" data-key="qk-'+i+'" data-j="'+j+'" aria-pressed="'+(pick===j)+'"'+(done?' disabled':'')+'>'+(pick===j&&!done?'● ':'')+esc(o)+'</button>'}).join('')+(done&&x.why?'<p class="note">'+esc(x.why)+'</p>':'')+'</div>'}).join('');
- if(tf.length)h+=ph('True or false','Decide whether each statement is true or false.')+tf.map((x,i)=>{const pick=ui.answers['qt-'+i],ri=x.t?0:1;return '<div class="card" style="margin:10px 0"><p><b>'+(++no)+'. '+esc(x.s)+'</b></p><div class="row" style="gap:8px">'+['True','False'].map((o,j)=>{let cl='opt';if(done){if(j===ri)cl+=' right';else if(j===pick)cl+=' wrong'}return '<button class="'+cl+'" style="width:auto;flex:1 1 8em" data-act="pick" data-key="qt-'+i+'" data-j="'+j+'" aria-pressed="'+(pick===j)+'"'+(done?' disabled':'')+'>'+(pick===j&&!done?'● ':'')+o+'</button>'}).join('')+'</div>'+(done&&x.why?'<p class="note">'+esc(x.why)+'</p>':'')+'</div>'}).join('');
+ if(mc.length)h+=ph('Multiple choice','Pick one answer for each question.')+mc.map((x,i)=>{const pick=ui.answers['qk-'+i];return '<div class="card" style="margin:10px 0"><p><b>'+(++no)+'. '+esc(x.q)+'</b></p>'+arr(x.options).map((o,j)=>{let cl='opt';if(done){if(j===Number(x.answer))cl+=' right';else if(j===pick)cl+=' wrong'}return '<button class="'+cl+'" data-act="pick" data-key="qk-'+i+'" data-j="'+j+'" aria-pressed="'+(pick===j)+'"'+(done?' disabled':'')+'>'+(pick===j&&!done?'● ':'')+esc(o)+'</button>'}).join('')+qConf('qk-'+i,done,ui.answers['qk-'+i]===Number(x.answer))+(done&&x.why?'<p class="note">'+esc(x.why)+'</p>':'')+'</div>'}).join('');
+ if(tf.length)h+=ph('True or false','Decide whether each statement is true or false.')+tf.map((x,i)=>{const pick=ui.answers['qt-'+i],ri=x.t?0:1;return '<div class="card" style="margin:10px 0"><p><b>'+(++no)+'. '+esc(x.s)+'</b></p><div class="row" style="gap:8px">'+['True','False'].map((o,j)=>{let cl='opt';if(done){if(j===ri)cl+=' right';else if(j===pick)cl+=' wrong'}return '<button class="'+cl+'" style="width:auto;flex:1 1 8em" data-act="pick" data-key="qt-'+i+'" data-j="'+j+'" aria-pressed="'+(pick===j)+'"'+(done?' disabled':'')+'>'+(pick===j&&!done?'● ':'')+o+'</button>'}).join('')+'</div>'+qConf('qt-'+i,done,ui.answers['qt-'+i]===ri)+(done&&x.why?'<p class="note">'+esc(x.why)+'</p>':'')+'</div>'}).join('');
  if(gp.length){const bank=shuffleSeed(gp.map(x=>x.alts[0]),q.id+gp.length);h+=ph('Fill in the blanks','Type the missing word or phrase. Word bank: '+bank.map(esc).join(' · '))+'<div class="card" style="margin:10px 0">'+gp.map((x,i)=>{const v=q.gv[i]||'',ok=gapOk(x.alts,v);return '<p style="line-height:2.2"><b>'+(++no)+'.</b> '+esc(x.pre)+'<input class="gap'+(done?(ok?' ok':' bad'):'')+'" data-qg="'+i+'" value="'+esc(v)+'" style="width:'+Math.max(8,Math.min(28,x.alts[0].length+3))+'ch" aria-label="Blank in sentence '+no+'" autocomplete="off" spellcheck="false"'+(done?' disabled':'')+'>'+(done&&!ok?' <span class="gapans">'+esc(x.alts[0])+'</span>':'')+esc(x.post)+'</p>'}).join('')+'</div>'}
  if(fc.length)h+=ph('Recall','Answer from memory first. Then show the model answer and mark yourself honestly: a half-remembered answer is “Partly”.')+fc.map((x,i)=>{const sh=q.shown[i],r=q.rate[i];const k=++no;return '<div class="card" style="margin:10px 0"><p><b>'+k+'. '+esc(x.q)+'</b></p><div class="field"><textarea data-qa="'+i+'" aria-label="Your answer to question '+k+'" placeholder="Your answer, from memory"'+(done?' disabled':'')+'>'+esc(q.ans[i]||'')+'</textarea></div>'+(sh?'<p class="ans" style="font-size:15px"><b>Model answer:</b> '+esc(x.a)+'</p><div class="row" role="group" aria-label="How did you do on question '+k+'?">'+[[0,'Didn’t know'],[1,'Partly'],[2,'Knew it']].map(([n,l])=>'<button class="'+(r===n?'p':'')+'" data-act="qkRate" data-id="'+i+'" data-n="'+n+'" aria-pressed="'+(r===n)+'"'+(done?' disabled':'')+'>'+l+'</button>').join('')+'</div>':'<button data-act="qkShow" data-id="'+i+'">Show model answer</button>')+'</div>'}).join('');
  if(!done&&no)h+='<button class="p" data-act="markQuick">Finish and score</button>';
- if(done)h+='<div class="kpi"><div><b>'+q.res.pct+'%</b><span>this check</span></div>'+(mc.length?'<div><b>'+q.res.mc+'</b><span>multiple choice</span></div>':'')+(tf.length?'<div><b>'+q.res.tf+'</b><span>true or false</span></div>':'')+(gp.length?'<div><b>'+q.res.gp+'</b><span>blanks filled</span></div>':'')+(fc.length?'<div><b>'+q.res.fc+'</b><span>recall marks</span></div>':'')+'</div><button data-act="quick" data-id="'+esc(q.id)+'">Try a fresh set of questions</button>';
+ if(done)h+=confSummary(q);if(done)h+='<div class="kpi"><div><b>'+q.res.pct+'%</b><span>this check</span></div>'+(mc.length?'<div><b>'+q.res.mc+'</b><span>multiple choice</span></div>':'')+(tf.length?'<div><b>'+q.res.tf+'</b><span>true or false</span></div>':'')+(gp.length?'<div><b>'+q.res.gp+'</b><span>blanks filled</span></div>':'')+(fc.length?'<div><b>'+q.res.fc+'</b><span>recall marks</span></div>':'')+'</div><button data-act="quick" data-id="'+esc(q.id)+'">Try a fresh set of questions</button>';
 return h+status(q.msg,q.err)+'</div>'}
 
 function vTimetable(){
@@ -1804,9 +1969,11 @@ function vMake(){const m=ui.make;const ts=allTopics();if(!ts.length)return '<div
  return '<h2>Construction</h2><p class="note">Pick a spec point and the resources you want. Each one ends with something for you to do — making it your own is where the learning happens.</p><div class="panel"><div class="field"><label for="mk-t">Spec point</label>'+tsel('mk-t',m.topic,'data-mk="topic"')+'</div><div class="field"><label>Resources</label><div class="row">'+Object.keys(TYPES).map(k=>'<label style="font-weight:400"><input type="checkbox" data-mktype="'+k+'"'+(m.types.includes(k)?' checked':'')+'> '+esc(TYPES[k].label)+'</label>').join('')+'</div></div>'+(m.types.includes('cloze')?'<div class="field"><label for="mk-cf">Fill-in-the-blank format</label><select id="mk-cf" data-mk="cloze">'+Object.keys(CLOZE_FMT).map(k=>'<option value="'+k+'"'+(m.cloze===k?' selected':'')+'>'+CLOZE_FMT[k]+'</option>').join('')+'</select></div>':'')+'<p class="note">'+(m.topic&&libFor(m.topic)?'Made from the course library for this spec point. No AI needed.':m.topic&&state.materials[(topicById(m.topic)||{}).subj]?'Using your own materials for this subject.':'No materials added for this subject — content will be AI-made and marked unchecked. Add notes in Set up for better accuracy.')+'</p><button class="p" data-act="generate"'+(m.busy?' disabled':'')+'>'+(m.busy?'Making…':'Make them')+'</button>'+status(m.log,m.err)+(m.topic&&libFor(m.topic)?'<div class="res" style="margin-top:12px"><h3>Course library resources are ready for this spec point</h3><p class="note">Cornell notes, flashcards (including every exam-bank question with an answer), a mind map, exam questions with plans, a quiz, a crossword, fill-in-the-blank exercises, a blurt sheet, a summary sheet, a model answer to critique, and the topic booklets, texts and videos. No AI needed.</p><button data-act="addLib" data-id="'+esc(m.topic)+'">Add them to my library</button></div>':'')+'</div>'+(open?renderRes(open):'')+'<h2 style="margin-top:24px">Your library</h2>'+(lib.length?'<ul class="list panel">'+lib.map(r=>{const t=topicById(r.topicId);return '<li class="row" style="justify-content:space-between"><div><b>'+esc(TYPES[r.type]?.label||r.type)+'</b> · '+esc(t?t.name:'Other topic')+'<br><span class="note">'+esc(t?SPEC[t.subj].name:'')+' · '+fmt(String(r.created).slice(0,10))+'</span></div><div class="row"><button class="s" data-act="openRes" data-id="'+esc(r.id)+'">Open</button><button class="s" data-act="delRes" data-id="'+esc(r.id)+'">Delete</button></div></li>'}).join('')+'</ul>':'<p>No resources yet.</p>')}
 
 function cardDeck(){const out=[],seen=new Set();for(const r of state.library){if(r.type!=='flash')continue;arr(r.data?.cards).forEach((c,i)=>{const k=r.id+'-'+i;seen.add(r.topicId+'|'+c.q);out.push({k,c,r,tid:r.topicId,rec:state.cards[k]||{box:0,next:null}})})}if(LIB)for(const t of allTopics()){const L=libFor(t.id);arr(L&&L.flash).forEach((c,i)=>{if(seen.has(t.id+'|'+c.q))return;seen.add(t.id+'|'+c.q);const k='c:'+t.id+'-'+i;out.push({k,c,tid:t.id,rec:state.cards[k]||{box:0,next:null}})})}return out}
-function vStudy(){const md=ui.study.mode;const modes=[['flash','Flashcards','Spaced: cards come back when they’re due'],['mixed','Mixed quiz','Interleaved across your weakest due topics'],['blurt','Brain dump','Write down everything you remember, then see what you missed'],['teach','Teach it back','Explain it, then check it against the key points'],['exam','Exam practice','Answer a question, then mark it against the plan'],['crossword','Crossword','Key terms for a spec point or a whole section'],['gaps','Fill the gaps','Complete prose passages or premise–conclusion arguments']];
+function vStudy(){const md=ui.study.mode;const modes=[['flash','Flashcards','Spaced: cards come back when they’re due'],['mixed','Mixed quiz','Interleaved across your weakest due topics'],['blurt','Brain dump','Write down everything you remember, then see what you missed'],['teach','Teach it back','Explain it, then check it against the key points'],['exam','Exam practice','Answer a question, then mark it against the plan'],['crossword','Crossword','Key terms for a spec point or a whole section'],['gaps','Fill the gaps','Complete prose passages or premise–conclusion arguments'],['mistakes','Mistakes deck','Questions you got wrong, until you get them right twice'],['xcards','Exam question cards','Every 3, 5, 12 and 25-mark question as spaced cards']];
  let h='<h2>Study lab</h2><p class="note">Choose how you want to study. Every score feeds your retrieval engine.</p><div class="mode">'+modes.map(m=>'<button data-act="mode" data-id="'+m[0]+'" aria-pressed="'+(md===m[0])+'">'+m[1]+'<small>'+m[2]+'</small></button>').join('')+'</div>';
  const st=ui.study;
+ if(md==='mistakes')return h+'<div class="panel">'+mistakesHTML('all')+'</div>';
+ if(md==='xcards'){const xt=ui.study.xt&&topicById(ui.study.xt)?ui.study.xt:null;return h+'<div class="panel">'+(xt?'<div class="fc-scope xc-scope"><button class="chipb" data-act="xcScope" data-id="'+esc(xt)+'" aria-pressed="true">'+esc(shortName(topicById(xt)))+'</button><button class="chipb" data-act="xcScope" data-id="" aria-pressed="false">All topics</button></div>':'')+xDeckHTML(xt||'all')+'</div>'}
  if(md==='flash'){const all=cardDeck();const tid=st.tid&&all.some(d=>d.tid===st.tid)?st.tid:null;const deck=tid?all.filter(d=>d.tid===tid):all;const due=deck.filter(d=>!d.rec.next||d.rec.next<=today()).sort((a,b)=>(a.rec.next?0:1)-(b.rec.next?0:1));const lt=st.lastTid&&topicById(st.lastTid)?st.lastTid:tid;const ltn=lt&&topicById(lt);const scope=lt?'<div class="fc-scope"><button class="fc-chip" data-act="fcScope" data-id="'+esc(lt)+'" aria-pressed="'+(!!tid)+'">'+esc(ltn?ltn.name:lt)+'</button><button class="fc-chip" data-act="fcScope" data-id="" aria-pressed="'+(!tid)+'">All topics</button></div>':'';const tnn=tid&&topicById(tid);const head='<div class="fc-eyebrow">Spaced flashcards &middot; '+(tnn?esc(SPEC[tnn.subj].name+' · '+tnn.section):'All your topics')+'</div>';if(!deck.length)return h+'<div class="fc">'+head+scope+'<div class="fc-empty"><h3>No flashcards yet</h3><p>Switch on a subject in <a href="#setup">Set up</a>, or make some in <a href="#make">Make</a>.</p></div></div>';if(!due.length)return h+'<div class="fc">'+head+scope+'<div class="fc-empty"><h3>All caught up</h3><p>'+deck.length+' cards; the next ones are due '+fmt(deck.map(d=>d.rec.next).sort()[0])+'.</p></div></div>';const cur=due[0];const ct=topicById(cur.tid);const FCC=['#5b7fb5','#b0703f','#8a6bb0','#2f8a78','#b4493f','#b7791f'];const sx=ct&&/^\w+\.(\d+)\./.exec(ct.id);const tc=sx?FCC[Number(sx[1])%FCC.length]:'#2f7d57';const tag=esc(ct?ct.name:'Your cards');const pct=Math.round((deck.length-due.length)/deck.length*100);const rv=!!st.reveal;return h+'<div class="fc'+(rv?' rev':'')+'" style="--tc:'+tc+'">'+head+scope+'<div class="fc-top"><span>'+due.length+' to go</span><div class="fc-track"><i style="width:'+pct+'%"></i></div><span>'+['New card','Still learning','Still learning','Getting there','Getting there','Known well'][Math.min(cur.rec.box||0,5)]+'</span></div><div class="fc-wrap"><div class="fc-card'+(rv?' flipped':'')+'" data-act="fcFlip" role="button" tabindex="0" aria-label="Flip card"><div class="fc-face fc-front"><div class="fc-badges"><span class="fc-tag">'+tag+'</span><span class="fc-seal">?</span></div><div class="fc-lab">Question</div><div class="fc-q">'+esc(cur.c.q)+'</div><div class="fc-hint">Tap to reveal the answer</div></div><div class="fc-face fc-back"><div class="fc-badges"><span class="fc-tag">'+tag+'</span><span class="fc-seal">&#10003;</span></div><div class="fc-lab">Answer</div><div class="fc-a">'+esc(cur.c.a)+'</div><div class="fc-hint">How did you do?</div></div></div></div><div class="fc-ctl fc-flipc"><button class="fc-b fc-flip" data-act="fcFlip">Flip card</button></div><div class="fc-ctl fc-grade"><button class="fc-b fc-g0" data-act="rate" data-id="'+esc(cur.k)+'" data-n="0">Didn’t know</button><button class="fc-b fc-g1" data-act="rate" data-id="'+esc(cur.k)+'" data-n="1">Partly</button><button class="fc-b fc-g2" data-act="rate" data-id="'+esc(cur.k)+'" data-n="2">Knew it</button></div></div>'}
  if(md==='mixed'){const q=st.mixed;h+='<div class="panel">';if(!q||!q.qs)h+='<p>Picks up to four due topics, weakest first, alternating subjects, and mixes the questions together.</p><button class="p" data-act="startMixed"'+(q&&q.busy?' disabled':'')+'>Start a mixed quiz</button>'+status(q?q.msg:'',q&&q.err);else h+='<p class="note">Topics: '+esc(q.topics.map(t=>t.name).join(' · '))+'</p>'+mcq('mixed',q.qs,'markMixed')+'<button style="margin-top:10px" data-act="resetMixed">New mixed quiz</button>';return h+'</div>'}
  if(md==='crossword'){const w=st.cw||(st.cw={topic:'',scope:'topic'});h+='<div class="panel"><div class="row" style="align-items:flex-end"><div class="field" style="flex:1 1 20em"><label for="st-cw">Spec point</label>'+tsel('st-cw',w.topic,'data-stcw="topic"')+'</div><div class="field"><label for="st-cws">Scope</label><select id="st-cws" data-stcw="scope"><option value="topic"'+(w.scope!=='section'?' selected':'')+'>This spec point</option><option value="section"'+(w.scope==='section'?' selected':'')+'>Whole section</option></select></div></div><button class="p" data-act="studyCw"'+(w.busy?' disabled':'')+'>'+(w.key?'New crossword':'Build crossword')+'</button>'+status(w.busy?'Building your crossword…':w.msg,w.err);if(w.key&&w.words)h+='<div style="margin-top:18px">'+cwBlock(w.key,w.words)+'</div>';return h+'</div>'}
@@ -1916,7 +2083,7 @@ function buildQuick(id){Object.keys(ui.answers).filter(k=>/^q[kt]-/.test(k)).for
 function markQuick(){const q=ui.quick;if(!q||q.res)return;const tf=arr(q.tf),gp=arr(q.gp);const mcLeft=q.mc.filter((x,i)=>ui.answers['qk-'+i]==null).length,tfLeft=tf.filter((x,i)=>ui.answers['qt-'+i]==null).length,fcLeft=q.fc.filter((x,i)=>q.rate[i]==null).length;
  if(mcLeft||tfLeft||fcLeft){q.msg='Not finished yet: '+[mcLeft?mcLeft+' multiple-choice question'+(mcLeft>1?'s':''):'',tfLeft?tfLeft+' true-or-false statement'+(tfLeft>1?'s':''):'',fcLeft?fcLeft+' recall question'+(fcLeft>1?'s':'')+' to mark (show the model answer, then mark yourself)':''].filter(Boolean).join(', ')+'.';q.err=true;return render()}
  const right=q.mc.filter((x,i)=>ui.answers['qk-'+i]===Number(x.answer)).length,tfr=tf.filter((x,i)=>ui.answers['qt-'+i]===(x.t?0:1)).length,gpr=gp.filter((x,i)=>gapOk(x.alts,q.gv[i])).length,recall=q.fc.reduce((s,x,i)=>s+q.rate[i],0)/2,n=q.mc.length+tf.length+gp.length+q.fc.length;const p=Math.round((right+tfr+gpr+recall)/n*100);
- q.res={pct:p,mc:right+' / '+q.mc.length,tf:tfr+' / '+tf.length,gp:gpr+' / '+gp.length,fc:(recall%1?recall.toFixed(1):recall)+' / '+q.fc.length};logReview(q.id,p);q.msg='Scored '+p+'%. Saved: this topic will come back when it’s due.';q.err=false;render();if(ui.view==='quiz'){const el=document.querySelector('.qz-next');if(el){el.scrollIntoView({block:'start'});const h=el.querySelector('h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true})}}}}
+ q.res={pct:p,mc:right+' / '+q.mc.length,tf:tfr+' / '+tf.length,gp:gpr+' / '+gp.length,fc:(recall%1?recall.toFixed(1):recall)+' / '+q.fc.length};logReview(q.id,p);afterQuick(q);q.msg='Scored '+p+'%. Saved: this topic will come back when it’s due.';q.err=false;render();if(ui.view==='quiz'){const el=document.querySelector('.qz-next');if(el){el.scrollIntoView({block:'start'});const h=el.querySelector('h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true})}}}}
 async function generate(){const m=ui.make;const t=topicById(m.topic);if(!t){m.log='Choose a spec point first.';m.err=true;return render()}if(!m.types.length){m.log='Tick at least one resource.';m.err=true;return render()}
  m.busy=true;m.err=false;const made=[];for(const ty of m.types){const lr=(ty!=='cloze'||m.cloze==='both')?libRes(t.id,ty):null;if(lr){made.push(lr.id);continue}m.log='Making '+TYPES[ty].label.toLowerCase()+' ('+(made.length+1)+' of '+m.types.length+')…';render();
   try{const d=clean(await ask(RULES+'\n'+ctx(t)+'\nTASK: '+(ty==='cloze'?clozePrompt(m.cloze):TYPES[ty].prompt)));if(ty==='cloze')d.format=m.cloze;const r={id:rid(),topicId:t.id,type:ty,created:new Date().toISOString(),data:d,label:state.materials[t.subj]?'notes':'ai',student:{},corrections:[],checked:null};state.library.unshift(r);markRes(r);made.push(r.id)}catch(e){m.log=errMsg(e);m.err=true;break}}
@@ -2199,7 +2366,7 @@ function vQuiz(){const id=ui.quizId;const t=topicById(id);
 function vToday(){if(!anyOn())return vIntro();return (state.introSeen?vSession():vIntro())+vHome()+fold('study','Other ways to study',vStudy())}
 function vProgress(){if(!anyOn())return vTimetable();if(ui.quick)ui.fold.rate=true;const tt=vTimetable(),i=tt.indexOf('</p>')+4;return tt.slice(0,i)+fold('rate','Rate your topics and take a quick check',vDiagnose())+fold('week','Weekly plan, check-in and tutor share',vTrack())+tt.slice(i)}
 function vLibAll(){return ui.lib.edit?vLibGrid():vLibrary()}
-function vSetupAll(){if(!anyOn()&&ui.fold.map==null)ui.fold.map=true;const m=vTable();const map=m.slice(m.indexOf('<section class="lt-map"'));const s=vSetup();const i=s.indexOf('</p>')+4;return s.slice(0,i)+fold('map','Add a subject from the map',map)+s.slice(i)+fold('teach','Teacher tools','<p>Edit the course library: add or change links to files, see coverage, and export library.json to publish.</p><button data-act="libTeach">Edit the course library</button><h3>Example data</h3><p>Fill the lab with an example student’s progress, to demo it. This replaces your own progress on this device, so back up first.</p><button data-act="loadDemo">Load example data</button>')+fold('credits','Picture credits',vCredits())}
+function vSetupAll(){if(!anyOn()&&ui.fold.map==null)ui.fold.map=true;const m=vTable();const map=m.slice(m.indexOf('<section class="lt-map"'));const s=vSetup();const i=s.indexOf('</p>')+4;return s.slice(0,i)+fold('map','Add a subject from the map',map)+s.slice(i)+fold('teach','Teacher tools','<p><a class="btnlink" href="#teacher">Class picture and set-work links</a></p><p>Edit the course library: add or change links to files, see coverage, and export library.json to publish.</p><button data-act="libTeach">Edit the course library</button><h3>Example data</h3><p>Fill the lab with an example student’s progress, to demo it. This replaces your own progress on this device, so back up first.</p><button data-act="loadDemo">Load example data</button>')+fold('credits','Picture credits',vCredits())}
 A.introDone=()=>{state.introSeen=true;save();render()};
 /* ---- Student library: topics first, one page per topic ---- */
 const LB_BLK=[['learn','Learn it','Read, watch and get the big picture'],['practise','Practise it','Test yourself and check against the mark scheme'],['essay','Nail the essay','Scaffolds, plans and model essays']];
@@ -2263,17 +2430,272 @@ function lbTopic(t){if(!TLIB_PUB&&!(TLIB.items||[]).length)return '<a class="lb-
  const write=scaf.slice(0,1).concat(pick(it=>it.type==='model'),scaf.slice(1));
  const L=libFor(t.id);const MY=myRes(t.id);const hasFlash=!!(L&&arr(L.flash).length)||MY.some(r=>r.type==='flash'),hasQuiz=!!(L&&arr(L.quiz).length)||MY.some(r=>r.type==='quizres');const mineHtml=MY.length?'<div class="ways">'+MY.map(r=>'<button class="chipb" data-act="openMine" data-id="'+esc(r.id)+'">'+esc((TYPES[r.type]||{label:r.type}).label)+'</button>').join('')+'<button class="chipb" data-act="goMake" data-id="'+esc(t.id)+'">Make another</button></div>':'';
  const cards=(a,big)=>a.length?'<div class="rc-grid'+(big?' lead':'')+'">'+a.map(it=>rcard(it,stem,big,big?(it.type==='organiser'?'The whole topic on one page. Start here.':'The full topic, with teacher notes.'):'')).join('')+'</div>':'';
- const recallBody=(hasFlash?'<div class="rc-primary"><button class="p lime tdflash" data-act="spaced" data-tid="'+esc(t.id)+'" data-id="'+esc(t.id)+'">Start spaced flashcards</button><p>Cards come back just before you’d forget them. About five minutes.</p></div>':hasQuiz?'<div class="rc-primary"><button class="p lime" data-act="goQuick" data-id="'+esc(t.id)+'">Start a quick check</button><p>Six questions from the course question bank, marked for you.</p></div>':'')+
+ const recallBody=(hasFlash?'<div class="rc-primary"><button class="p lime tdflash" data-act="spaced" data-tid="'+esc(t.id)+'" data-id="'+esc(t.id)+'">Start spaced flashcards</button><p>Cards come back just before you’d forget them. About five minutes.</p><button class="xc-open" data-act="xcards" data-id="'+esc(t.id)+'">Exam question cards</button></div>':hasQuiz?'<div class="rc-primary"><button class="p lime" data-act="goQuick" data-id="'+esc(t.id)+'">Start a quick check</button><p>Six questions from the course question bank, marked for you.</p></div>':'')+
   '<details class="lb-ways"'+(!hasFlash&&!hasQuiz?' open':'')+'><summary>More ways to revise</summary><div class="ways">'+(hasFlash&&hasQuiz?'<button class="chipb" data-act="goQuick" data-id="'+esc(t.id)+'">Quick check</button>':'')+raMain.join('')+'<button class="chipb" data-act="goMake" data-id="'+esc(t.id)+'">Make my own</button></div>'+cards(recall)+'</details>';
  const steps=[['Learn','Start with the knowledge organiser, then the annotated booklet.',cards(lead,true)+cards(read)],['Yours','Resources you’ve made for this topic. Open one to use it.',mineHtml],['Watch','A short video to make it click.',cards(watch)],['Retrieve','Close the booklet and test your memory.',recallBody],['Practise','Answer real exam questions, then mark them.',cards(practise)],['Write','Plan and write the 25-marker.',cards(write)]].filter(s=>s[2]);
  const body=steps.map(([lab,hint,html],i)=>'<li class="lb-step"><span class="lb-num" aria-hidden="true">'+(i+1)+'</span><div class="lb-sh"><h3>'+lab+'</h3><p>'+hint+'</p></div><div class="lb-sb">'+html+'</div></li>').join('');
  return '<a class="lb-back" href="#library">&larr; All topics</a><div class="lb-head">'+tPic(t,'big')+'<div><p class="lb-kick">'+esc(SPEC[t.subj].name+' · '+t.section)+'</p><h2>'+esc(t.name)+'</h2><p class="lb-meta">'+(st!=='none'?'<span><span class="dot '+st+'" aria-hidden="true"></span>'+LB_ST[st]+'</span>':'')+(x.reviews.includes(today())?'<span class="revdone">&#10003; Revised today</span>':'')+'<span>'+(items.length+MY.length)+' resource'+(items.length+MY.length===1?'':'s')+'</span></p></div></div>'+
-  (items.length||hasFlash||hasQuiz||MY.length?'<ol class="lb-route">'+body+'</ol>':'<div class="panel"><p>No course files for this topic yet. Make your own resources, or add your notes in <a href="#setup">Set up</a>.</p><button data-act="goMake" data-id="'+esc(t.id)+'">Make my own</button></div>')}
+  (items.length||hasFlash||hasQuiz||MY.length?topicTabs(t,'<ol class="lb-route">'+body+'</ol>'):'<div class="panel"><p>No course files for this topic yet. Make your own resources, or add your notes in <a href="#setup">Set up</a>.</p><button data-act="goMake" data-id="'+esc(t.id)+'">Make my own</button></div>')}
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('.lb-route a,.lb-route .lk,.tdflash');if(!a)return;const m=location.hash.match(/^#l\/(.+)$/);const id=a.dataset.tid||(m&&decodeURIComponent(m[1]));if(!id)return;if(!topicById(id))return;if(!tstate(id).reviews.includes(today()))logReview(id,null)},true);
 A.lbTab=(b,id)=>{ui.lib.tab=id;render()};
 A.lbFilt=(b,id)=>{ui.lib.f=id;render()};
 A.libTeach=()=>{ui.lib.edit=true;ui.lib.tab='course';location.hash==='#library'?render():(location.hash='library')};
-function route(){const h=decodeURIComponent(location.hash.slice(1));if(h.startsWith('quiz/')){ui.view='quiz';ui.quizId=h.slice(5);render();window.scrollTo({top:0});return}if(h.startsWith('l/')){ui.view='library';ui.lib.topic=h.slice(2);ui.lib.tab='course';render();window.scrollTo({top:0});return}if(h==='library')ui.lib.topic=null;if(h==='make'||h==='check')ui.lib.tab='mine';if(h.startsWith('r/')){const p=h.slice(2).split('/');ui.view='res';ui.rr={tid:p[0],type:p[1]||''};render();window.scrollTo({top:0});return}const al=ALIAS[h];if(al){if(FOLD[h])ui.fold[FOLD[h]]=true;history.replaceState(null,'','#'+al)}const v=al||h;ui.view=VIEWS.some(x=>x[0]===v)?v:'today';render();const fd=al&&FOLD[h]&&document.querySelector('[data-fold="'+FOLD[h]+'"]');if(fd)fd.scrollIntoView({block:'start'});else window.scrollTo({top:0})}
+/* ===== Activities, exam ladder, arguments, confidence, mistakes, starter, teacher tools, reading, printing ===== */
+const AX=()=>ui.act||(ui.act={mode:''});
+const drafts=()=>state.drafts||(state.drafts={});
+const MK=()=>state.mistakes||(state.mistakes=[]);
+const mistakesFor=tid=>MK().filter(m=>tid==='all'||m.tid===tid);
+const plainArg=s=>String(s||'').replace(/\[\[(.+?)\]\]/g,(z,a)=>a.split('|')[0]);
+const taBox=(k,ph,dis,tall)=>'<div class="field"><textarea class="act-ta'+(tall?' tall':'')+'" data-ak="'+esc(k)+'" aria-label="Your answer" placeholder="'+esc(ph)+'"'+(dis?' disabled':'')+'>'+esc(drafts()[k]||'')+'</textarea></div>';
+document.addEventListener('input',e=>{const el=e.target,ds=el.dataset||{};if(ds.ak){drafts()[ds.ak]=el.value;save()}else if(ds.tpcodes&&ui.tp){ui.tp.codes=el.value}});
+document.addEventListener('change',e=>{const el=e.target,ds=el.dataset||{};
+ if(ds.ckk&&ui.act&&ui.act[ds.ckk]){ui.act[ds.ckk].ticks[Number(ds.i)]=el.checked}
+ else if(ds.tpsel&&ui.tp){ui.tp.sel[ds.tpsel]=el.checked;render()}
+ else if(ds.rdread){if(el.checked)document.documentElement.dataset.read='1';else delete document.documentElement.dataset.read;try{localStorage.setItem('rl-read',el.checked?'1':'')}catch(x){}}});
+
+/* ---------- topic page tabs ---------- */
+function topicTabs(t,resHtml){const acts=actList(t);const tab=acts.length&&ui.lib.ttab==='act'?'act':'res';
+ const bar='<div class="tt-tabs" role="tablist" aria-label="Topic sections"><button role="tab" data-act="ttab" data-id="res" aria-selected="'+(tab==='res')+'">Resources</button>'+(acts.length?'<button role="tab" data-act="ttab" data-id="act" aria-selected="'+(tab==='act')+'">Activities <span class="tt-n">'+acts.length+'</span></button>':'')+'</div>';
+ return bar+(tab==='act'?actPanel(t,acts):resHtml)}
+A.ttab=(b,id)=>{ui.lib.ttab=id;render()};
+
+function actList(t){const c=libFor(t.id);if(!c)return [];const L=[];
+ if(c.blurt&&arr(c.blurt.checklist).length)L.push(['blurt','Blurt it','Write everything you remember, then tick off what you got.']);
+ if(ladderRungs(t).some(r=>r.qs.length))L.push(['ladder','Exam ladder','Climb from a 3-mark definition to a 25-mark plan.']);
+ if(arr(c.args).some(a=>a&&arr(a.premises).length))L.push(['args','Build the argument','Put the premises and conclusion in order.']);
+ if(ebQs(t).length)L.push(['essay','Essay builder','Build a 25-mark essay one part at a time.']);
+ if(exItems(t.id).length)L.push(['xcards','Exam question cards','Every 3, 5, 12 and 25-mark question as spaced cards.']);
+ if(arr(c.cw).length)L.push(['cw','Crossword','The key terms for this topic.']);
+ if(libCloze(c,'both').length)L.push(['gaps','Fill the gaps','Complete passages and arguments from memory.']);
+ if(teachItems(c).length)L.push(['teach','Teach it back','Explain it to a friend, then check the key points.']);
+ L.push(['mistakes','Mistakes deck','Questions you got wrong come back until you get them right twice.',mistakesFor(t.id).length]);
+ return L}
+
+function actPanel(t,acts){const a=AX();if(a.tid!==t.id){a.tid=t.id;a.mode=''}
+ const grid='<div class="act-grid">'+acts.map(([k,l,d,n])=>'<button class="act-card" data-act="actMode" data-id="'+k+'" aria-pressed="'+(a.mode===k)+'"><b>'+l+(n?' <span class="tt-n">'+n+'</span>':'')+'</b><span>'+d+'</span></button>').join('')+'</div>';
+ const m=a.mode;let body='';
+ if(m==='blurt')body=actBlurt(t);else if(m==='ladder')body=actLadder(t);else if(m==='args')body=actArgs(t);else if(m==='cw')body=actCw(t);
+ else if(m==='gaps'){const r=libRes(t.id,'cloze');body=r?'<div class="act-h"><h3>Fill the gaps</h3></div>'+renderRes(r):''}
+ else if(m==='essay')body=actEssay(t);else if(m==='xcards')body=xDeckHTML(t.id); else if(m==='teach')body=actTeach(t);else if(m==='mistakes')body=mistakesHTML(t.id);
+ return '<div class="act-wrap">'+grid+(body?'<div class="act-body" id="act-body">'+body+'</div>':'<p class="note act-hint">Choose an activity. Scores from Blurt it, the Exam ladder and Teach it back go into your revision schedule.</p>')+'</div>'}
+A.actMode=(b,id)=>{const a=AX();a.mode=a.mode===id?'':id;render();const el=document.getElementById('act-body');if(el)el.scrollIntoView({block:'start',behavior:'smooth'})};
+
+/* ---------- shared checklist marking ---------- */
+function ckState(kind,tid){const s=AX()[kind];if(!s||s.tid!==tid)AX()[kind]={tid,check:false,ticks:{},fb:null};return AX()[kind]}
+function ckList(kind,items,st,head){return '<div class="act-ck"><h4>'+(head||'Tick what you included')+'</h4>'+items.map((p,i)=>'<label class="ck"><input type="checkbox" data-ckk="'+kind+'" data-i="'+i+'"'+(st.ticks[i]?' checked':'')+(st.fb?' disabled':'')+'><span>'+esc(p)+'</span></label>').join('')+'</div>'}
+function actFb(fb,logged){return '<div class="act-fb" role="status"><p class="act-score"><b>'+fb.pct+'%</b> '+(fb.pct>=80?'Strong.':fb.pct>=50?'Getting there.':'Needs another go soon.')+'</p>'+(fb.missed.length?'<h4>Go back over</h4><ul class="pts">'+fb.missed.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul>':'')+(logged?'<p class="note">Saved to your revision schedule.</p>':'')+'<button data-act="actAgain">Try again</button></div>'}
+const teachItems=c=>{const sm=(c&&c.summary)||{};return arr(sm.points).concat(arr(sm.evaluation))};
+function ckItems(kind,tid){const c=libFor(tid)||{};if(kind==='bl')return arr(c.blurt&&c.blurt.checklist);if(kind==='te')return teachItems(c);if(kind==='ld'){const t=topicById(tid);const cur=t&&ldCur(t);return cur?exPts(cur.x,tid):[]}return []}
+A.ckOpen=(b,kind)=>{const s=AX()[kind];if(s){s.check=true;render()}};
+A.ckScore=(b,kind)=>{const s=AX()[kind];if(!s)return;const items=ckItems(kind,s.tid);const got=items.filter((p,i)=>s.ticks[i]);const pct=items.length?Math.round(got.length/items.length*100):0;s.fb={pct,missed:items.filter((p,i)=>!s.ticks[i])};
+ const log=kind!=='ld'||s.rung>0;if(log)logReview(s.tid,pct);if(kind==='ld')ldBest(s.tid,s.rung,pct);s.fb.logged=log;render()};
+A.actAgain=()=>{const k={blurt:'bl',teach:'te',ladder:'ld'}[AX().mode];const s=k&&AX()[k];if(s){s.check=false;s.ticks={};s.fb=null}const ar=AX().ar;if(AX().mode==='args'&&ar){ar.order=[];ar.res=null}render()};
+
+/* ---------- blurt ---------- */
+function actBlurt(t){const b=(libFor(t.id)||{}).blurt||{};const k='blurt:'+t.id;const st=ckState('bl',t.id);
+ let h='<div class="act-h"><h3>Blurt it</h3><button class="s" data-act="printBlurt" data-id="'+esc(t.id)+'">Print a blurt sheet</button></div><p class="note">Close your notes. Give yourself eight minutes and write everything you can remember. Use the prompts to get going.</p><ol class="pts">'+arr(b.prompts).map(p=>'<li>'+esc(p)+'</li>').join('')+'</ol>'+taBox(k,'Everything you remember, without notes…',!!st.fb,true);
+ h+=!st.check?'<button class="p" data-act="ckOpen" data-id="bl">I’ve finished: show the checklist</button>':ckList('bl',arr(b.checklist),st)+(st.fb?actFb(st.fb,st.fb.logged):'<button class="p" data-act="ckScore" data-id="bl">Score it</button>');return h}
+
+/* ---------- teach it back ---------- */
+function actTeach(t){const items=teachItems(libFor(t.id));const k='teach:'+t.id;const st=ckState('te',t.id);
+ let h='<div class="act-h"><h3>Teach it back</h3></div><p class="note">Explain '+esc(shortName(t).toLowerCase())+' to a friend who missed the lesson. Plain words, one example. Then check it against the key points.</p>'+taBox(k,'What the view says, why people hold it, and the main problem for it…',!!st.fb,true);
+ h+=!st.check?'<button class="p" data-act="ckOpen" data-id="te">Check against the key points</button>':ckList('te',items,st,'Tick each point you explained')+(st.fb?actFb(st.fb,st.fb.logged):'<button class="p" data-act="ckScore" data-id="te">Score it</button>');return h}
+
+/* ---------- exam question bank (every question from the spreadsheet) ---------- */
+let EXB=null,EXP={};
+fetch('data/exam-bank.json').then(r=>r.ok?r.json():null).then(j=>{if(j&&j.bank){EXB=j.bank;EXP=j.plans25||{};render()}}).catch(()=>{});
+const planFor=tid=>EXP[tid]||null;
+function planHTML(p,open){if(!p)return '';return '<details class="mp"'+(open?' open':'')+'><summary>Model plan from your '+esc(p.src.toLowerCase())+'</summary>'+(p.q?'<p class="note">Written for: '+esc(p.q)+'</p>':'')+p.sections.map(s=>'<h5>'+esc(s.h)+'</h5><ul class="pts">'+s.pts.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>').join('')+'</details>'}
+const qnorm=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+function exItems(tid){if(EXB&&EXB[tid])return EXB[tid];const c=libFor(tid)||{};return arr(c.exam).filter(x=>x&&x.q).map(x=>({q:x.q,m:Number(x.marks)||0,plan:arr(x.plan)}))}
+const exPts=(x,tid)=>{if(Number(x.m)>=25&&tid){const p=planFor(tid);if(p&&p.sections.length)return p.sections.map(s=>s.h)}return arr(x.plan).length?arr(x.plan):arr(x.pts)};
+const qBest=(tid,q)=>((state.ladderQ||{})[tid+'|'+qnorm(q)]);
+function qSetBest(tid,q,p){const L=state.ladderQ||(state.ladderQ={});const k=tid+'|'+qnorm(q);L[k]=Math.max(L[k]||0,p)}
+
+/* ---------- exam ladder ---------- */
+const RUNGS=[['Define',3,'One or two precise sentences. Add an example if it helps.'],['Explain',5,'Set out the point or argument step by step, in your own words.'],['Explain in depth',12,'Explain each part precisely and show how they connect. No evaluation is needed at 12 marks.'],['Plan the essay',25,'A clear thesis, three or four arguments each with an objection and a response, and a reasoned conclusion.']];
+function ladderRungs(t){const c=libFor(t.id)||{};const q=[[],[],[],[]];
+ exItems(t.id).forEach(x=>{const m=Number(x.m)||0;q[m<=3?0:m<=5?1:m<=12?2:3].push(x)});
+ if(c.model&&c.model.answer)q[1].push({q:String(c.model.question||'').replace(/\s*\(\d+\s*marks?\)\s*$/i,''),m:5,model:c.model,plan:arr(c.model.weaknesses).map(w=>'Fixed: '+w)});
+ return RUNGS.map((r,i)=>({label:r[0],marks:r[1],tip:r[2],qs:q[i],done:q[i].filter(x=>(qBest(t.id,x.q)||0)>=70).length}))}
+function ldCur(t){const s=AX().ld;if(!s||s.tid!==t.id||s.rung<0)return null;const r=ladderRungs(t)[s.rung];if(!r||!r.qs.length)return null;const i=((s.qi%r.qs.length)+r.qs.length)%r.qs.length;return {r,x:r.qs[i],i,k:'ld:'+t.id+':'+qnorm(r.qs[i].q).slice(0,60)}}
+function ldBest(tid,rung,pct){const s=AX().ld;const t=topicById(tid);const cur=t&&ldCur(t);if(cur)qSetBest(tid,cur.x.q,pct);save()}
+function actLadder(t){const R=ladderRungs(t);const a=AX();if(!a.ld||a.ld.tid!==t.id)a.ld={tid:t.id,rung:-1,qi:0,check:false,ticks:{},fb:null};const st=a.ld;
+ const steps='<ol class="ladder">'+R.map((r,i)=>{const n=r.qs.length,ok=n&&r.done===n;if(!n&&r.marks>=25)return '';return '<li class="'+(ok?'done':'')+(st.rung===i?' on':'')+'"><button data-act="ldRung" data-id="'+i+'"'+(n?'':' disabled')+' aria-pressed="'+(st.rung===i)+'"><span class="ld-m">'+r.marks+'</span><span class="ld-t"><b>'+r.label+'</b><small>'+(n?r.done+' of '+n+' done':'No questions yet')+'</small><span class="ld-bar"><i style="width:'+(n?Math.round(r.done/n*100):0)+'%"></i></span></span>'+(ok?'<span class="ld-ok" aria-label="Rung complete">✓</span>':'')+'</button></li>'}).reverse().join('')+'</ol>';
+ let q='';const cur=ldCur(t);
+ if(cur){const {r,x,i,k}=cur;const pts=exPts(x,t.id);const mp=r.marks>=25?planFor(t.id):null;const b=qBest(t.id,x.q);
+  q='<div class="ld-q"><div class="ld-nav"><button class="s" data-act="ldStep" data-n="-1" aria-label="Previous question">‹</button><span>Question '+(i+1)+' of '+r.qs.length+(b!=null?' · best '+b+'%':'')+'</span><button class="s" data-act="ldStep" data-n="1" aria-label="Next question">›</button></div><p class="eyebrow">'+esc(r.label)+' · '+r.marks+' marks</p><h4>'+esc(x.q)+'</h4>'+(x.model?'<div class="ld-model"><p class="note">A student wrote this. Rewrite it so it would earn full marks.</p><p>'+esc(x.model.answer)+'</p></div>':'<p class="note">'+esc(r.tip)+'</p>');
+  if(r.marks>=25)q+='<p><button data-act="ebOpen" data-id="'+esc(x.q)+'">Build this essay step by step</button></p>';
+  q+=taBox(k,r.marks>=25?'Your plan: thesis, arguments with objections and responses, conclusion…':'Your answer, from memory…',!!st.fb,r.marks>=12);
+  if(!st.check)q+='<div class="row"><button class="p" data-act="ckOpen" data-id="ld">Mark it</button></div>';
+  else if(pts.length)q+=ckList('ld',pts,st,x.model?'Did your version fix these?':mp?'Tick each part of the model plan your answer covers':x.plan?'Tick each point your answer makes':'Tick each point from the model answer that you included')+(st.fb?actFb(st.fb,st.fb.logged):'<button class="p" data-act="ckScore" data-id="ld">Score it</button>');
+  else q+=st.fb?actFb(st.fb,false):'<p>How well did you answer it?</p><div class="row">'+[[0,'Not well'],[50,'Partly'],[100,'Fully']].map(([n,l])=>'<button data-act="ldSelf" data-n="'+n+'">'+l+'</button>').join('')+'</div>';
+  if(st.check&&mp)q+=planHTML(mp,false);
+  if(st.check&&x.a&&arr(x.plan).length)q+='<details class="ld-ans"><summary>Model answer</summary><p>'+esc(x.a)+'</p></details>';
+  if(st.fb)q+='<p><button class="p" data-act="ldStep" data-n="1">Next question</button></p>';
+  q+='</div>'}
+ return '<div class="act-h"><h3>Exam ladder</h3><span class="note">'+R.reduce((s,r)=>s+r.qs.length,0)+' questions</span></div><p class="note">Every question from the course question bank, from 3-mark definitions up to 25-mark essays. A question counts as done when you score 70% or more on it.</p><div class="ld-wrap">'+steps+(q||'<p class="note ld-pick">Pick a rung to start.</p>')+'</div>'}
+A.ldRung=(b,id)=>{const s=AX().ld;const t=topicById(s.tid);const R=t?ladderRungs(t):[];const r=R[Number(id)];let qi=0;if(r){const j=r.qs.findIndex(x=>(qBest(s.tid,x.q)||0)<70);qi=j<0?0:j}Object.assign(s,{rung:Number(id),qi,check:false,ticks:{},fb:null});render()};
+A.ldStep=b=>{const s=AX().ld;Object.assign(s,{qi:s.qi+Number(b.dataset.n),check:false,ticks:{},fb:null});render();const el=document.querySelector('.ld-q');if(el)el.scrollIntoView({block:'nearest'})};
+A.ldSelf=b=>{const s=AX().ld;s.fb={pct:Number(b.dataset.n),missed:[]};ldBest(s.tid,s.rung,s.fb.pct);render()};
+
+/* ---------- exam question cards ---------- */
+function xDeck(scope){const tids=scope&&scope!=='all'?[scope]:allTopics().map(t=>t.id);const out=[];tids.forEach(tid=>exItems(tid).forEach(x=>{const k='x:'+tid+':'+qnorm(x.q).slice(0,80);out.push({k,tid,x,rec:state.cards[k]||{box:0,next:null}})}));return out}
+function xDeckHTML(scope,where){const st=ui.xc||(ui.xc={marks:0,reveal:false});const all=xDeck(scope).filter(d=>!st.marks||Number(d.x.m)===st.marks||(st.marks===12&&d.x.m>5&&d.x.m<=12));
+ const due=all.filter(d=>!d.rec.next||d.rec.next<=today()).sort((a,b)=>(a.rec.next?0:1)-(b.rec.next?0:1));
+ const t0=scope&&scope!=='all'?topicById(scope):null;
+ const chips='<div class="xc-chips" role="group" aria-label="Marks">'+[[0,'All'],[3,'3 marks'],[5,'5 marks'],[12,'12 marks'],[25,'25 marks']].filter(([m])=>!m||m===st.marks||xDeck(scope).some(d=>m===12?(d.x.m>5&&d.x.m<=12):m===25?d.x.m>12:Number(d.x.m)===m)).map(([m,l])=>'<button class="chipb" data-act="xcMarks" data-n="'+m+'" aria-pressed="'+(st.marks===m)+'">'+l+'</button>').join('')+'</div>';
+ let h='<div class="act-h"><h3>Exam question cards</h3><span class="note">'+(t0?esc(shortName(t0)):'All topics')+' · '+all.length+' questions</span></div><p class="note">Plan your answer in your head or on paper, then turn the card and compare. Cards you know come back less often.</p>'+chips;
+ if(!all.length)return h+'<p class="note">No questions for this choice yet.</p>';
+ if(!due.length)return h+'<div class="xc-empty"><h4>All caught up</h4><p>The next cards are due '+esc(fmt(all.map(d=>d.rec.next).sort()[0]))+'.</p></div>';
+ const cur=due[0],x=cur.x,tt=topicById(cur.tid);const mp=Number(x.m)>=25?planFor(cur.tid):null;const back=mp?mp.sections.map(s=>'<h5>'+esc(s.h)+'</h5><ul class="pts">'+s.pts.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul>').join('')+(mp.q?'<p class="note">From your '+esc(mp.src.toLowerCase())+' for: '+esc(mp.q)+'</p>':''):arr(x.plan).length?'<ul class="pts">'+x.plan.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul>'+(x.a?'<details><summary>Model answer</summary><p>'+esc(x.a)+'</p></details>':''):'<p>'+esc(x.a||'')+'</p>';
+ h+='<div class="xc-card'+(st.reveal?' rev':'')+'"><div class="xc-top"><span class="xc-m">'+esc(x.m)+' marks</span>'+(!t0&&tt?'<span class="note">'+esc(shortName(tt))+'</span>':'')+'<span class="note xc-left">'+due.length+' to go</span></div><p class="xc-q">'+esc(x.q)+'</p>'+(st.reveal?'<div class="xc-back"><p class="eyebrow">'+(arr(x.plan).length?'What a strong answer covers':'Model answer')+'</p>'+back+'</div><div class="row xc-rate">'+[[0,'Didn’t know'],[1,'Partly'],[2,'Knew it']].map(([n,l])=>'<button'+(n===2?' class="p"':'')+' data-act="xcRate" data-id="'+esc(cur.k)+'" data-n="'+n+'">'+l+'</button>').join('')+'</div>':'<button class="p" data-act="xcFlip">Turn the card</button>')+'</div>';
+ return h}
+A.xcMarks=b=>{const st=ui.xc||(ui.xc={});st.marks=Number(b.dataset.n);st.reveal=false;render()};
+A.xcFlip=()=>{(ui.xc||(ui.xc={})).reveal=true;render()};
+A.xcRate=(b,id)=>{const n=Number(b.dataset.n);const rec=state.cards[id]||{box:0,next:null};rec.box=n===0?0:n===2?Math.min(rec.box+1,INT.length-1):rec.box;rec.next=n===0?addDays(today(),1):addDays(today(),INT[rec.box]);state.cards[id]=rec;const tid=id.split(':')[1];if(n===2&&topicById(tid)){const x=tstate(tid);if(!x.reviews.includes(today())){x.reviews.push(today());x.reviews.sort()}}ui.xc.reveal=false;save();render()};
+A.xcards=(b,id)=>{ui.study.mode='xcards';ui.study.xt=id||null;ui.fold.study=true;if(ui.xc)ui.xc.reveal=false;if(ui.view!=='today'||location.hash!=='#today'){ui.view='today';history.pushState(null,'','#today')}render();setTimeout(()=>{const f=document.querySelector('[data-fold="study"] .xc-card')||document.querySelector('[data-fold="study"]');if(f)f.scrollIntoView({block:'start'})},60)};
+
+/* ---------- essay builder ---------- */
+function ebQs(t){return exItems(t.id).filter(x=>Number(x.m)>=25)}
+function ebIngredients(t){const c=libFor(t.id)||{};const sm=c.summary||{};return {pro:arr(sm.points),con:arr(sm.evaluation),args:arr(c.args).map(a=>a&&a.title).filter(Boolean)}}
+function actEssay(t){const qs=ebQs(t);if(!qs.length)return '';const a=AX();if(!a.eb||a.eb.tid!==t.id)a.eb={tid:t.id,qi:0,paras:3,view:false};const st=a.eb;const qi=Math.min(st.qi,qs.length-1),x=qs[qi];const base='eb:'+t.id+':'+qnorm(x.q).slice(0,50)+':';
+ const D=drafts();const f=(k,ph,rows,lab)=>'<label class="eb-f"><span>'+lab+'</span><textarea class="act-ta" rows="'+(rows||3)+'" data-ak="'+esc(base+k)+'" placeholder="'+esc(ph)+'">'+esc(D[base+k]||'')+'</textarea></label>';
+ const ing=ebIngredients(t);
+ let h='<div class="act-h"><h3>Essay builder</h3>'+(qs.length>1?'<div class="ar-pick">'+qs.map((q,i)=>'<button class="chipb" data-act="ebQ" data-id="'+i+'" aria-pressed="'+(i===qi)+'">'+esc(q.q.replace(/^(Critically )?(assess|evaluate|discuss)\s*/i,'').replace(/^./,c=>c.toUpperCase()).slice(0,60))+'</button>').join('')+'</div>':'')+'</div>';
+ h+='<p class="eb-q"><b>'+esc(x.q)+'</b> <span class="tag">25 marks</span></p><p class="note">Build the essay one part at a time. Everything saves as you type. When you’re done, see it as a whole essay to copy into Word or OneNote.</p>';
+ h+=planHTML(planFor(t.id),false);
+ if(ing.pro.length||ing.con.length)h+='<details class="eb-ing"><summary>Ingredients from your course notes</summary><div class="grid2"><div><h4>Points and arguments</h4><ul class="pts">'+ing.pro.map(p=>'<li>'+esc(p)+'</li>').join('')+(ing.args.length?'<li>Arguments to reconstruct: '+ing.args.map(esc).join('; ')+'</li>':'')+'</ul></div><div><h4>Objections and evaluation</h4><ul class="pts">'+ing.con.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul></div></div></details>';
+ h+='<div class="eb-part"><h4>1. Introduction and thesis</h4>'+f('thesis','Answer the question in one sentence: yes, no or to what extent, and why.',2,'Thesis')+f('intro','Define the key terms and say how the essay will argue for the thesis.',3,'Introduction')+'</div>';
+ for(let p=1;p<=st.paras;p++)h+='<div class="eb-part"><h4>'+(p+1)+'. Argument '+p+'</h4>'+f('p'+p+'pt','The argument, set out clearly (premises and conclusion if it helps).',3,'Point')+f('p'+p+'ob','The strongest objection to it.',3,'Objection')+f('p'+p+'re','A response to the objection.',3,'Response')+f('p'+p+'ju','So does this argument support your thesis? Say how strongly.',2,'Mini-judgement')+'</div>';
+ h+='<div class="row eb-add">'+(st.paras<4?'<button data-act="ebParas" data-n="1">Add a fourth argument</button>':'<button data-act="ebParas" data-n="-1">Remove the fourth argument</button>')+'</div>';
+ h+='<div class="eb-part"><h4>'+(st.paras+2)+'. Conclusion</h4>'+f('concl','Weigh the arguments, say which objection is decisive and why, and restate your thesis.',4,'Conclusion')+'</div>';
+ h+='<div class="act-ck"><h4>Before you finish</h4>'+['Your thesis answers the question directly.','Every argument has an objection and a response.','Each mini-judgement links back to the thesis.','The conclusion follows from the arguments and matches the thesis.','Key terms are used precisely.'].map(s=>'<p class="eb-tip">'+esc(s)+'</p>').join('')+'</div>';
+ h+='<div class="row"><button class="p" data-act="ebView">'+(st.view?'Hide the full essay':'See it as a full essay')+'</button></div>';
+ if(st.view){const g=k=>String(D[base+k]||'').trim();const paras=[[g('thesis'),g('intro')].filter(Boolean).join(' ')];for(let p=1;p<=st.paras;p++)paras.push(['pt','ob','re','ju'].map(k=>g('p'+p+k)).filter(Boolean).join(' '));paras.push(g('concl'));const txt=paras.filter(Boolean).join('\n\n');const words=(txt.match(/\S+/g)||[]).length;ui.ebText=x.q+'\n\n'+txt;
+  h+='<div class="eb-out"><div class="act-h"><h4>Your essay</h4><span class="note">'+words+' words</span></div>'+(txt?txt.split('\n\n').map(p=>'<p>'+esc(p)+'</p>').join(''):'<p class="note">Nothing written yet.</p>')+'<div class="row"><button data-act="ebCopy">Copy the essay</button></div><p class="status" id="ebmsg" role="status"></p></div>'}
+ return h}
+A.ebQ=(b,id)=>{const s=AX().eb;s.qi=Number(id);s.view=false;render()};
+A.ebParas=b=>{const s=AX().eb;s.paras=Math.max(3,Math.min(4,s.paras+Number(b.dataset.n)));render()};
+A.ebView=()=>{const s=AX().eb;s.view=!s.view;render()};
+A.ebCopy=()=>{const v=ui.ebText||'';const ok=()=>{const m=$('#ebmsg');if(m)m.textContent='Copied. Paste it into Word or OneNote.'};if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(v).then(ok,()=>{const m=$('#ebmsg');if(m)m.textContent='Copy didn’t work here. Select the essay text and copy it.'});};
+A.ebOpen=(b,id)=>{const a=AX();const t=topicById(a.tid);if(!t)return;const qs=ebQs(t);const i=qs.findIndex(q=>q.q===id);a.eb={tid:t.id,qi:i<0?0:i,paras:3,view:false};a.mode='essay';render();const el=document.getElementById('act-body');if(el)el.scrollIntoView({block:'start',behavior:'smooth'})};
+
+/* ---------- build the argument ---------- */
+function actArgs(t){const L=arr((libFor(t.id)||{}).args).filter(a=>a&&arr(a.premises).length);if(!L.length)return '';const a0=AX();if(!a0.ar||a0.ar.tid!==t.id)a0.ar={tid:t.id,i:0};const st=a0.ar;const ai=st.i%L.length,a=L[ai];
+ const cc=plainArg(a.conclusion).replace(/^(therefore|so|hence|thus)\b,?\s*/i,'');const lines=arr(a.premises).map(plainArg).concat([cc.charAt(0).toUpperCase()+cc.slice(1)]);
+ if(st.key!==t.id+ai){st.key=t.id+ai;st.order=[];st.res=null;st.bank=shuffleSeed(lines.map((l,i)=>i),a.title+rid())}
+ const placed=st.order,left=st.bank.filter(i=>!placed.includes(i)),n=lines.length;
+ let h='<div class="act-h"><h3>Build the argument</h3></div>'+(L.length>1?'<div class="ar-pick">'+L.map((x,i)=>'<button class="chipb" data-act="arPick" data-id="'+i+'" aria-pressed="'+(i===ai)+'">'+esc(x.title)+'</button>').join('')+'</div>':'')+'<p class="note"><b>'+esc(a.title)+'</b>'+(a.form?' ('+esc(a.form)+')':'')+'. Tap the statements in order: premises first, conclusion last.</p>';
+ h+='<ol class="ar-built">'+placed.map((li,pos)=>'<li class="'+(st.res?(st.res[pos]?'ok':'bad'):'')+'"><span class="ar-lab">'+(pos===n-1?'C':'P'+(pos+1))+'</span><span class="ar-txt">'+esc(lines[li])+'</span>'+(st.res?'':'<button class="ar-x" data-act="arUndo" data-id="'+pos+'" aria-label="Take this statement back">×</button>')+'</li>').join('')+(placed.length<n?'<li class="ar-slot"><span class="ar-lab">'+(placed.length===n-1?'C':'P'+(placed.length+1))+'</span><span>'+(placed.length===n-1?'Conclusion':'Premise '+(placed.length+1))+'…</span></li>':'')+'</ol>';
+ if(left.length)h+='<div class="ar-bank">'+left.map(i=>'<button class="ar-card" data-act="arPlace" data-id="'+i+'">'+esc(lines[i])+'</button>').join('')+'</div>';
+ else if(!st.res)h+='<button class="p" data-act="arCheck">Check my order</button>';
+ if(st.res){const ok=st.res.filter(Boolean).length;h+='<div class="act-fb" role="status"><p class="act-score"><b>'+ok+' / '+n+'</b> in the right place.</p>'+(ok<n?'<h4>The argument in order</h4><ol class="pts">'+lines.map((l,i)=>'<li>'+(i===n-1?'<b>Therefore</b> ':'')+esc(l)+'</li>').join('')+'</ol>':'<p>Exactly right.</p>')+'<div class="row"><button data-act="actAgain">Try again</button>'+(L.length>1?'<button data-act="arPick" data-id="'+((ai+1)%L.length)+'">Next argument</button>':'')+'</div></div>'}
+ return h}
+A.arPlace=(b,id)=>{const s=AX().ar;s.order.push(Number(id));render()};
+A.arUndo=(b,id)=>{const s=AX().ar;s.order.splice(Number(id),1);render()};
+A.arCheck=()=>{const s=AX().ar;s.res=s.order.map((li,pos)=>li===pos);render()};
+A.arPick=(b,id)=>{const s=AX().ar;s.i=Number(id);s.key=null;render()};
+
+/* ---------- crossword ---------- */
+function actCw(t){const r=libRes(t.id,'crossword');if(!r)return '';return '<div class="act-h"><h3>Crossword</h3><button class="s" data-act="printCw" data-id="'+esc(t.id)+'">Print this crossword</button></div>'+renderRes(r)}
+
+/* ---------- confidence and mistakes ---------- */
+function qConf(key,done,correct){const q=ui.quick;const c=(q.conf=q.conf||{})[key];
+ if(done){if(c===2&&!correct)return '<p class="qc-flag bad">You were sure, but this was wrong.</p>';if(c===0&&correct)return '<p class="qc-flag">Right, but a guess. Don’t count it as known yet.</p>';return ''}
+ return '<div class="qc" role="group" aria-label="How sure are you?"><span>How sure?</span>'+[[2,'Sure'],[1,'Unsure'],[0,'Guess']].map(([n,l])=>'<button class="qc-b" data-act="qkConf" data-key="'+key+'" data-n="'+n+'" aria-pressed="'+(c===n)+'">'+l+'</button>').join('')+'</div>'}
+A.qkConf=b=>{const q=ui.quick;if(!q||q.res)return;(q.conf=q.conf||{})[b.dataset.key]=Number(b.dataset.n);render()};
+function confSummary(q){const c=q.conf||{};let sw=0,lg=0,n=0;const chk=(k,ok)=>{if(c[k]==null)return;n++;if(c[k]===2&&!ok)sw++;if(c[k]===0&&ok)lg++};
+ arr(q.mc).forEach((x,i)=>chk('qk-'+i,ui.answers['qk-'+i]===Number(x.answer)));arr(q.tf).forEach((x,i)=>chk('qt-'+i,ui.answers['qt-'+i]===(x.t?0:1)));
+ if(!n)return '';return '<div class="qc-sum"><p><b>'+(sw?sw+' answer'+(sw>1?'s':'')+' you were sure of '+(sw>1?'were':'was')+' wrong.':'Every answer you were sure of was right.')+'</b> '+(sw?'Those are the risky ones: they feel learned but aren’t. They’re now in your mistakes deck.':'')+(lg?' '+lg+' right answer'+(lg>1?'s were guesses':' was a guess')+', so treat '+(lg>1?'them':'it')+' as not yet known.':'')+'</p></div>'}
+function afterQuick(q){const L=MK();const add=(key,wrong,item)=>{const i=L.findIndex(m=>m.key===key);if(wrong){if(i<0)L.push(Object.assign({key,tid:q.id,added:today(),right:0},item));else L[i].right=0}else if(i>=0){L[i].right=(L[i].right||0)+1;if(L[i].right>=2)L.splice(i,1)}};
+ arr(q.mc).forEach((x,i)=>add('mc:'+x.q,ui.answers['qk-'+i]!==Number(x.answer),{kind:'mc',q:x.q,o:arr(x.options),a:Number(x.answer),why:x.why||''}));
+ arr(q.tf).forEach((x,i)=>add('tf:'+x.s,ui.answers['qt-'+i]!==(x.t?0:1),{kind:'tf',q:x.s,o:['True','False'],a:x.t?0:1,why:x.why||''}));save()}
+function mistakesHTML(tid){const L=mistakesFor(tid);if(!ui.mk||ui.mk.tid!==tid)ui.mk={tid,pick:null};const st=ui.mk;
+ const head='<div class="act-h"><h3>Mistakes deck</h3>'+(L.length?'<span class="note">'+L.length+' to clear</span>':'')+'</div>';
+ if(!L.length)return head+'<p class="note">Empty. When you get a quick-check question wrong, it lands here and keeps coming back until you get it right twice in a row.</p>';
+ const m=L[0],t=topicById(m.tid),done=st.pick!=null;
+ return head+'<div class="card mk-card">'+(tid==='all'&&t?'<p class="eyebrow">'+esc(shortName(t))+'</p>':'')+'<p><b>'+esc(m.q)+'</b></p>'+arr(m.o).map((o,j)=>{let cl='opt';if(done){if(j===m.a)cl+=' right';else if(j===st.pick)cl+=' wrong'}return '<button class="'+cl+'" data-act="mkPick" data-j="'+j+'"'+(done?' disabled':'')+'>'+esc(o)+'</button>'}).join('')+(done?(m.why?'<p class="note">'+esc(m.why)+'</p>':'')+'<p><b>'+(st.pick===m.a?(m.right>=2?'Right again. Cleared from the deck.':'Right. Get it right once more to clear it.'):'Not yet. It stays in the deck.')+'</b></p><button class="p" data-act="mkNext">Next</button>':'')+'</div>'}
+A.mkPick=b=>{const st=ui.mk;const m=mistakesFor(st.tid)[0];if(!m)return;const j=Number(b.dataset.j);st.pick=j;m.right=j===m.a?(m.right||0)+1:0;save();render()};
+A.mkNext=()=>{const st=ui.mk;const L=MK();const m=mistakesFor(st.tid)[0];if(m){const i=L.indexOf(m);L.splice(i,1);if(m.right<2)L.push(m)}st.pick=null;save();render()};
+
+/* ---------- starter check ---------- */
+function buildStarter(){const qs=[];const sd=rid();allTopics().forEach(t=>{const c=libFor(t.id);if(!c)return;const m=shuffleSeed(arr(c.quiz).filter(x=>x&&x.q),sd+t.id)[0];const f=shuffleSeed(arr(c.tf).filter(x=>x&&x.s),sd+t.id+'f')[0];
+ if(m)qs.push({tid:t.id,q:m.q,o:arr(m.o),a:Number(m.a),why:m.why||''});if(f)qs.push({tid:t.id,q:f.s,o:['True','False'],a:f.t?0:1,why:f.why||''})});return {qs,ans:{},res:null,msg:''}}
+function vStarter(){if(!LIB)return '<div class="quizv">'+lbSkel().replace('Loading your topic','Loading the starter check')+'</div>';if(!anyOn())return vIntro();
+ const st=ui.starter&&ui.starter.qs.length?ui.starter:(ui.starter=buildStarter());const done=!!st.res;
+ let h='<div class="quizv"><a class="qz-back" href="#today">← Today</a><header class="qz-head"><p class="eyebrow">Starter check</p><h1>Where are you now?</h1>'+(done?'':'<p class="lede">Two quick questions on every topic, about ten minutes. Your answers set where each topic starts in your revision schedule. If you don’t know, leave it blank rather than guessing.</p>')+'</header>';
+ if(done){const r=st.res;h+='<section class="qz-next"><p class="eyebrow">Done</p><h2>Your schedule is set.</h2><p>'+r.strong+' topics look strong, '+r.weak+' need work, and the rest are in between. Your weakest topics now come first on Today.</p><div class="qz-acts"><a class="p lime btnlink" href="#today">Go to today’s session</a><a href="#progress">See your progress</a></div></section>'}
+ let sec='';st.qs.forEach((x,i)=>{const t=topicById(x.tid);if(!t)return;if(t.section!==sec){sec=t.section;h+='<h2 class="st-sec">'+esc(sec)+'</h2>'}const pick=st.ans[i];
+  h+='<div class="card st-q"><p class="note">'+esc(shortName(t))+'</p><p><b>'+esc(x.q)+'</b></p><div class="'+(x.o.length===2?'row st-tf':'')+'">'+x.o.map((o,j)=>{let cl='opt';if(done){if(j===x.a)cl+=' right';else if(j===pick)cl+=' wrong'}return '<button class="'+cl+'" data-act="stPick" data-i="'+i+'" data-j="'+j+'" aria-pressed="'+(pick===j)+'"'+(done?' disabled':'')+'>'+(pick===j&&!done?'● ':'')+esc(o)+'</button>'}).join('')+'</div>'+(done&&x.why?'<p class="note">'+esc(x.why)+'</p>':'')+'</div>'});
+ if(!done){const left=st.qs.length-Object.keys(st.ans).length;h+='<button class="p st-fin" data-act="stFinish">Finish and set my schedule</button>'+(left?'<p class="note">'+left+' left blank. Blank answers count as not known.</p>':'')}
+ return h+'</div>'}
+A.stPick=b=>{const st=ui.starter;if(!st||st.res)return;st.ans[Number(b.dataset.i)]=Number(b.dataset.j);render()};
+A.stFinish=()=>{const st=ui.starter;if(!st)return;const per={};st.qs.forEach((x,i)=>{const p=per[x.tid]||(per[x.tid]={n:0,r:0});p.n++;if(st.ans[i]===x.a)p.r++});let strong=0,weak=0;
+ Object.keys(per).forEach(id=>{const p=per[id];const sc=Math.round(p.r/p.n*100);logReview(id,sc);if(sc>=75)strong++;else if(sc<50)weak++});st.res={strong,weak};state.starterDone=today();state.introSeen=true;save();render();window.scrollTo({top:0,behavior:'smooth'})};
+
+/* ---------- set work, banner, routes ---------- */
+function routeExtra(h){if(h.startsWith('set/')){const ids=h.slice(4).split(',').map(s=>s.trim()).filter(id=>topicById(id));if(ids.length){state.setWork={ids,date:today()};state.introSeen=true;save()}history.replaceState(null,'','#today');ui.view='today';render();window.scrollTo({top:0});return true}
+ if(h==='starter'||h==='teacher'||h==='mistakes'){ui.view=h;render();window.scrollTo({top:0});return true}return false}
+function setBanner(){let h='';const sw=state.setWork;if(sw&&arr(sw.ids).length){const items=sw.ids.map(id=>topicById(id)).filter(Boolean);const done=t=>tstate(t.id).reviews.some(d=>d>=sw.date);const n=items.filter(done).length;
+ h+='<section class="setw" aria-labelledby="setw-h"><div class="setw-top"><div><p class="eyebrow">Set by your teacher · '+esc(fmt(sw.date))+'</p><h2 id="setw-h">'+(n===items.length?'All done. Nice work.':n+' of '+items.length+' done')+'</h2></div><button class="s" data-act="setClear">'+(n===items.length?'Clear':'Hide')+'</button></div><div class="setw-list">'+items.map(t=>'<button class="'+(done(t)?'done':'')+'" data-act="goQuick" data-id="'+esc(t.id)+'">'+(done(t)?'✓ ':'')+esc(shortName(t))+'</button>').join('')+'</div></section>'}
+ const any=allTopics().some(t=>tstate(t.id).reviews.length);if(anyOn()&&!any&&!state.starterDone&&!state.demo)h+='<p class="demo">New here? <a class="btnlink sm" href="#starter">Take the 10-minute starter check</a> so the site knows where to start.</p>';return h}
+A.setClear=()=>{state.setWork=null;save();render()};
+function vMistakes(){return '<div class="quizv"><a class="qz-back" href="#progress">← Progress</a><header class="qz-head"><p class="eyebrow">All topics</p><h1>Mistakes deck</h1></header>'+mistakesHTML('all')+'</div>'}
+
+/* ---------- progress: forecast and tools ---------- */
+function progExtra(h){const i=h.indexOf('</p>')+4;return h.slice(0,i)+forecastHTML()+h.slice(i)+progTools()}
+function forecastHTML(){const ts=allTopics();if(!ts.length)return '';const ex=state.dates.finals||state.dates.bm7;const sec=ts.filter(t=>rag(tstate(t.id))==='g').length;
+ if(!ex)return '<div class="cd-box"><p><b>'+sec+' of '+ts.length+' topics secure.</b> Add your exam date in <a href="#setup">Set up</a> to see whether you’re on track.</p></div>';
+ const d=daysTo(ex);if(d<0)return '';const since=addDays(today(),-28);let revs=0;ts.forEach(t=>{revs+=tstate(t.id).reviews.filter(x=>x>=since).length});const perWeek=revs/4,wk=Math.max(d/7,0.5);
+ const need=ts.reduce((s,t)=>{const r=rag(tstate(t.id));return s+(r==='g'?0:r==='a'?1:2)},0);const reach=Math.min(ts.length,sec+Math.floor(perWeek*wk/2)),needWk=Math.max(1,Math.ceil(need/wk)),on=reach>=ts.length;
+ return '<div class="cd-box'+(on?' ok':'')+'"><p class="eyebrow">Exam countdown · '+d+' day'+(d===1?'':'s')+' to '+esc(fmt(ex))+'</p><p><b>'+sec+' of '+ts.length+' topics secure now.</b> '+(revs?'At your pace over the last four weeks ('+(Math.round(perWeek*10)/10)+' topic reviews a week), you’ll have about <b>'+reach+' of '+ts.length+'</b> secure by then. ':'You haven’t logged any revision in the last four weeks yet. ')+(on?'You’re on track.':'To get every topic secure, aim for about <b>'+needWk+' good reviews a week</b>.')+'</p></div>'}
+function progTools(){const n=MK().length;return '<div class="panel prog-tools"><h3>More ways to check yourself</h3><div class="row"><a class="btnlink" href="#mistakes">Mistakes deck'+(n?' ('+n+')':'')+'</a><a class="btnlink" href="#starter">Starter check</a><button data-act="classCode">Make a class code for my teacher</button></div>'+(ui.ccode?'<p class="note">Copy this and paste it where your teacher asks, for example a Microsoft Form. It holds your first name and your score and confidence for each topic, nothing else.</p><div class="row"><input class="cc-in" readonly value="'+esc(ui.ccode)+'" aria-label="Your class code"><button data-act="ccCopy">Copy</button></div><p class="status" id="ccmsg" role="status"></p>':'')+'</div>'}
+A.classCode=()=>{const o={v:1,n:String(state.student.name||'').trim().split(/\s+/)[0].slice(0,20),d:today(),t:allTopics().map(t=>{const x=tstate(t.id);const last=x.reviews.length?x.reviews[x.reviews.length-1]:'';return [t.id,x.score==null?-1:x.score,x.conf==null?-1:x.conf,last?-daysTo(last):-1]})};ui.ccode='RL1.'+btoa(unescape(encodeURIComponent(JSON.stringify(o))));render()};
+function copyText(v,sel,msg){const ok=()=>{const m=$(msg);if(m)m.textContent='Copied.'};const fb=()=>{const el=$(sel);if(el){el.focus();el.select();try{document.execCommand('copy');ok()}catch(e){const m=$(msg);if(m)m.textContent='Select the text and copy it.'}}};if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(v).then(ok,fb);else fb()}
+A.ccCopy=()=>copyText(ui.ccode||'','.cc-in','#ccmsg');
+
+/* ---------- teacher page ---------- */
+function decodeCode(s){try{s=String(s).trim();if(!s.startsWith('RL1.'))return null;return JSON.parse(decodeURIComponent(escape(atob(s.slice(4)))))}catch(e){return null}}
+function vTeacher(){const tp=ui.tp||(ui.tp={sel:{},codes:'',read:false});const ts=allTopics();
+ let h='<div class="tpage"><header class="qz-head"><p class="eyebrow">For teachers</p><h1>Class picture and set work</h1><p class="lede">Nothing here is stored online. Codes you paste stay in this browser tab.</p></header>';
+ h+='<section class="panel"><h2>Set work by link</h2><p class="note">Tick topics, then send students the link. It opens Revision Lab with those topics set as quick checks at the top of their Today page.</p><div class="tp-topics">';
+ let sec='';ts.forEach(t=>{if(t.section!==sec){if(sec)h+='</div>';sec=t.section;h+='<div class="tp-sec"><h3>'+esc(sec)+'</h3>'}h+='<label class="ck"><input type="checkbox" data-tpsel="'+esc(t.id)+'"'+(tp.sel[t.id]?' checked':'')+'><span>'+esc(shortName(t))+'</span></label>'});if(sec)h+='</div>';h+='</div>';
+ const ids=ts.filter(t=>tp.sel[t.id]).map(t=>t.id);const link=location.origin+location.pathname+'#set/'+ids.join(',');
+ h+=ids.length?'<div class="row"><input class="cc-in tp-link" readonly value="'+esc(link)+'" aria-label="Set-work link"><button class="p" data-act="tpCopy">Copy link</button></div><p class="status" id="tpmsg" role="status"></p>':'<p class="note">Tick at least one topic.</p>';
+ h+='</section><section class="panel"><h2>Class picture</h2><p class="note">Ask students to press <b>Make a class code for my teacher</b> on their Progress page and send it to you. A Microsoft Form works well. Paste all the codes below, one per line.</p><div class="field"><textarea class="act-ta tall" data-tpcodes="1" aria-label="Student codes" placeholder="RL1.…">'+esc(tp.codes)+'</textarea></div><button class="p" data-act="tpRead">Show the class picture</button>'+classPicture(tp)+'</section></div>';return h}
+function classPicture(tp){if(!tp.read)return '';const ss=tp.codes.split(/\s+/).map(decodeCode).filter(o=>o&&arr(o.t).length);if(!ss.length)return '<p class="status err" role="status">No valid codes found. Each code starts with RL1.</p>';
+ const ts=allTopics();const rows=ts.map(t=>{let sum=0,n=0,over=0;ss.forEach(s=>{const e=arr(s.t).find(z=>z[0]===t.id);if(!e||e[1]<0)return;sum+=e[1];n++;if(e[2]>0&&e[2]*20-e[1]>=25)over++});return {t,avg:n?Math.round(sum/n):null,n,over}});
+ const sorted=rows.slice().sort((a,b)=>(a.avg==null?999:a.avg)-(b.avg==null?999:b.avg));
+ const bar=v=>v==null?'<span class="note">No scores yet</span>':'<span class="cp-bar"><i class="'+(v<50?'r':v<75?'a':'g')+'" style="width:'+v+'%"></i></span> '+v+'%';
+ let h='<h3>'+ss.length+' student'+(ss.length>1?'s':'')+'</h3><p class="note">Weakest topics first. Overconfident counts students who rated a topic well above their score.</p><div class="cp-wrap"><table class="cp"><thead><tr><th scope="col">Topic</th><th scope="col">Average score</th><th scope="col">Scored</th><th scope="col">Overconfident</th></tr></thead><tbody>'+sorted.map(r=>'<tr><td>'+esc(shortName(r.t))+'<br><span class="note">'+esc(r.t.section)+'</span></td><td>'+bar(r.avg)+'</td><td>'+r.n+' / '+ss.length+'</td><td>'+(r.over||'–')+'</td></tr>').join('')+'</tbody></table></div>';
+ h+='<h3>Students</h3><div class="cp-wrap"><table class="cp"><thead><tr><th scope="col">Name</th><th scope="col">Topics secure</th><th scope="col">Topics scored</th><th scope="col">Code made</th></tr></thead><tbody>'+ss.map(s=>{const sc=arr(s.t).filter(z=>z[1]>=0);return '<tr><td>'+esc(s.n||'(no name)')+'</td><td>'+sc.filter(z=>z[1]>=75).length+'</td><td>'+sc.length+' / '+arr(s.t).length+'</td><td>'+esc(fmt(s.d))+'</td></tr>'}).join('')+'</tbody></table></div>';
+ const weak=sorted.filter(r=>r.avg!=null).slice(0,3).map(r=>r.t.id);if(weak.length)h+='<p><button data-act="tpSetWeak" data-id="'+esc(weak.join(','))+'">Set the '+weak.length+' weakest topics as work</button></p>';return h}
+A.tpRead=()=>{ui.tp.read=true;render()};
+A.tpSetWeak=(b,id)=>{ui.tp.sel={};id.split(',').forEach(x=>ui.tp.sel[x]=true);render();window.scrollTo({top:0,behavior:'smooth'})};
+A.tpCopy=()=>{const el=$('.tp-link');copyText(el?el.value:'','.tp-link','#tpmsg')};
+
+/* ---------- save status and reading options ---------- */
+function savePill(){const el=$('#savepill');if(!el)return;let cls='warn',txt='Not backed up';if(FS&&FH&&fhOK){cls='ok';txt='Saved to OneDrive'}else if(FS&&FH){txt='Reconnect saving'}el.className='savepill '+cls;const s=el.querySelector('span');if(s)s.textContent=txt;el.setAttribute('aria-label',txt+'. Open saving options');el.title=FH&&fhOK?'Saving automatically to '+FH.name:txt}
+function setupExtra(h){const i=h.indexOf('</p>')+4;const tx=document.documentElement.dataset.text||'0',rd=document.documentElement.dataset.read==='1';
+ const p='<div class="panel rd-panel"><h3>Reading</h3><div class="row rd-size" role="group" aria-label="Text size"><span>Text size</span>'+[['0','Standard'],['1','Larger'],['2','Largest']].map(([v,l])=>'<button data-act="rdText" data-id="'+v+'" aria-pressed="'+(tx===v)+'">'+l+'</button>').join('')+'</div><label class="ck"><input type="checkbox" data-rdread="1"'+(rd?' checked':'')+'><span>Easier reading: extra letter, word and line spacing. Helpful for dyslexia.</span></label></div>';
+ return h.slice(0,i)+p+h.slice(i)}
+A.rdText=(b,v)=>{if(v==='0')delete document.documentElement.dataset.text;else document.documentElement.dataset.text=v;try{localStorage.setItem('rl-text',v==='0'?'':v)}catch(e){}render()};
+
+/* ---------- printing ---------- */
+function printSheet(title,body){let el=document.getElementById('printarea');if(!el){el=document.createElement('div');el.id='printarea';document.body.appendChild(el)}el.innerHTML='<div class="pr-head"><span>Revision Lab</span><span>'+esc(title)+'</span></div>'+body;document.documentElement.classList.add('printing');
+ const done=()=>{document.documentElement.classList.remove('printing');window.removeEventListener('afterprint',done)};window.addEventListener('afterprint',done);setTimeout(()=>{try{window.print()}catch(e){done()}setTimeout(done,1500)},60)}
+const prLines=n=>'<div class="pr-lines">'+'<div></div>'.repeat(n)+'</div>';
+A.printBlurt=(b,id)=>{const t=topicById(id);if(!t)return;const bl=(libFor(id)||{}).blurt||{};
+ printSheet(t.name,'<h1>'+esc(shortName(t))+': blurt sheet</h1><p class="pr-note">Notes closed. Eight minutes. Write everything you can remember.</p><ol class="pr-prompts">'+arr(bl.prompts).map(p=>'<li>'+esc(p)+'</li>').join('')+'</ol>'+prLines(20)+'<div class="pr-break"><h2>Checklist: tick what you included</h2><ul class="pr-ck">'+arr(bl.checklist).map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul><p class="pr-note">Add anything you missed in a different colour. Blurt again in a few days.</p></div>')};
+A.printCw=(b,id)=>{const t=topicById(id);if(!t)return;const rr=libRes(id,'crossword');const L=rr&&(CWCACHE['res-'+rr.id]||cwLayout(arr(rr.data&&rr.data.words),'res-'+rr.id));if(!L)return;const cs=Math.min(7,Math.floor(178/L.w*10)/10);const num={};L.entries.forEach(e=>{num[e.r+','+e.c]=e.n});
+ let g='<table class="pr-cw" style="--cs:'+cs+'mm" aria-label="Crossword grid">';for(let y=0;y<L.h;y++){g+='<tr>';for(let x=0;x<L.w;x++){const k=y+','+x;g+=L.cells[k]?'<td class="c">'+(num[k]?'<small>'+num[k]+'</small>':'')+'</td>':'<td class="b"></td>'}g+='</tr>'}g+='</table>';
+ const cl=d=>'<ol class="pr-clues">'+L.entries.filter(e=>e.d===d).map(e=>'<li value="'+e.n+'">'+esc(e.clue)+' ('+esc(e.en)+')</li>').join('')+'</ol>';
+ printSheet(t.name,'<h1>'+esc(shortName(t))+': crossword</h1>'+g+'<div class="pr-cols"><div><h2>Across</h2>'+cl('a')+'</div><div><h2>Down</h2>'+cl('d')+'</div></div><div class="pr-break"><h2>Answers</h2><p class="pr-ans">'+L.entries.map(e=>e.n+(e.d==='a'?' across':' down')+': '+esc(e.raw)).join(' · ')+'</p></div>')};
+
+A.xcScope=(b,id)=>{ui.study.xt=id||null;if(ui.xc)ui.xc.reveal=false;render()};
+
+function route(){const h=decodeURIComponent(location.hash.slice(1));if(routeExtra(h))return;if(h.startsWith('quiz/')){ui.view='quiz';ui.quizId=h.slice(5);render();window.scrollTo({top:0});return}if(h.startsWith('l/')){ui.view='library';ui.lib.topic=h.slice(2);ui.lib.tab='course';render();window.scrollTo({top:0});return}if(h==='library')ui.lib.topic=null;if(h==='make'||h==='check')ui.lib.tab='mine';if(h.startsWith('r/')){const p=h.slice(2).split('/');ui.view='res';ui.rr={tid:p[0],type:p[1]||''};render();window.scrollTo({top:0});return}const al=ALIAS[h];if(al){if(FOLD[h])ui.fold[FOLD[h]]=true;history.replaceState(null,'','#'+al)}const v=al||h;ui.view=VIEWS.some(x=>x[0]===v)?v:'today';render();const fd=al&&FOLD[h]&&document.querySelector('[data-fold="'+FOLD[h]+'"]');if(fd)fd.scrollIntoView({block:'start'});else window.scrollTo({top:0})}
 window.addEventListener('hashchange',route);
 
 function freshState(){const s=blank();s.subjects.phil.on=true;return s}
