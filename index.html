@@ -1619,6 +1619,15 @@ html.printing #printarea{display:block;color:#000;font:11.5pt/1.45 Georgia,'Time
 #view details.mp summary{font-weight:600;cursor:pointer}
 #view .mp h5,#view .xc-back h5{margin:12px 0 4px;font:600 14.5px var(--sans)}
 #view .mp .pts,#view .xc-back .pts{margin-top:0}
+#view .eb-flow{margin:16px 0 8px;padding:14px 16px;border-left:3px solid var(--accent,#2f6b4f);background:var(--surface);border-radius:0 12px 12px 0}
+#view .eb-flow h4{margin:0 0 4px}
+#view .eb-flow p{margin:0;max-width:72ch}
+#view .eb-prev{margin:4px 0 10px;padding:10px 14px;border:1px dashed var(--line);border-radius:12px}
+#view .eb-prev span{display:block;font-size:13px;font-weight:600;opacity:.75;margin-bottom:2px}
+#view .eb-prev p{margin:0}
+#view .eb-starts{display:flex;flex-wrap:wrap;gap:6px;margin:-4px 0 12px}
+#view .eb-starts .chipb{font-size:13px}
+#view details.me p{max-width:72ch;line-height:1.6}
 </style>
 </head>
 <body>
@@ -2502,9 +2511,11 @@ function actTeach(t){const items=teachItems(libFor(t.id));const k='teach:'+t.id;
  h+=!st.check?'<button class="p" data-act="ckOpen" data-id="te">Check against the key points</button>':ckList('te',items,st,'Tick each point you explained')+(st.fb?actFb(st.fb,st.fb.logged):'<button class="p" data-act="ckScore" data-id="te">Score it</button>');return h}
 
 /* ---------- exam question bank (every question from the spreadsheet) ---------- */
-let EXB=null,EXP={};
-fetch('data/exam-bank.json').then(r=>r.ok?r.json():null).then(j=>{if(j&&j.bank){EXB=j.bank;EXP=j.plans25||{};render()}}).catch(()=>{});
+let EXB=null,EXP={},EXE={};
+fetch('data/exam-bank.json').then(r=>r.ok?r.json():null).then(j=>{if(j&&j.bank){EXB=j.bank;EXP=j.plans25||{};EXE=j.essays25||{};render()}}).catch(()=>{});
 const planFor=tid=>EXP[tid]||null;
+const essayFor=tid=>EXE[tid]||null;
+function essayHTML(e,open){if(!e)return '';const w=e.paras.reduce((n,p)=>n+(p.t.match(/\S+/g)||[]).length,0);return '<details class="mp me"'+(open?' open':'')+'><summary>Model essay <span class="note">'+w+' words</span></summary><p class="note">Written for: '+esc(e.q)+'. Notice how each paragraph opens by picking up where the last one left off.</p>'+e.paras.map(p=>'<h5>'+esc(p.h)+'</h5><p>'+esc(p.t)+'</p>').join('')+'</details>'}
 function planHTML(p,open){if(!p)return '';return '<details class="mp"'+(open?' open':'')+'><summary>Model plan from your '+esc(p.src.toLowerCase())+'</summary>'+(p.q?'<p class="note">Written for: '+esc(p.q)+'</p>':'')+p.sections.map(s=>'<h5>'+esc(s.h)+'</h5><ul class="pts">'+s.pts.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>').join('')+'</details>'}
 const qnorm=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 function exItems(tid){if(EXB&&EXB[tid])return EXB[tid];const c=libFor(tid)||{};return arr(c.exam).filter(x=>x&&x.q).map(x=>({q:x.q,m:Number(x.marks)||0,plan:arr(x.plan)}))}
@@ -2530,7 +2541,7 @@ function actLadder(t){const R=ladderRungs(t);const a=AX();if(!a.ld||a.ld.tid!==t
   if(!st.check)q+='<div class="row"><button class="p" data-act="ckOpen" data-id="ld">Mark it</button></div>';
   else if(pts.length)q+=ckList('ld',pts,st,x.model?'Did your version fix these?':mp?'Tick each part of the model plan your answer covers':x.plan?'Tick each point your answer makes':'Tick each point from the model answer that you included')+(st.fb?actFb(st.fb,st.fb.logged):'<button class="p" data-act="ckScore" data-id="ld">Score it</button>');
   else q+=st.fb?actFb(st.fb,false):'<p>How well did you answer it?</p><div class="row">'+[[0,'Not well'],[50,'Partly'],[100,'Fully']].map(([n,l])=>'<button data-act="ldSelf" data-n="'+n+'">'+l+'</button>').join('')+'</div>';
-  if(st.check&&mp)q+=planHTML(mp,false);
+  if(st.check&&mp)q+=planHTML(mp,false)+essayHTML(essayFor(t.id),false);
   if(st.check&&x.a&&arr(x.plan).length)q+='<details class="ld-ans"><summary>Model answer</summary><p>'+esc(x.a)+'</p></details>';
   if(st.fb)q+='<p><button class="p" data-act="ldStep" data-n="1">Next question</button></p>';
   q+='</div>'}
@@ -2548,7 +2559,7 @@ function xDeckHTML(scope,where){const st=ui.xc||(ui.xc={marks:0,reveal:false});c
  let h='<div class="act-h"><h3>Exam question cards</h3><span class="note">'+(t0?esc(shortName(t0)):'All topics')+' · '+all.length+' questions</span></div><p class="note">Plan your answer in your head or on paper, then turn the card and compare. Cards you know come back less often.</p>'+chips;
  if(!all.length)return h+'<p class="note">No questions for this choice yet.</p>';
  if(!due.length)return h+'<div class="xc-empty"><h4>All caught up</h4><p>The next cards are due '+esc(fmt(all.map(d=>d.rec.next).sort()[0]))+'.</p></div>';
- const cur=due[0],x=cur.x,tt=topicById(cur.tid);const mp=Number(x.m)>=25?planFor(cur.tid):null;const back=mp?mp.sections.map(s=>'<h5>'+esc(s.h)+'</h5><ul class="pts">'+s.pts.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul>').join('')+(mp.q?'<p class="note">From your '+esc(mp.src.toLowerCase())+' for: '+esc(mp.q)+'</p>':''):arr(x.plan).length?'<ul class="pts">'+x.plan.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul>'+(x.a?'<details><summary>Model answer</summary><p>'+esc(x.a)+'</p></details>':''):'<p>'+esc(x.a||'')+'</p>';
+ const cur=due[0],x=cur.x,tt=topicById(cur.tid);const mp=Number(x.m)>=25?planFor(cur.tid):null;const back=mp?mp.sections.map(s=>'<h5>'+esc(s.h)+'</h5><ul class="pts">'+s.pts.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul>').join('')+(mp.q?'<p class="note">From your '+esc(mp.src.toLowerCase())+' for: '+esc(mp.q)+'</p>':'')+essayHTML(essayFor(cur.tid),false):arr(x.plan).length?'<ul class="pts">'+x.plan.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul>'+(x.a?'<details><summary>Model answer</summary><p>'+esc(x.a)+'</p></details>':''):'<p>'+esc(x.a||'')+'</p>';
  h+='<div class="xc-card'+(st.reveal?' rev':'')+'"><div class="xc-top"><span class="xc-m">'+esc(x.m)+' marks</span>'+(!t0&&tt?'<span class="note">'+esc(shortName(tt))+'</span>':'')+'<span class="note xc-left">'+due.length+' to go</span></div><p class="xc-q">'+esc(x.q)+'</p>'+(st.reveal?'<div class="xc-back"><p class="eyebrow">'+(arr(x.plan).length?'What a strong answer covers':'Model answer')+'</p>'+back+'</div><div class="row xc-rate">'+[[0,'Didn’t know'],[1,'Partly'],[2,'Knew it']].map(([n,l])=>'<button'+(n===2?' class="p"':'')+' data-act="xcRate" data-id="'+esc(cur.k)+'" data-n="'+n+'">'+l+'</button>').join('')+'</div>':'<button class="p" data-act="xcFlip">Turn the card</button>')+'</div>';
  return h}
 A.xcMarks=b=>{const st=ui.xc||(ui.xc={});st.marks=Number(b.dataset.n);st.reveal=false;render()};
@@ -2564,17 +2575,24 @@ function actEssay(t){const qs=ebQs(t);if(!qs.length)return '';const a=AX();if(!a
  const ing=ebIngredients(t);
  let h='<div class="act-h"><h3>Essay builder</h3>'+(qs.length>1?'<div class="ar-pick">'+qs.map((q,i)=>'<button class="chipb" data-act="ebQ" data-id="'+i+'" aria-pressed="'+(i===qi)+'">'+esc(q.q.replace(/^(Critically )?(assess|evaluate|discuss)\s*/i,'').replace(/^./,c=>c.toUpperCase()).slice(0,60))+'</button>').join('')+'</div>':'')+'</div>';
  h+='<p class="eb-q"><b>'+esc(x.q)+'</b> <span class="tag">25 marks</span></p><p class="note">Build the essay one part at a time. Everything saves as you type. When you’re done, see it as a whole essay to copy into Word or OneNote.</p>';
- h+=planHTML(planFor(t.id),false);
+ h+=planHTML(planFor(t.id),false)+essayHTML(essayFor(t.id),false);
  if(ing.pro.length||ing.con.length)h+='<details class="eb-ing"><summary>Ingredients from your course notes</summary><div class="grid2"><div><h4>Points and arguments</h4><ul class="pts">'+ing.pro.map(p=>'<li>'+esc(p)+'</li>').join('')+(ing.args.length?'<li>Arguments to reconstruct: '+ing.args.map(esc).join('; ')+'</li>':'')+'</ul></div><div><h4>Objections and evaluation</h4><ul class="pts">'+ing.con.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul></div></div></details>';
  h+='<div class="eb-part"><h4>1. Introduction and thesis</h4>'+f('thesis','Answer the question in one sentence: yes, no or to what extent, and why.',2,'Thesis')+f('intro','Define the key terms and say how the essay will argue for the thesis.',3,'Introduction')+'</div>';
- for(let p=1;p<=st.paras;p++)h+='<div class="eb-part"><h4>'+(p+1)+'. Argument '+p+'</h4>'+f('p'+p+'pt','The argument, set out clearly (premises and conclusion if it helps).',3,'Point')+f('p'+p+'ob','The strongest objection to it.',3,'Objection')+f('p'+p+'re','A response to the objection.',3,'Response')+f('p'+p+'ju','So does this argument support your thesis? Say how strongly.',2,'Mini-judgement')+'</div>';
+ h+='<div class="eb-flow"><h4>Make it build, not list</h4><p>Put your arguments in order from least to most decisive. Each paragraph should start where the last one left off: take its mini-judgement, then push further, with a stronger objection, a better version of the argument, or the problem the last response couldn’t solve. If you could swap two paragraphs without anything breaking, they’re a list, not an argument.</p></div>';
+ const g0=k=>String(D[base+k]||'').trim();
+ for(let p=1;p<=st.paras;p++){const last=p===st.paras;let part='<div class="eb-part"><h4>'+(p+1)+'. Argument '+p+(p===1?' <span class="note">(start with the least decisive)</span>':last?' <span class="note">(the decisive issue)</span>':'')+'</h4>';
+  if(p>1){const prev=g0('p'+(p-1)+'ju');part+='<div class="eb-prev" data-ebprev="'+esc(base+'p'+(p-1)+'ju')+'"><span>Where Argument '+(p-1)+' left off</span><p>'+(prev?esc(prev):'<i>Write the mini-judgement for Argument '+(p-1)+' first. This paragraph starts from it.</i>')+'</p></div>'+f('p'+p+'ln','Open by picking up the last mini-judgement and saying what this paragraph adds.',2,'Link from the last paragraph')+'<div class="eb-starts" role="group" aria-label="Sentence starters">'+EBSTARTS.map((x,i)=>'<button class="chipb" data-act="ebStart" data-id="'+esc(base+'p'+p+'ln')+'" data-n="'+i+'">'+esc(x)+'</button>').join('')+'</div>'}
+  part+=f('p'+p+'pt',p===1?'The argument, set out clearly (premises and conclusion if it helps).':'The argument this paragraph adds, and why it goes further than the last one.',3,'Point')+f('p'+p+'ob','The strongest objection to it.',3,'Objection')+f('p'+p+'re','A response to the objection.',3,'Response')+f('p'+p+'ju',last?'Where does this leave the thesis now that the decisive issue is settled?':'Where does this leave the thesis, and what does it leave unresolved for the next paragraph to take up?',2,'Mini-judgement')+'</div>';h+=part}
  h+='<div class="row eb-add">'+(st.paras<4?'<button data-act="ebParas" data-n="1">Add a fourth argument</button>':'<button data-act="ebParas" data-n="-1">Remove the fourth argument</button>')+'</div>';
- h+='<div class="eb-part"><h4>'+(st.paras+2)+'. Conclusion</h4>'+f('concl','Weigh the arguments, say which objection is decisive and why, and restate your thesis.',4,'Conclusion')+'</div>';
- h+='<div class="act-ck"><h4>Before you finish</h4>'+['Your thesis answers the question directly.','Every argument has an objection and a response.','Each mini-judgement links back to the thesis.','The conclusion follows from the arguments and matches the thesis.','Key terms are used precisely.'].map(s=>'<p class="eb-tip">'+esc(s)+'</p>').join('')+'</div>';
+ h+='<div class="eb-part"><h4>'+(st.paras+2)+'. Conclusion</h4>'+f('concl','Trace how the argument developed: what each step established, which step was decisive and why. Then restate your thesis.',4,'Conclusion')+'</div>';
+ h+='<div class="act-ck"><h4>Before you finish</h4>'+['Your thesis answers the question directly.','Every argument has an objection and a response.','Each mini-judgement links back to the thesis.','Each paragraph opens by building on where the last one left off, so no two could be swapped.','The arguments get more decisive as the essay goes on.','The conclusion follows from the arguments and matches the thesis.','Key terms are used precisely.'].map(s=>'<p class="eb-tip">'+esc(s)+'</p>').join('')+'</div>';
  h+='<div class="row"><button class="p" data-act="ebView">'+(st.view?'Hide the full essay':'See it as a full essay')+'</button></div>';
- if(st.view){const g=k=>String(D[base+k]||'').trim();const paras=[[g('thesis'),g('intro')].filter(Boolean).join(' ')];for(let p=1;p<=st.paras;p++)paras.push(['pt','ob','re','ju'].map(k=>g('p'+p+k)).filter(Boolean).join(' '));paras.push(g('concl'));const txt=paras.filter(Boolean).join('\n\n');const words=(txt.match(/\S+/g)||[]).length;ui.ebText=x.q+'\n\n'+txt;
+ if(st.view){const g=k=>String(D[base+k]||'').trim();const paras=[[g('thesis'),g('intro')].filter(Boolean).join(' ')];for(let p=1;p<=st.paras;p++)paras.push([...(p>1?['ln']:[]),'pt','ob','re','ju'].map(k=>g('p'+p+k)).filter(Boolean).join(' '));paras.push(g('concl'));const txt=paras.filter(Boolean).join('\n\n');const words=(txt.match(/\S+/g)||[]).length;ui.ebText=x.q+'\n\n'+txt;
   h+='<div class="eb-out"><div class="act-h"><h4>Your essay</h4><span class="note">'+words+' words</span></div>'+(txt?txt.split('\n\n').map(p=>'<p>'+esc(p)+'</p>').join(''):'<p class="note">Nothing written yet.</p>')+'<div class="row"><button data-act="ebCopy">Copy the essay</button></div><p class="status" id="ebmsg" role="status"></p></div>'}
  return h}
+document.addEventListener('input',e=>{const k=(e.target.dataset||{}).ak;if(!k||!/:p\d+ju$/.test(k))return;const box=document.querySelector('[data-ebprev="'+CSS.escape(k)+'"] p');if(box){const v=e.target.value.trim();if(v)box.textContent=v;else box.innerHTML='<i>Write the previous mini-judgement first. This paragraph starts from it.</i>'}});
+const EBSTARTS=['Even if this response succeeds, a deeper problem remains:','A stronger version of this objection is','Having established that …, the question becomes whether','Unlike the last argument, this one avoids … because','This is where the debate turns:'];
+A.ebStart=(b,id)=>{const D=drafts();const add=EBSTARTS[Number(b.dataset.n)]||'';const cur=String(D[id]||'');D[id]=(cur?cur.replace(/\s*$/,' '):'')+add+' ';save();const el=document.querySelector('textarea[data-ak="'+CSS.escape(id)+'"]');if(el){el.value=D[id];el.focus();el.setSelectionRange(el.value.length,el.value.length)}};
 A.ebQ=(b,id)=>{const s=AX().eb;s.qi=Number(id);s.view=false;render()};
 A.ebParas=b=>{const s=AX().eb;s.paras=Math.max(3,Math.min(4,s.paras+Number(b.dataset.n)));render()};
 A.ebView=()=>{const s=AX().eb;s.view=!s.view;render()};
